@@ -1,7 +1,7 @@
 {
   "project": "KoImplicit",
   "design_version": "2.2",
-  "stage": "batch2_candidates_reviewed",
+  "stage": "batch2_v1_frozen_cli_evaluated",
   "data_strategy": {
     "corpus_used": false,
     "note": "국립국어원 무형 대용어 복원 말뭉치는 사용하지 않는다. 모든 대화는 독립 설계한 시나리오로 새로 작성한다(docs/데이터셋_구축방법.md)."

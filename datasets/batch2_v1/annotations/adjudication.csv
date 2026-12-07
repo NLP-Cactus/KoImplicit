@@ -1,0 +1,10 @@
+sample_id,adjudicator,decision,final_referent_id,final_ambiguity,final_addressee_id,reason
+B2-third,rule:judge_disagreement,reject,,uncertain,,"검수 모델 불일치(sonnet P2, gpt T1). 평가 표현이 화자 자신으로도 읽힘. 사람 조정 없이 제외"
+B2-third_distractor,rule:judge_disagreement,reject,,uncertain,,"검수 모델 불일치(sonnet T1, gpt 확정 불가). 사람 조정 없이 제외"
+B3-third_distractor,rule:judge_disagreement,reject,,uncertain,,"검수 모델 불일치(sonnet 확정 불가, gpt T1). 사람 조정 없이 제외"
+B5-third,rule:judge_disagreement,reject,,uncertain,,"검수 모델 불일치(sonnet P1, gpt T1). 평가 표현이 화자로도 읽힘. 사람 조정 없이 제외"
+D1-third_in_3p,rule:judge_disagreement,reject,,uncertain,,"third_in_3p 변형은 청자 본인에 대한 질문으로도 읽혀 변형 재설계 대상. 제외"
+D2-third_in_3p,rule:judge_disagreement,reject,,uncertain,,"third_in_3p 변형 재설계 대상. 제외"
+D3-third_in_3p,rule:judge_disagreement,reject,,uncertain,,"third_in_3p 변형 재설계 대상. 제외"
+D4-adjacency,rule:judge_disagreement,reject,,uncertain,,"검수 모델 불일치(sonnet 확정 불가, gpt P3). 사람 조정 없이 제외"
+D5-third_in_3p,rule:judge_disagreement,reject,,uncertain,,"third_in_3p 변형 재설계 대상. 제외"

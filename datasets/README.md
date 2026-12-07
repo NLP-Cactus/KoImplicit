@@ -10,6 +10,8 @@
 | `pilot_v0/review.md` | 사람 검수용 문서(`koimplicit review-doc`) | 생성물 |
 | `pilot_v0/pairs.json` | 변형 pair 대조(`koimplicit pairs`) | 생성물 |
 | `pilot_v0/validation_report.json` | 자동 검증(`koimplicit validate`) | 생성물 |
+| `batch2_v0/` | 후보 100개와 모델 검수 시트 | 후보(candidate) |
+| `batch2_v1/` | batch2 조정·동결본, CLI 평가 결과(`results/`) | accepted 85, 모델 검수(`human_verified=false`) |
 
 ## 출처와 작성 방식
 
