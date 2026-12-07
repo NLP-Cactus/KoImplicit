@@ -1,0 +1,809 @@
+{
+  "run": {
+    "ok": 170,
+    "missing": 0,
+    "cached": 168,
+    "permanent_error": 0
+  },
+  "model_label": "claude_code_cli",
+  "model_id": "claude-haiku-5-5",
+  "provider": "claude_cli",
+  "prompt_version": "mcq_v1",
+  "conditions": [
+    "full_mcq",
+    "target_only_mcq"
+  ],
+  "contains_unreviewed": false,
+  "n_items": 85,
+  "cost": {
+    "n_requests": 170,
+    "n_with_usage": 170,
+    "input_tokens": 4893833,
+    "output_tokens": 4328,
+    "estimated_cost_usd": null,
+    "price_per_million": {
+      "input": null,
+      "output": null
+    }
+  },
+  "metrics": {
+    "by_model_condition": {
+      "claude_code_cli|full_mcq": {
+        "overall_accuracy": {
+          "value": 0.6941176470588235,
+          "numerator": 59,
+          "denominator": 85
+        },
+        "role_accuracy": {
+          "value": 0.7058823529411765,
+          "numerator": 60,
+          "denominator": 85
+        },
+        "chance_level": {
+          "value": 0.2911764705882353,
+          "numerator": 85,
+          "denominator": 85
+        },
+        "status_counts": {
+          "ok": 76,
+          "invalid": 9,
+          "abstain": 0,
+          "missing": 0,
+          "unmapped": 0
+        },
+        "by_referent_type": {
+          "addressee": {
+            "value": 0.5,
+            "numerator": 11,
+            "denominator": 22
+          },
+          "speaker": {
+            "value": 0.8666666666666667,
+            "numerator": 13,
+            "denominator": 15
+          },
+          "third_party": {
+            "value": 0.7291666666666666,
+            "numerator": 35,
+            "denominator": 48
+          }
+        },
+        "by_referent_changed": {
+          "False": {
+            "value": 0.6271186440677966,
+            "numerator": 37,
+            "denominator": 59
+          },
+          "None": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "True": {
+            "value": 0.8571428571428571,
+            "numerator": 18,
+            "denominator": 21
+          }
+        },
+        "by_speaker_changed": {
+          "False": {
+            "value": 0.8181818181818182,
+            "numerator": 9,
+            "denominator": 11
+          },
+          "None": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "True": {
+            "value": 0.6666666666666666,
+            "numerator": 46,
+            "denominator": 69
+          }
+        },
+        "by_role_changed": {
+          "False": {
+            "value": 0.7446808510638298,
+            "numerator": 35,
+            "denominator": 47
+          },
+          "None": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "True": {
+            "value": 0.6060606060606061,
+            "numerator": 20,
+            "denominator": 33
+          }
+        },
+        "by_distractor_present": {
+          "False": {
+            "value": 0.6666666666666666,
+            "numerator": 34,
+            "denominator": 51
+          },
+          "True": {
+            "value": 0.7352941176470589,
+            "numerator": 25,
+            "denominator": 34
+          }
+        },
+        "by_turn_distance": {
+          "0": {
+            "value": 0.6,
+            "numerator": 3,
+            "denominator": 5
+          },
+          "1": {
+            "value": 0.7058823529411765,
+            "numerator": 12,
+            "denominator": 17
+          },
+          "2": {
+            "value": 1.0,
+            "numerator": 4,
+            "denominator": 4
+          },
+          "3": {
+            "value": 0.7307692307692307,
+            "numerator": 19,
+            "denominator": 26
+          },
+          "None": {
+            "value": 0.6363636363636364,
+            "numerator": 21,
+            "denominator": 33
+          }
+        },
+        "by_dataset": {
+          "controlled": {
+            "value": 0.6923076923076923,
+            "numerator": 45,
+            "denominator": 65
+          },
+          "naturalistic": {
+            "value": 0.7,
+            "numerator": 14,
+            "denominator": 20
+          }
+        },
+        "by_creation_method": {
+          "llm_authored": {
+            "value": 0.6923076923076923,
+            "numerator": 45,
+            "denominator": 65
+          },
+          "llm_generated_api": {
+            "value": 0.7,
+            "numerator": 14,
+            "denominator": 20
+          }
+        },
+        "by_context_need": {
+          "conflict": {
+            "value": 0.75,
+            "numerator": 6,
+            "denominator": 8
+          },
+          "discourse_dependent": {
+            "value": 0.7,
+            "numerator": 49,
+            "denominator": 70
+          },
+          "locally_recoverable": {
+            "value": 0.5714285714285714,
+            "numerator": 4,
+            "denominator": 7
+          }
+        },
+        "by_linguistic_cue": {
+          "ability(-ㄹ 수 있어)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "adjacency": {
+            "value": 1.0,
+            "numerator": 4,
+            "denominator": 4
+          },
+          "conjecture(-ㄹ 거야)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "conjecture(-ㄹ 것 같아)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "conjecture(-겠네요)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "demonstrative": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "evaluative": {
+            "value": 0.5,
+            "numerator": 1,
+            "denominator": 2
+          },
+          "evaluative_exclamation": {
+            "value": 0.5,
+            "numerator": 8,
+            "denominator": 16
+          },
+          "hearsay_ending": {
+            "value": 0.7692307692307693,
+            "numerator": 30,
+            "denominator": 39
+          },
+          "honorific_absence": {
+            "value": 1.0,
+            "numerator": 4,
+            "denominator": 4
+          },
+          "honorific_speech_level": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "imperative": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "imperative(-해 봐)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "none": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "obligation(-아야 돼)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "obligation(-아야겠네)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "request": {
+            "value": 0.875,
+            "numerator": 7,
+            "denominator": 8
+          },
+          "same_turn_prior_clause": {
+            "value": 1.0,
+            "numerator": 5,
+            "denominator": 5
+          },
+          "semantic_role_constraint": {
+            "value": 0.9,
+            "numerator": 18,
+            "denominator": 20
+          },
+          "suggestion(-는 게 좋겠어)": {
+            "value": 0.5,
+            "numerator": 1,
+            "denominator": 2
+          },
+          "vocative": {
+            "value": 0.5,
+            "numerator": 3,
+            "denominator": 6
+          },
+          "volitional_ending(-ㄹ 거야)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "volitional_ending(-ㄹ게)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "volitional_ending(-려고)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "volitional_plan(-ㄹ 예정)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          }
+        },
+        "distractor_error_rate": {
+          "value": 0.058823529411764705,
+          "numerator": 2,
+          "denominator": 34
+        },
+        "role_confusion": {
+          "addressee": {
+            "addressee": 11,
+            "invalid": 4,
+            "speaker": 7
+          },
+          "speaker": {
+            "invalid": 2,
+            "speaker": 13
+          },
+          "third_party": {
+            "addressee": 4,
+            "invalid": 3,
+            "speaker": 5,
+            "third_party": 36
+          }
+        },
+        "candidate_slot_confusion": {
+          "E1": {
+            "E1": 19,
+            "E2": 4,
+            "E3": 2,
+            "E4": 1,
+            "invalid": 4
+          },
+          "E2": {
+            "E1": 1,
+            "E2": 19,
+            "E3": 1,
+            "invalid": 3
+          },
+          "E3": {
+            "E1": 3,
+            "E3": 18,
+            "E4": 1,
+            "invalid": 2
+          },
+          "E4": {
+            "E1": 2,
+            "E2": 2,
+            "E4": 3
+          }
+        },
+        "pair_consistency": {
+          "pair_accuracy": {
+            "value": 0.5416666666666666,
+            "numerator": 26,
+            "denominator": 48
+          },
+          "paired_harm": {
+            "value": 0.16666666666666666,
+            "numerator": 8,
+            "denominator": 48
+          },
+          "paired_recovery": {
+            "value": 0.16666666666666666,
+            "numerator": 8,
+            "denominator": 48
+          },
+          "n_pairs": 48,
+          "dropped_pairs": [
+            "A4:base~distractor",
+            "B2:addressee~third",
+            "B3:third~third_distractor",
+            "B5:addressee~third",
+            "B5:third~third_distractor",
+            "D1:vocative~ambiguous",
+            "D2:vocative~ambiguous",
+            "D3:vocative~ambiguous",
+            "D4:vocative~adjacency",
+            "D4:vocative~ambiguous",
+            "D5:vocative~ambiguous"
+          ],
+          "transitions": {
+            "both_correct": 26,
+            "base_correct_only": 8,
+            "variant_correct_only": 8,
+            "both_wrong": 6
+          }
+        },
+        "n_rows": 85,
+        "n_clusters": 40
+      },
+      "claude_code_cli|target_only_mcq": {
+        "overall_accuracy": {
+          "value": 0.2823529411764706,
+          "numerator": 24,
+          "denominator": 85
+        },
+        "role_accuracy": {
+          "value": 0.3764705882352941,
+          "numerator": 32,
+          "denominator": 85
+        },
+        "chance_level": {
+          "value": 0.2911764705882353,
+          "numerator": 85,
+          "denominator": 85
+        },
+        "status_counts": {
+          "ok": 84,
+          "invalid": 1,
+          "abstain": 0,
+          "missing": 0,
+          "unmapped": 0
+        },
+        "by_referent_type": {
+          "addressee": {
+            "value": 0.2727272727272727,
+            "numerator": 6,
+            "denominator": 22
+          },
+          "speaker": {
+            "value": 1.0,
+            "numerator": 15,
+            "denominator": 15
+          },
+          "third_party": {
+            "value": 0.0625,
+            "numerator": 3,
+            "denominator": 48
+          }
+        },
+        "by_referent_changed": {
+          "False": {
+            "value": 0.1694915254237288,
+            "numerator": 10,
+            "denominator": 59
+          },
+          "None": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "True": {
+            "value": 0.47619047619047616,
+            "numerator": 10,
+            "denominator": 21
+          }
+        },
+        "by_speaker_changed": {
+          "False": {
+            "value": 0.09090909090909091,
+            "numerator": 1,
+            "denominator": 11
+          },
+          "None": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "True": {
+            "value": 0.2753623188405797,
+            "numerator": 19,
+            "denominator": 69
+          }
+        },
+        "by_role_changed": {
+          "False": {
+            "value": 0.06382978723404255,
+            "numerator": 3,
+            "denominator": 47
+          },
+          "None": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "True": {
+            "value": 0.5151515151515151,
+            "numerator": 17,
+            "denominator": 33
+          }
+        },
+        "by_distractor_present": {
+          "False": {
+            "value": 0.2549019607843137,
+            "numerator": 13,
+            "denominator": 51
+          },
+          "True": {
+            "value": 0.3235294117647059,
+            "numerator": 11,
+            "denominator": 34
+          }
+        },
+        "by_turn_distance": {
+          "0": {
+            "value": 0.8,
+            "numerator": 4,
+            "denominator": 5
+          },
+          "1": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 17
+          },
+          "2": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 4
+          },
+          "3": {
+            "value": 0.11538461538461539,
+            "numerator": 3,
+            "denominator": 26
+          },
+          "None": {
+            "value": 0.5151515151515151,
+            "numerator": 17,
+            "denominator": 33
+          }
+        },
+        "by_dataset": {
+          "controlled": {
+            "value": 0.18461538461538463,
+            "numerator": 12,
+            "denominator": 65
+          },
+          "naturalistic": {
+            "value": 0.6,
+            "numerator": 12,
+            "denominator": 20
+          }
+        },
+        "by_creation_method": {
+          "llm_authored": {
+            "value": 0.18461538461538463,
+            "numerator": 12,
+            "denominator": 65
+          },
+          "llm_generated_api": {
+            "value": 0.6,
+            "numerator": 12,
+            "denominator": 20
+          }
+        },
+        "by_context_need": {
+          "conflict": {
+            "value": 0.75,
+            "numerator": 6,
+            "denominator": 8
+          },
+          "discourse_dependent": {
+            "value": 0.18571428571428572,
+            "numerator": 13,
+            "denominator": 70
+          },
+          "locally_recoverable": {
+            "value": 0.7142857142857143,
+            "numerator": 5,
+            "denominator": 7
+          }
+        },
+        "by_linguistic_cue": {
+          "ability(-ㄹ 수 있어)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "adjacency": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 4
+          },
+          "conjecture(-ㄹ 거야)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "conjecture(-ㄹ 것 같아)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "conjecture(-겠네요)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "demonstrative": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "evaluative": {
+            "value": 0.5,
+            "numerator": 1,
+            "denominator": 2
+          },
+          "evaluative_exclamation": {
+            "value": 0.3125,
+            "numerator": 5,
+            "denominator": 16
+          },
+          "hearsay_ending": {
+            "value": 0.07692307692307693,
+            "numerator": 3,
+            "denominator": 39
+          },
+          "honorific_absence": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 4
+          },
+          "honorific_speech_level": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "imperative": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "imperative(-해 봐)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "none": {
+            "value": 1.0,
+            "numerator": 5,
+            "denominator": 5
+          },
+          "obligation(-아야 돼)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "obligation(-아야겠네)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 1
+          },
+          "request": {
+            "value": 0.5,
+            "numerator": 4,
+            "denominator": 8
+          },
+          "same_turn_prior_clause": {
+            "value": 1.0,
+            "numerator": 5,
+            "denominator": 5
+          },
+          "semantic_role_constraint": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 20
+          },
+          "suggestion(-는 게 좋겠어)": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 2
+          },
+          "vocative": {
+            "value": 0.6666666666666666,
+            "numerator": 4,
+            "denominator": 6
+          },
+          "volitional_ending(-ㄹ 거야)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "volitional_ending(-ㄹ게)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "volitional_ending(-려고)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          },
+          "volitional_plan(-ㄹ 예정)": {
+            "value": 1.0,
+            "numerator": 1,
+            "denominator": 1
+          }
+        },
+        "distractor_error_rate": {
+          "value": 0.11764705882352941,
+          "numerator": 4,
+          "denominator": 34
+        },
+        "role_confusion": {
+          "addressee": {
+            "addressee": 6,
+            "invalid": 1,
+            "speaker": 14,
+            "third_party": 1
+          },
+          "speaker": {
+            "speaker": 15
+          },
+          "third_party": {
+            "speaker": 37,
+            "third_party": 11
+          }
+        },
+        "candidate_slot_confusion": {
+          "E1": {
+            "E1": 5,
+            "E2": 12,
+            "E3": 4,
+            "E4": 8,
+            "invalid": 1
+          },
+          "E2": {
+            "E1": 3,
+            "E2": 11,
+            "E3": 3,
+            "E4": 7
+          },
+          "E3": {
+            "E1": 8,
+            "E2": 1,
+            "E3": 8,
+            "E4": 7
+          },
+          "E4": {
+            "E1": 5,
+            "E2": 2
+          }
+        },
+        "pair_consistency": {
+          "pair_accuracy": {
+            "value": 0.020833333333333332,
+            "numerator": 1,
+            "denominator": 48
+          },
+          "paired_harm": {
+            "value": 0.22916666666666666,
+            "numerator": 11,
+            "denominator": 48
+          },
+          "paired_recovery": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 48
+          },
+          "n_pairs": 48,
+          "dropped_pairs": [
+            "A4:base~distractor",
+            "B2:addressee~third",
+            "B3:third~third_distractor",
+            "B5:addressee~third",
+            "B5:third~third_distractor",
+            "D1:vocative~ambiguous",
+            "D2:vocative~ambiguous",
+            "D3:vocative~ambiguous",
+            "D4:vocative~adjacency",
+            "D4:vocative~ambiguous",
+            "D5:vocative~ambiguous"
+          ],
+          "transitions": {
+            "both_correct": 1,
+            "base_correct_only": 11,
+            "variant_correct_only": 0,
+            "both_wrong": 36
+          }
+        },
+        "n_rows": 85,
+        "n_clusters": 40
+      }
+    },
+    "context_benefit": {
+      "claude_code_cli": {
+        "value": 0.4117647058823529,
+        "numerator": 35,
+        "denominator": 85
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+ "common_ok_items": 75,
+ "common_ok|full_mcq": {
+  "value": 0.7733333333333333,
+  "numerator": 58,
+  "denominator": 75,
+  "point": 0.7733333333333333,
+  "ci_low": 0.6428571428571429,
+  "ci_high": 0.8873239436619719,
+  "n_rows": 75,
+  "n_clusters": 34,
+  "n_boot": 2000,
+  "n_undefined": 0
+ },
+ "common_ok|target_only_mcq": {
+  "value": 0.29333333333333333,
+  "numerator": 22,
+  "denominator": 75,
+  "point": 0.29333333333333333,
+  "ci_low": 0.1956521739130435,
+  "ci_high": 0.4166977611940297,
+  "n_rows": 75,
+  "n_clusters": 34,
+  "n_boot": 2000,
+  "n_undefined": 0
+ },
+ "common_ok|context_benefit": {
+  "point": 0.48,
+  "ci_low": 0.3333333333333333,
+  "ci_high": 0.6133333333333333,
+  "n_rows": 150,
+  "n_clusters": 34,
+  "n_boot": 2000,
+  "n_undefined": 0
+ },
+ "name_mapped|full_mcq": {
+  "value": 0.7764705882352941,
+  "numerator": 66,
+  "denominator": 85,
+  "n_mapped": 7
+ },
+ "name_mapped|target_only_mcq": {
+  "value": 0.2823529411764706,
+  "numerator": 24,
+  "denominator": 85,
+  "n_mapped": 1
+ }
+}
