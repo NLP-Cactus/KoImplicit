@@ -1,0 +1,62 @@
+{
+  "purpose": "Aggregate support for Korean report tables 10 and 11; derived from existing saved responses, no new model calls.",
+  "source_sha256": {
+    "results/runs/20261209_balanced420_cli/joined.jsonl": "5598901c0b6216447e0a27fed9f9600c7330989c880207d6c9c5cd4fd18a3752",
+    "results/runs/20261209_balanced420_cli/exploratory_pair_rows.jsonl": "cc2c5a046cc90f6197b343df9ca799b27b7e89480067076ebf3afdfdf15619fe"
+  },
+  "full_mcq_wrong_predicted_role": {
+    "luna": {
+      "valid_wrong": 13,
+      "predicted_role_counts": {
+        "speaker": 10,
+        "addressee": 2,
+        "third_party": 1
+      }
+    },
+    "sol": {
+      "valid_wrong": 0,
+      "predicted_role_counts": {}
+    },
+    "haiku": {
+      "valid_wrong": 182,
+      "predicted_role_counts": {
+        "speaker": 143,
+        "addressee": 22,
+        "third_party": 17
+      }
+    },
+    "sonnet": {
+      "valid_wrong": 18,
+      "predicted_role_counts": {
+        "speaker": 17,
+        "addressee": 1
+      }
+    }
+  },
+  "full_mcq_structural_pairs": {
+    "luna": {
+      "n_pairs": 208,
+      "both_correct": 193,
+      "harm": 5,
+      "recovery": 6
+    },
+    "sol": {
+      "n_pairs": 208,
+      "both_correct": 208,
+      "harm": 0,
+      "recovery": 0
+    },
+    "haiku": {
+      "n_pairs": 208,
+      "both_correct": 74,
+      "harm": 50,
+      "recovery": 29
+    },
+    "sonnet": {
+      "n_pairs": 208,
+      "both_correct": 185,
+      "harm": 10,
+      "recovery": 10
+    }
+  }
+}

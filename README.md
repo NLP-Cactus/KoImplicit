@@ -2,6 +2,8 @@
 
 한국어 다중턴 대화에서 화자·청자·담화 대상 전환에 따른 LLM의 생략 주어 추적 능력을 평가하는 연구 저장소다.
 
+팀 검토 자료: [국문 최종보고서 Word](docs/KoImplicit_최종보고서_국문.docx), [보고서 HTML](docs/KoImplicit_최종보고서_국문.html), [발표 초안](docs/최종발표_초안.md), [실험 결과와 파일 안내](results/runs/20261209_balanced420_cli/README.md). 보고서는 한국어 검수본이며 영어 제출본 번역은 검토 후 진행한다.
+
 **데이터 원칙(2026-10-10 확정)**: 국립국어원 말뭉치를 사용하지 않는다. 모든 평가 대화는 독립 설계한 시나리오로 새로 작성하고, 생성 출처·검수 이력을 기록한다. 절차는 [docs/데이터셋_구축방법.md](docs/데이터셋_구축방법.md)를 따른다.
 
 현재 상태(2026-10-30): **[Batch 2 개발셋 99개](datasets/batch2_dev_v1/README.md)**를 고정하고, 단일 정답이 있는 94개로 구독 CLI 선택형 예비 실험을 완료했다. GPT-6.1 Sol은 목표 발화만 51/94 → 전체 문맥 94/94, Claude Sonnet 5.5는 52/94 → 90/94였다. [실험 기록](results/runs/20261030_163015_batch2_dev_benchmark/README.md)과 [결과 HTML](results/analysis/batch2_dev_benchmark.html)에 조건별 결과와 한계를 정리했다. 개발 단계 결과이며, 기존 검수 상태(candidate 93개, adjudicated 6개)를 유지한다. 아래 실행 예시는 초기 Pilot 경로를 사용한다.

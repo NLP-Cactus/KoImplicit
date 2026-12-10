@@ -30,6 +30,8 @@ CLI 버전은 Codex 0.167.0, Claude Code 2.1.337이다. 네 모델 모두 medium
 
 모델 폴더 이름은 `luna`, `sol`, `haiku`, `sonnet`이다. 조건은 `target_only_mcq`, `full_mcq`, `full_qa`다. 슬라이드에는 210개짜리 한 묶음의 점수가 아닌, 두 묶음을 합친 `analysis.json`의 420개 기준 점수를 사용한다. 저장된 캐시를 삭제한 뒤 원문 답을 다시 생성하는 것은 이번 기록의 재현이 아니다.
 
+국문 보고서의 오답 선택 역할 및 pair 기술통계는 [report_support.json](report_support.json)에 추가 집계했다. 기존 `joined.jsonl`과 `exploratory_pair_rows.jsonl`에서 유효 형식 오답의 예측 역할과 Full MCQ pair의 both_correct/harm/recovery를 세었으며, 원본 `analysis.json`과 실행 결과를 변경하거나 모델을 추가 호출하지 않았다. 이 집계는 독립 검증된 추론 원인이나 최소쌍 인과 효과를 뜻하지 않는다.
+
 ## 고정한 방법
 
 - `plan.json`에 모델 ID, 설정, 입력·정답·프롬프트·실행 스크립트 해시, 채점·분석 기준을 호출 전에 저장했다.
