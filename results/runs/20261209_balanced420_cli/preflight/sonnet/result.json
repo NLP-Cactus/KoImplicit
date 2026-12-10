@@ -1,0 +1,17 @@
+{
+  "response": {
+    "raw_text": "{\"entity_id\": \"E2\"}",
+    "input_tokens": 30731,
+    "output_tokens": 154,
+    "finish_reason": "end_turn",
+    "model": "claude-sonnet-5-5",
+    "request_id": "4776224f-7dc3-47c3-9c39-06c902f67f8c",
+    "cli_cost_usd": 0.12446,
+    "num_turns": 1,
+    "latency_ms": 5891,
+    "cli_version": "2.1.337 (Claude Code)",
+    "system_prompt_mode": "replaced"
+  },
+  "retries": 0,
+  "error": null
+}

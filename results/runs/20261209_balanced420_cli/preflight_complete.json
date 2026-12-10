@@ -1,0 +1,10 @@
+{
+  "completed_at": "2026-12-09T13:33:08.772651+00:00",
+  "models": [
+    "luna",
+    "sol",
+    "haiku",
+    "sonnet"
+  ],
+  "purpose": "Transport checks on old development item only"
+}

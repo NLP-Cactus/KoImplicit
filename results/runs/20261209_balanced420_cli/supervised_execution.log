@@ -1,0 +1,449 @@
+2026-12-09T13:47:35.455465+00:00 starting target_only_mcq
+2026-12-09T13:47:35.777115+00:00 finished sonnet/target_only_mcq/0: {'ok': 210, 'missing': 0, 'cached': 210, 'permanent_error': 0}
+2026-12-09T13:47:35.787637+00:00 finished haiku/target_only_mcq/1: {'ok': 210, 'missing': 0, 'cached': 210, 'permanent_error': 0}
+2026-12-09T13:47:35.805584+00:00 finished sonnet/target_only_mcq/1: {'ok': 210, 'missing': 0, 'cached': 210, 'permanent_error': 0}
+2026-12-09T13:47:35.806956+00:00 finished haiku/target_only_mcq/0: {'ok': 210, 'missing': 0, 'cached': 210, 'permanent_error': 0}
+2026-12-09T13:47:40.030254+00:00 received 1 new responses (luna, target_only_mcq)
+2026-12-09T13:47:40.329726+00:00 received 2 new responses (luna, target_only_mcq)
+2026-12-09T13:47:41.067921+00:00 received 3 new responses (sol, target_only_mcq)
+2026-12-09T13:47:41.132556+00:00 received 4 new responses (sol, target_only_mcq)
+2026-12-09T13:48:28.337929+00:00 received 40 new responses (sol, target_only_mcq)
+2026-12-09T13:49:18.386449+00:00 received 80 new responses (sol, target_only_mcq)
+2026-12-09T13:50:08.046503+00:00 received 120 new responses (luna, target_only_mcq)
+2026-12-09T13:50:56.286344+00:00 received 160 new responses (sol, target_only_mcq)
+2026-12-09T13:51:30.489938+00:00 finished luna/target_only_mcq/1: {'ok': 210, 'missing': 0, 'cached': 160, 'permanent_error': 0}
+2026-12-09T13:51:41.391762+00:00 finished luna/target_only_mcq/0: {'ok': 210, 'missing': 0, 'cached': 157, 'permanent_error': 0}
+2026-12-09T13:51:57.552133+00:00 received 200 new responses (sol, target_only_mcq)
+2026-12-09T13:53:03.409041+00:00 finished sol/target_only_mcq/1: {'ok': 210, 'missing': 0, 'cached': 150, 'permanent_error': 0}
+2026-12-09T13:53:18.667238+00:00 finished sol/target_only_mcq/0: {'ok': 210, 'missing': 0, 'cached': 143, 'permanent_error': 0}
+2026-12-09T13:53:18.668168+00:00 starting full_mcq
+2026-12-09T13:53:30.093036+00:00 received 240 new responses (luna, full_mcq)
+2026-12-09T13:53:57.066294+00:00 received 280 new responses (sonnet, full_mcq)
+2026-12-09T13:54:27.559604+00:00 received 320 new responses (luna, full_mcq)
+2026-12-09T13:55:00.237889+00:00 received 360 new responses (sol, full_mcq)
+2026-12-09T13:55:29.844363+00:00 received 400 new responses (sonnet, full_mcq)
+2026-12-09T13:55:58.980717+00:00 received 440 new responses (sonnet, full_mcq)
+2026-12-09T13:56:29.445222+00:00 received 480 new responses (luna, full_mcq)
+2026-12-09T13:56:58.238541+00:00 received 520 new responses (luna, full_mcq)
+2026-12-09T13:57:29.430462+00:00 received 560 new responses (sol, full_mcq)
+2026-12-09T13:58:02.164849+00:00 received 600 new responses (sonnet, full_mcq)
+2026-12-09T13:58:32.535716+00:00 received 640 new responses (sonnet, full_mcq)
+2026-12-09T13:59:02.110464+00:00 received 680 new responses (luna, full_mcq)
+2026-12-09T13:59:32.244478+00:00 received 720 new responses (haiku, full_mcq)
+2026-12-09T14:00:02.422697+00:00 received 760 new responses (sonnet, full_mcq)
+2026-12-09T14:00:33.936683+00:00 received 800 new responses (sonnet, full_mcq)
+2026-12-09T14:01:03.946594+00:00 received 840 new responses (luna, full_mcq)
+2026-12-09T14:01:32.907321+00:00 received 880 new responses (sol, full_mcq)
+2026-12-09T14:02:05.802599+00:00 received 920 new responses (haiku, full_mcq)
+2026-12-09T14:02:36.046700+00:00 received 960 new responses (sonnet, full_mcq)
+2026-12-09T14:03:10.150885+00:00 received 1000 new responses (sonnet, full_mcq)
+2026-12-09T14:03:40.302072+00:00 received 1040 new responses (sonnet, full_mcq)
+2026-12-09T14:04:10.625515+00:00 received 1080 new responses (sol, full_mcq)
+2026-12-09T14:04:41.002618+00:00 received 1120 new responses (haiku, full_mcq)
+2026-12-09T14:05:11.018142+00:00 received 1160 new responses (haiku, full_mcq)
+2026-12-09T14:05:40.663764+00:00 received 1200 new responses (sonnet, full_mcq)
+2026-12-09T14:06:10.630285+00:00 received 1240 new responses (luna, full_mcq)
+2026-12-09T14:06:41.825286+00:00 received 1280 new responses (sonnet, full_mcq)
+2026-12-09T14:07:11.924964+00:00 received 1320 new responses (haiku, full_mcq)
+2026-12-09T14:07:41.564765+00:00 received 1360 new responses (sol, full_mcq)
+2026-12-09T14:08:13.103488+00:00 received 1400 new responses (sonnet, full_mcq)
+2026-12-09T14:08:43.476991+00:00 received 1440 new responses (sonnet, full_mcq)
+2026-12-09T14:09:21.743148+00:00 received 1480 new responses (sol, full_mcq)
+2026-12-09T14:10:11.358993+00:00 received 1520 new responses (luna, full_mcq)
+2026-12-09T14:11:01.380971+00:00 received 1560 new responses (sol, full_mcq)
+2026-12-09T14:11:48.416582+00:00 received 1600 new responses (luna, full_mcq)
+2026-12-09T14:12:05.956120+00:00 finished luna/full_mcq/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T14:12:20.196242+00:00 finished luna/full_mcq/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T14:13:06.297932+00:00 received 1640 new responses (sol, full_mcq)
+2026-12-09T14:13:33.685388+00:00 finished sol/full_mcq/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T14:14:38.309148+00:00 finished sol/full_mcq/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T18:41:05.705540+00:00 received 1680 new responses (sonnet, full_mcq)
+2026-12-09T18:41:41.674567+00:00 received 1720 new responses (haiku, full_mcq)
+2026-12-09T18:42:21.439172+00:00 received 1760 new responses (sonnet, full_mcq)
+2026-12-09T18:43:00.557094+00:00 received 1800 new responses (haiku, full_mcq)
+2026-12-09T18:43:38.569126+00:00 received 1840 new responses (sonnet, full_mcq)
+2026-12-09T18:44:13.835488+00:00 finished sonnet/full_mcq/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T18:44:20.105331+00:00 received 1880 new responses (sonnet, full_mcq)
+2026-12-09T18:44:41.270876+00:00 finished sonnet/full_mcq/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T18:44:53.960244+00:00 finished haiku/full_mcq/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T18:45:05.695659+00:00 finished haiku/full_mcq/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T18:45:05.697145+00:00 starting full_qa
+2026-12-09T18:45:16.928251+00:00 received 1920 new responses (luna, full_qa)
+2026-12-09T18:45:44.167963+00:00 received 1960 new responses (sol, full_qa)
+2026-12-09T18:46:15.865519+00:00 received 2000 new responses (sol, full_qa)
+2026-12-09T18:46:42.780387+00:00 received 2040 new responses (luna, full_qa)
+2026-12-09T18:47:11.388072+00:00 received 2080 new responses (sonnet, full_qa)
+2026-12-09T18:47:40.322235+00:00 received 2120 new responses (sol, full_qa)
+2026-12-09T18:48:09.326505+00:00 received 2160 new responses (sonnet, full_qa)
+2026-12-09T18:48:39.056842+00:00 received 2200 new responses (luna, full_qa)
+2026-12-09T18:49:08.718728+00:00 received 2240 new responses (sol, full_qa)
+2026-12-09T18:49:38.526922+00:00 received 2280 new responses (haiku, full_qa)
+2026-12-09T18:50:09.542696+00:00 received 2320 new responses (haiku, full_qa)
+2026-12-09T18:50:38.458037+00:00 received 2360 new responses (haiku, full_qa)
+2026-12-09T18:51:07.996862+00:00 received 2400 new responses (haiku, full_qa)
+2026-12-09T18:51:38.874210+00:00 received 2440 new responses (luna, full_qa)
+2026-12-09T18:52:07.428028+00:00 received 2480 new responses (sol, full_qa)
+2026-12-09T18:52:38.028606+00:00 received 2520 new responses (sonnet, full_qa)
+2026-12-09T18:53:07.469074+00:00 received 2560 new responses (luna, full_qa)
+2026-12-09T18:53:36.785172+00:00 received 2600 new responses (haiku, full_qa)
+2026-12-09T18:54:07.038978+00:00 received 2640 new responses (sol, full_qa)
+2026-12-09T18:54:36.248293+00:00 received 2680 new responses (sol, full_qa)
+2026-12-09T18:55:09.789474+00:00 received 2720 new responses (luna, full_qa)
+2026-12-09T18:55:40.400313+00:00 received 2760 new responses (sonnet, full_qa)
+2026-12-09T18:56:09.355434+00:00 received 2800 new responses (haiku, full_qa)
+2026-12-09T18:56:40.614426+00:00 received 2840 new responses (sonnet, full_qa)
+2026-12-09T18:57:09.214239+00:00 received 2880 new responses (luna, full_qa)
+2026-12-09T18:57:38.963835+00:00 received 2920 new responses (luna, full_qa)
+2026-12-09T18:58:13.226204+00:00 received 2960 new responses (haiku, full_qa)
+2026-12-09T18:58:42.216421+00:00 received 3000 new responses (luna, full_qa)
+2026-12-09T18:59:11.881064+00:00 received 3040 new responses (haiku, full_qa)
+2026-12-09T18:59:41.544480+00:00 received 3080 new responses (sol, full_qa)
+2026-12-09T19:00:10.880714+00:00 received 3120 new responses (sonnet, full_qa)
+2026-12-09T19:00:41.439076+00:00 received 3160 new responses (sonnet, full_qa)
+2026-12-09T19:01:11.254025+00:00 received 3200 new responses (sonnet, full_qa)
+2026-12-09T19:01:41.894132+00:00 received 3240 new responses (luna, full_qa)
+2026-12-09T19:02:21.688945+00:00 received 3280 new responses (sol, full_qa)
+2026-12-09T19:03:06.134875+00:00 received 3320 new responses (sol, full_qa)
+2026-12-09T19:03:15.967659+00:00 finished luna/full_qa/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T19:03:19.262567+00:00 finished luna/full_qa/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T19:03:44.656493+00:00 finished sol/full_qa/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T19:03:45.241807+00:00 finished sol/full_qa/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T23:41:05.843499+00:00 received 3360 new responses (haiku, full_qa)
+2026-12-09T23:41:40.143318+00:00 received 3400 new responses (haiku, full_qa)
+2026-12-09T23:42:16.941400+00:00 received 3440 new responses (haiku, full_qa)
+2026-12-09T23:42:54.457225+00:00 received 3480 new responses (sonnet, full_qa)
+2026-12-09T23:43:31.389545+00:00 received 3520 new responses (haiku, full_qa)
+2026-12-09T23:44:06.762310+00:00 received 3560 new responses (haiku, full_qa)
+2026-12-09T23:44:22.527013+00:00 finished haiku/full_qa/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T23:44:31.480848+00:00 finished sonnet/full_qa/1: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T23:44:36.665925+00:00 finished sonnet/full_qa/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+2026-12-09T23:44:42.229680+00:00 finished haiku/full_qa/0: {'ok': 210, 'missing': 0, 'cached': 0, 'permanent_error': 0}
+{
+  "execution": {
+    "calls": 4605,
+    "successful_responses": 4564,
+    "error_attempts": 41,
+    "statuses": {
+      "ok": 5008,
+      "invalid": 26,
+      "abstain": 0,
+      "missing": 0,
+      "unmapped": 6
+    },
+    "cli_versions": [
+      "2.1.337 (Claude Code)",
+      "codex-cli 0.167.0"
+    ],
+    "dataset_unchanged": true
+  },
+  "models": {
+    "luna": {
+      "model_id": "gpt-6-luna",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.30238095238095236,
+          "numerator": 127,
+          "denominator": 420,
+          "statuses": {
+            "ok": 406,
+            "invalid": 14,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.30238095238095236,
+            "ci_low": 0.2565217391304348,
+            "ci_high": 0.35034845123376296,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 0.9619047619047619,
+          "numerator": 404,
+          "denominator": 420,
+          "statuses": {
+            "ok": 417,
+            "invalid": 3,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9619047619047619,
+            "ci_low": 0.9386781732418524,
+            "ci_high": 0.981569983865695,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.9595238095238096,
+          "numerator": 403,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9595238095238096,
+            "ci_low": 0.9351829594017095,
+            "ci_high": 0.9794555493430249,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.6595238095238095,
+        "ci_low": 0.6077436047143945,
+        "ci_high": 0.7084389409489811,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    },
+    "sol": {
+      "model_id": "gpt-6.2-sol",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3476190476190476,
+          "numerator": 146,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.3476190476190476,
+            "ci_low": 0.2957612340710932,
+            "ci_high": 0.39951616279332897,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 420,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.9976190476190476,
+          "numerator": 419,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9976190476190476,
+            "ci_low": 0.9925,
+            "ci_high": 1.0,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.6523809523809524,
+        "ci_low": 0.6004838372066711,
+        "ci_high": 0.7042387659289067,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    },
+    "haiku": {
+      "model_id": "claude-haiku-5-5",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.22857142857142856,
+          "numerator": 96,
+          "denominator": 420,
+          "statuses": {
+            "ok": 418,
+            "invalid": 2,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.22857142857142856,
+            "ci_low": 0.1875,
+            "ci_high": 0.27415444624705315,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 0.5523809523809524,
+          "numerator": 232,
+          "denominator": 420,
+          "statuses": {
+            "ok": 414,
+            "invalid": 6,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.5523809523809524,
+            "ci_low": 0.4988062491693008,
+            "ci_high": 0.6096502416756175,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.4595238095238095,
+          "numerator": 193,
+          "denominator": 420,
+          "statuses": {
+            "ok": 415,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 5
+          },
+          "ci": {
+            "point": 0.4595238095238095,
+            "ci_low": 0.4044066107751512,
+            "ci_high": 0.5165885868050084,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.3238095238095238,
+        "ci_low": 0.2562138704725824,
+        "ci_high": 0.39150972803839457,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    },
+    "sonnet": {
+      "model_id": "claude-sonnet-5-5",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.38571428571428573,
+          "numerator": 162,
+          "denominator": 420,
+          "statuses": {
+            "ok": 419,
+            "invalid": 1,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.38571428571428573,
+            "ci_low": 0.33164461194863204,
+            "ci_high": 0.4401936286319375,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 0.9571428571428572,
+          "numerator": 402,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9571428571428572,
+            "ci_low": 0.9336527436527435,
+            "ci_high": 0.9775027985074627,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.9809523809523809,
+          "numerator": 412,
+          "denominator": 420,
+          "statuses": {
+            "ok": 419,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 1
+          },
+          "ci": {
+            "point": 0.9809523809523809,
+            "ci_low": 0.963590018425342,
+            "ci_high": 0.9950384401997305,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.5714285714285714,
+        "ci_low": 0.5142163328266118,
+        "ci_high": 0.629156010230179,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    }
+  }
+}

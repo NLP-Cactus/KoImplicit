@@ -1,0 +1,54 @@
+{
+  "updated_at": "2026-12-09T18:45:05.695801+00:00",
+  "results": {
+    "luna/full_mcq_1": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "luna/full_mcq_0": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "sol/full_mcq_0": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "sol/full_mcq_1": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "sonnet/full_mcq_0": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "sonnet/full_mcq_1": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "haiku/full_mcq_0": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    },
+    "haiku/full_mcq_1": {
+      "ok": 210,
+      "missing": 0,
+      "cached": 0,
+      "permanent_error": 0
+    }
+  },
+  "errors": {}
+}

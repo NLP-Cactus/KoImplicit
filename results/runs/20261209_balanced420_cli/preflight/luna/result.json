@@ -1,0 +1,17 @@
+{
+  "response": {
+    "raw_text": "{\"entity_id\":\"E2\"}",
+    "input_tokens": 19374,
+    "output_tokens": 11,
+    "cache_read_input_tokens": 0,
+    "reasoning_output_tokens": 0,
+    "finish_reason": "turn.completed",
+    "request_id": "01a25b01-edae-7f33-878e-20e252a95f65",
+    "latency_ms": 6020,
+    "model": "gpt-6-luna",
+    "cli_version": "codex-cli 0.167.0",
+    "system_prompt_mode": "prepended_to_user"
+  },
+  "retries": 0,
+  "error": null
+}

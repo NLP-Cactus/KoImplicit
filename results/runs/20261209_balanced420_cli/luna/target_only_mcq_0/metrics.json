@@ -1,0 +1,443 @@
+{
+  "run": {
+    "ok": 210,
+    "missing": 0,
+    "cached": 157,
+    "permanent_error": 0
+  },
+  "model_label": "luna",
+  "model_id": "gpt-6-luna",
+  "provider": "codex_cli",
+  "prompt_version": "mcq_v1",
+  "conditions": [
+    "target_only_mcq"
+  ],
+  "contains_unreviewed": true,
+  "n_items": 210,
+  "cost": {
+    "n_requests": 210,
+    "n_with_usage": 210,
+    "input_tokens": 4066790,
+    "output_tokens": 2310,
+    "estimated_cost_usd": null,
+    "price_per_million": {
+      "input": null,
+      "output": null
+    }
+  },
+  "metrics": {
+    "by_model_condition": {
+      "luna|target_only_mcq": {
+        "overall_accuracy": {
+          "value": 0.30952380952380953,
+          "numerator": 65,
+          "denominator": 210
+        },
+        "role_accuracy": {
+          "value": 0.38571428571428573,
+          "numerator": 81,
+          "denominator": 210
+        },
+        "chance_level": {
+          "value": 0.26666666666666666,
+          "numerator": 210,
+          "denominator": 210
+        },
+        "status_counts": {
+          "ok": 205,
+          "invalid": 5,
+          "abstain": 0,
+          "missing": 0,
+          "unmapped": 0
+        },
+        "by_referent_type": {
+          "addressee": {
+            "value": 0.40384615384615385,
+            "numerator": 21,
+            "denominator": 52
+          },
+          "speaker": {
+            "value": 0.9130434782608695,
+            "numerator": 21,
+            "denominator": 23
+          },
+          "third_party": {
+            "value": 0.17037037037037037,
+            "numerator": 23,
+            "denominator": 135
+          }
+        },
+        "by_referent_changed": {
+          "False": {
+            "value": 0.29714285714285715,
+            "numerator": 52,
+            "denominator": 175
+          },
+          "None": {
+            "value": 0.75,
+            "numerator": 3,
+            "denominator": 4
+          },
+          "True": {
+            "value": 0.3225806451612903,
+            "numerator": 10,
+            "denominator": 31
+          }
+        },
+        "by_speaker_changed": {
+          "False": {
+            "value": 0.25,
+            "numerator": 2,
+            "denominator": 8
+          },
+          "None": {
+            "value": 0.75,
+            "numerator": 3,
+            "denominator": 4
+          },
+          "True": {
+            "value": 0.30303030303030304,
+            "numerator": 60,
+            "denominator": 198
+          }
+        },
+        "by_role_changed": {
+          "False": {
+            "value": 0.1897810218978102,
+            "numerator": 26,
+            "denominator": 137
+          },
+          "None": {
+            "value": 0.75,
+            "numerator": 3,
+            "denominator": 4
+          },
+          "True": {
+            "value": 0.5217391304347826,
+            "numerator": 36,
+            "denominator": 69
+          }
+        },
+        "by_distractor_present": {
+          "False": {
+            "value": 0.34210526315789475,
+            "numerator": 52,
+            "denominator": 152
+          },
+          "True": {
+            "value": 0.22413793103448276,
+            "numerator": 13,
+            "denominator": 58
+          }
+        },
+        "by_turn_distance": {
+          "0": {
+            "value": 0.9375,
+            "numerator": 15,
+            "denominator": 16
+          },
+          "1": {
+            "value": 0.25,
+            "numerator": 30,
+            "denominator": 120
+          },
+          "2": {
+            "value": 0.15384615384615385,
+            "numerator": 2,
+            "denominator": 13
+          },
+          "3": {
+            "value": 0.25,
+            "numerator": 5,
+            "denominator": 20
+          },
+          "4": {
+            "value": 0.0,
+            "numerator": 0,
+            "denominator": 2
+          },
+          "None": {
+            "value": 0.3333333333333333,
+            "numerator": 13,
+            "denominator": 39
+          }
+        },
+        "by_dataset": {
+          "controlled": {
+            "value": 0.2976190476190476,
+            "numerator": 50,
+            "denominator": 168
+          },
+          "naturalistic": {
+            "value": 0.35714285714285715,
+            "numerator": 15,
+            "denominator": 42
+          }
+        },
+        "by_creation_method": {
+          "llm_authored": {
+            "value": 0.30952380952380953,
+            "numerator": 65,
+            "denominator": 210
+          }
+        },
+        "by_context_need": {
+          "None": {
+            "value": 0.30952380952380953,
+            "numerator": 65,
+            "denominator": 210
+          }
+        },
+        "by_linguistic_cue": {
+          "designed_semantic_role_constraint": {
+            "value": 0.14285714285714285,
+            "numerator": 6,
+            "denominator": 42
+          },
+          "none": {
+            "value": 0.3013698630136986,
+            "numerator": 22,
+            "denominator": 73
+          },
+          "target_evaluative_ending": {
+            "value": 0.32558139534883723,
+            "numerator": 14,
+            "denominator": 43
+          },
+          "target_hearsay_marker": {
+            "value": 0.16666666666666666,
+            "numerator": 6,
+            "denominator": 36
+          },
+          "target_intention_marker": {
+            "value": 1.0,
+            "numerator": 6,
+            "denominator": 6
+          },
+          "target_question_mark": {
+            "value": 0.4444444444444444,
+            "numerator": 8,
+            "denominator": 18
+          },
+          "target_request_marker": {
+            "value": 0.3333333333333333,
+            "numerator": 1,
+            "denominator": 3
+          },
+          "target_vocative": {
+            "value": 0.7368421052631579,
+            "numerator": 14,
+            "denominator": 19
+          }
+        },
+        "distractor_error_rate": {
+          "value": 0.22413793103448276,
+          "numerator": 13,
+          "denominator": 58
+        },
+        "role_confusion": {
+          "addressee": {
+            "addressee": 21,
+            "invalid": 3,
+            "speaker": 15,
+            "third_party": 13
+          },
+          "speaker": {
+            "addressee": 1,
+            "speaker": 21,
+            "third_party": 1
+          },
+          "third_party": {
+            "addressee": 16,
+            "invalid": 2,
+            "speaker": 78,
+            "third_party": 39
+          }
+        },
+        "candidate_slot_confusion": {
+          "E1": {
+            "E1": 29,
+            "E2": 5,
+            "E3": 6,
+            "E4": 10
+          },
+          "E2": {
+            "E1": 13,
+            "E2": 24,
+            "E3": 6,
+            "E4": 11,
+            "invalid": 3
+          },
+          "E3": {
+            "E1": 25,
+            "E2": 16,
+            "E3": 7,
+            "E4": 9,
+            "invalid": 1
+          },
+          "E4": {
+            "E1": 25,
+            "E2": 10,
+            "E3": 4,
+            "E4": 5,
+            "invalid": 1
+          }
+        },
+        "pair_consistency": {
+          "pair_accuracy": {
+            "value": 0.14516129032258066,
+            "numerator": 9,
+            "denominator": 62
+          },
+          "paired_harm": {
+            "value": 0.22580645161290322,
+            "numerator": 14,
+            "denominator": 62
+          },
+          "paired_recovery": {
+            "value": 0.04838709677419355,
+            "numerator": 3,
+            "denominator": 62
+          },
+          "n_pairs": 62,
+          "dropped_pairs": [
+            "XA001:base~distractor",
+            "XA001:shift~shift_distractor",
+            "XA004:base~distractor",
+            "XA004:shift~shift_distractor",
+            "XA005:base~distractor",
+            "XA005:shift~shift_distractor",
+            "XA006:base~distractor",
+            "XA006:shift~shift_distractor",
+            "XA007:base~distractor",
+            "XA007:shift~shift_distractor",
+            "XA009:base~distractor",
+            "XA009:shift~shift_distractor",
+            "XA010:base~distractor",
+            "XA010:shift~shift_distractor",
+            "XA011:base~distractor",
+            "XA011:shift~shift_distractor",
+            "XA012:base~distractor",
+            "XA012:shift~shift_distractor",
+            "XA013:base~distractor",
+            "XA013:shift~shift_distractor",
+            "XA014:base~distractor",
+            "XA014:shift~shift_distractor",
+            "XA015:base~distractor",
+            "XA015:shift~shift_distractor",
+            "XA016:base~distractor",
+            "XA016:shift~shift_distractor",
+            "XA017:base~distractor",
+            "XA017:shift~shift_distractor",
+            "XA018:base~distractor",
+            "XA018:shift~shift_distractor",
+            "XA019:base~distractor",
+            "XA019:shift~shift_distractor",
+            "XA020:base~distractor",
+            "XA020:shift~shift_distractor",
+            "XA023:base~distractor",
+            "XA023:shift~shift_distractor",
+            "XA024:base~distractor",
+            "XA024:shift~shift_distractor",
+            "XA025:base~distractor",
+            "XA025:shift~shift_distractor",
+            "XA029:base~distractor",
+            "XA029:shift~shift_distractor",
+            "XB001:speaker~addressee",
+            "XB001:third~third_distractor",
+            "XB003:speaker~addressee",
+            "XB003:third~third_distractor",
+            "XB004:third~third_distractor",
+            "XB006:speaker~addressee",
+            "XB006:third~third_distractor",
+            "XB010:speaker~addressee",
+            "XB010:third~third_distractor",
+            "XB012:addressee~third",
+            "XB012:third~third_distractor",
+            "XB013:speaker~addressee",
+            "XB013:third~third_distractor",
+            "XB014:speaker~addressee",
+            "XB014:third~third_distractor",
+            "XB015:speaker~addressee",
+            "XB016:speaker~addressee",
+            "XB017:speaker~addressee",
+            "XB017:third~third_distractor",
+            "XB018:third~third_distractor",
+            "XB019:speaker~addressee",
+            "XB019:third~third_distractor",
+            "XB021:speaker~addressee",
+            "XB021:third~third_distractor",
+            "XB022:speaker~addressee",
+            "XB022:third~third_distractor",
+            "XB023:speaker~addressee",
+            "XB023:third~third_distractor",
+            "XB024:speaker~addressee",
+            "XB024:third~third_distractor",
+            "XB025:speaker~addressee",
+            "XB025:third~third_distractor",
+            "XB026:speaker~addressee",
+            "XB026:third~third_distractor",
+            "XB027:speaker~addressee",
+            "XB027:third~third_distractor",
+            "XB028:speaker~addressee",
+            "XB028:third~third_distractor",
+            "XB029:speaker~addressee",
+            "XB029:third~third_distractor",
+            "XB030:third~third_distractor",
+            "XC001:keep_other~keep_same",
+            "XC001:shift_other~shift_same",
+            "XC005:keep_other~keep_same",
+            "XC005:shift_other~shift_same",
+            "XC006:keep_other~keep_same",
+            "XC006:shift_other~shift_same",
+            "XC007:keep_other~keep_same",
+            "XC007:shift_other~shift_same",
+            "XC010:keep_other~keep_same",
+            "XC010:shift_other~shift_same",
+            "XC012:keep_other~keep_same",
+            "XC012:shift_other~shift_same",
+            "XC014:keep_other~keep_same",
+            "XC014:shift_other~shift_same",
+            "XC015:keep_other~keep_same",
+            "XC015:shift_other~shift_same",
+            "XC016:keep_other~keep_same",
+            "XC016:shift_other~shift_same",
+            "XC017:keep_other~keep_same",
+            "XC017:shift_other~shift_same",
+            "XC018:keep_other~keep_same",
+            "XC018:shift_other~shift_same",
+            "XC019:keep_other~keep_same",
+            "XC019:shift_other~shift_same",
+            "XC020:keep_other~keep_same",
+            "XC020:shift_other~shift_same",
+            "XC021:keep_other~keep_same",
+            "XC021:shift_other~shift_same",
+            "XC022:keep_other~keep_same",
+            "XC022:shift_other~shift_same",
+            "XC024:keep_other~keep_same",
+            "XC024:shift_other~shift_same",
+            "XC025:keep_other~keep_same",
+            "XC025:shift_other~shift_same",
+            "XC026:keep_other~keep_same",
+            "XC026:shift_other~shift_same",
+            "XC027:keep_other~keep_same",
+            "XC027:shift_other~shift_same",
+            "XC028:keep_other~keep_same",
+            "XC028:shift_other~shift_same",
+            "XC030:keep_other~keep_same",
+            "XC030:shift_other~shift_same"
+          ],
+          "transitions": {
+            "both_correct": 9,
+            "base_correct_only": 14,
+            "variant_correct_only": 3,
+            "both_wrong": 36
+          }
+        },
+        "n_rows": 210,
+        "n_clusters": 136
+      }
+    },
+    "context_benefit": {}
+  }
+}

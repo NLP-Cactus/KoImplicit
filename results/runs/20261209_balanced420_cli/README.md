@@ -15,7 +15,20 @@
 
 형식 오류 26건, QA 이름 매핑 불가 6건은 오답에 포함했다. 무응답은 0건이다. 성공한 동일 payload의 캐시 재사용으로 결과 수와 실제 호출 수는 다르다. 호출 로그 4,605건 중 성공 응답 4,564건·실패 시도 41건이며, 감시 프로세스 내부의 추가 한도 대기 시도는 별도 `watch_events.jsonl`에 기록했다. 이 수치는 API 과금 내역이 아니다.
 
-CLI 버전은 Codex 0.167.0, Claude Code 2.1.337이다. 네 모델 모두 medium 설정을 사용했다. 원본 응답·캐시·검수자 원문·상세 분석은 Git 제외 규칙에 따라 로컬에 보관하고, 이 문서에는 집계 결과와 방법만 추적한다. 공유용 HTML·JSON·CSV는 로컬 `results/analysis/balanced420_cli.*`에 있다. 시나리오 단위 bootstrap 신뢰구간과 유형별 결과는 로컬 `analysis.json`을 따른다.
+CLI 버전은 Codex 0.167.0, Claude Code 2.1.337이다. 네 모델 모두 medium 설정을 사용했다. 2026-12-10 팀 공유 요청에 따라 이 실험의 원본 응답, 캐시, 입력, 프롬프트, 상세 분석과 공유용 HTML·JSON·CSV를 Git 추적에 포함했다. 개인 검수 원문과 다른 프로젝트의 참고 보고서는 계속 제외한다. 시나리오 단위 bootstrap 신뢰구간과 유형별 결과는 `analysis.json`을 따른다.
+
+## 발표자료 제작 시 먼저 볼 파일
+
+| 목적 | 파일 |
+|---|---|
+| 결과를 한눈에 보기 | [결과 HTML](../../analysis/balanced420_cli.html) |
+| 모델별 정확도, 신뢰구간, 문맥 이득, 기준선, 유형별 지표 | [analysis.json](analysis.json) |
+| 문항별 정답, 모델 답변, 출력 원문, 채점 상태 | [문항별 CSV](per_sample.csv) |
+| 각 모델과 조건의 결과만 확인 | `<모델>/<조건>_0/metrics.json`, `<모델>/<조건>_1/metrics.json` (각 210개씩 두 묶음) |
+| 입력과 실행 설정 확인 | [plan.json](plan.json), `inputs/`, `mcq_v1.json`, `qa_v1.json` |
+| 한도 재개 및 원문 응답 감사 | `watch_events.jsonl`, `<모델>/<조건>_<묶음>/calls.jsonl`, `responses.jsonl`, `cache/` |
+
+모델 폴더 이름은 `luna`, `sol`, `haiku`, `sonnet`이다. 조건은 `target_only_mcq`, `full_mcq`, `full_qa`다. 슬라이드에는 210개짜리 한 묶음의 점수가 아닌, 두 묶음을 합친 `analysis.json`의 420개 기준 점수를 사용한다. 저장된 캐시를 삭제한 뒤 원문 답을 다시 생성하는 것은 이번 기록의 재현이 아니다.
 
 ## 고정한 방법
 

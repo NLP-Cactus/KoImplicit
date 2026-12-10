@@ -1,0 +1,22 @@
+{
+  "verified_at": "2026-12-09T23:44:59.793987+00:00",
+  "jobs": 5040,
+  "unique_jobs": 5040,
+  "rows_per_model_condition": {
+    "luna/target_only_mcq": 420,
+    "luna/full_mcq": 420,
+    "luna/full_qa": 420,
+    "sol/target_only_mcq": 420,
+    "sol/full_mcq": 420,
+    "sol/full_qa": 420,
+    "haiku/target_only_mcq": 420,
+    "haiku/full_mcq": 420,
+    "haiku/full_qa": 420,
+    "sonnet/target_only_mcq": 420,
+    "sonnet/full_mcq": 420,
+    "sonnet/full_qa": 420
+  },
+  "source_hashes_match": true,
+  "n_structural_pair_rows": 2496,
+  "unit_tests_before_run": 95
+}

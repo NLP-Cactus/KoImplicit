@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-09T23:45:15.755754+00:00",
+  "channel": "local macOS notification",
+  "osascript_exit_code": 0,
+  "stderr": "",
+  "note": "Delivery visibility depends on macOS notification permissions; no automatic chat message was sent."
+}

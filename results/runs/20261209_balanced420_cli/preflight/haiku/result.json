@@ -1,0 +1,17 @@
+{
+  "response": {
+    "raw_text": "{\"entity_id\": \"E2\"}",
+    "input_tokens": 30752,
+    "output_tokens": 14,
+    "finish_reason": "end_turn",
+    "model": "claude-haiku-5-5",
+    "request_id": "b5a028a2-6514-446c-a024-93344b0f3d99",
+    "cli_cost_usd": 0.0061572,
+    "num_turns": 1,
+    "latency_ms": 4820,
+    "cli_version": "2.1.337 (Claude Code)",
+    "system_prompt_mode": "replaced"
+  },
+  "retries": 0,
+  "error": null
+}

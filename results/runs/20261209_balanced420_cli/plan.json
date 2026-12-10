@@ -1,0 +1,141 @@
+{
+  "created_at": "2026-12-09T13:33:01.985106+00:00",
+  "models": {
+    "luna": {
+      "provider": "codex_cli",
+      "model_id": "gpt-6-luna",
+      "decoding": {
+        "reasoning_effort": "medium",
+        "timeout": 180
+      },
+      "adapter_options": {},
+      "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+      "price_per_million": {
+        "input": null,
+        "output": null
+      },
+      "seed_supported": false,
+      "note": "Codex 구독 CLI(codex exec --json). 개발·pilot 점검용. Codex 에이전트 시스템 프롬프트가 항상 붙어 입력 토큰에 포함된다. model_id는 ~/.codex/config.toml 기본값 기준이며 실행 전에 확인한다",
+      "model_label": "luna",
+      "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+      "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+      "structured": true
+    },
+    "sol": {
+      "provider": "codex_cli",
+      "model_id": "gpt-6.2-sol",
+      "decoding": {
+        "reasoning_effort": "medium",
+        "timeout": 180
+      },
+      "adapter_options": {},
+      "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+      "price_per_million": {
+        "input": null,
+        "output": null
+      },
+      "seed_supported": false,
+      "note": "Codex 구독 CLI(codex exec --json). 개발·pilot 점검용. Codex 에이전트 시스템 프롬프트가 항상 붙어 입력 토큰에 포함된다. model_id는 ~/.codex/config.toml 기본값 기준이며 실행 전에 확인한다",
+      "model_label": "sol",
+      "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+      "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+      "structured": true
+    },
+    "haiku": {
+      "provider": "claude_cli",
+      "model_id": "claude-haiku-5-5",
+      "decoding": {
+        "effort": "medium",
+        "timeout": 180
+      },
+      "adapter_options": {},
+      "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+      "price_per_million": {
+        "input": null,
+        "output": null
+      },
+      "seed_supported": false,
+      "note": "Claude Code 구독 CLI(claude -p). 개발·pilot 점검용. system이 있으면 Claude Code 기본 시스템 프롬프트를 대체한다. 비용은 CLI가 보고한 cli_cost_usd를 responses.jsonl에서 본다",
+      "model_label": "haiku",
+      "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+      "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+      "structured": true
+    },
+    "sonnet": {
+      "provider": "claude_cli",
+      "model_id": "claude-sonnet-5-5",
+      "decoding": {
+        "effort": "medium",
+        "timeout": 180
+      },
+      "adapter_options": {},
+      "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+      "price_per_million": {
+        "input": null,
+        "output": null
+      },
+      "seed_supported": false,
+      "note": "Claude Code 구독 CLI, Sonnet. 모델 검수자(사람 검수 대체)용",
+      "model_label": "sonnet",
+      "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+      "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+      "structured": true
+    }
+  },
+  "conditions": [
+    "target_only_mcq",
+    "full_mcq",
+    "full_qa"
+  ],
+  "seed": 20261209,
+  "n_items": 420,
+  "planned_calls": 5040,
+  "hashes": {
+    "datasets/expansion420_balanced_v1/dialogues.jsonl": "ad2e1f812c1be555ee3a21a097d193b05f0a67d5eef791e8a0c526863ebd7df1",
+    "datasets/expansion420_balanced_v1/labels.jsonl": "aa29bea6ad8664422e47ed37cde11338d9dec9031d8312ee7bb95196e8fe7f4b",
+    "datasets/expansion420_balanced_v1/selection_manifest.json": "18a41b8759a0651f190c628c3048cdfad2985c4aa598c802e256ffdad18c64cc",
+    "datasets/expansion420_balanced_v1/pairs.json": "7ec627b826d09947ad0d5f78135f52e7190e9c02903f609eae59cd7ff0fac046",
+    "data/processed/expansion420_balanced_v1/items.jsonl": "8fa072c5e59ce2b66e17ccb4fc40a744949a17d082b857d69957994e2d85e63c",
+    "data/processed/expansion420_balanced_v1/gold.jsonl": "9c4b0776d9795c3816b79f324e94b601cc29786a402bb3c51af62c7d4f0def67",
+    "results/runs/20261209_balanced420_cli/mcq_v1.json": "467e1894670f1f1d25da76e3e4bdebdac6ba7d4d48215b2309637403392a54b1",
+    "results/runs/20261209_balanced420_cli/qa_v1.json": "335ca69d7fd5f3ba6f988732468db28091223b05bd958fc4aec57216be6661f9",
+    "scripts/run_balanced420.py": "9e30bd31213f16b31c228c25c247e08422946cbdee2d69f3ec4a77003b504cf5",
+    "results/runs/20261209_balanced420_cli/inputs/items_1.jsonl": "ee1cdeb90ca288b2ee4ac091d139e0f45cf207d7fb8a2403d1245de3c15ba389",
+    "results/runs/20261209_balanced420_cli/inputs/items_0.jsonl": "c50cd5dc70a30c49f50d34e43b447977ad8c9cb162b6425352b8fd3b674e91ed",
+    "results/runs/20261209_balanced420_cli/inputs/gold_0.jsonl": "20c887ff5563f526a6396284bc0b38a93f842511c5c0897e04906488e4fc481b",
+    "results/runs/20261209_balanced420_cli/inputs/gold_1.jsonl": "3fc5c32fc2e6a71acba7fa839e1a96674fd4b5ef4ae12b570976082960d0cf8b"
+  },
+  "concurrency": 8,
+  "shards_per_model": 2,
+  "allow_unreviewed": true,
+  "contains_unreviewed": true,
+  "official_evaluation": false,
+  "protocol": "Fresh CLI session per item, empty temporary working directory, no previous conversation. All target-only before Full MCQ, then QA. Same candidate order in MCQ conditions. Model IDs fixed, no aliases or fallback. Medium effort within each CLI, not equal compute across providers.",
+  "preflight": "One existing development item per model, transport/model identity check only, no item or prompt tuning based on answers.",
+  "scoring": "Existing structured MCQ parser and QA name mapper. Invalid/abstain/unmapped/missing scored wrong; report status separately. No answer-based retries or repairs. Transient transport failures retry at most twice; persistent infrastructure failure stops a shard. Raw call attempts append-only; successful payload cache reused on resume.",
+  "analysis": {
+    "bootstrap_clusters": "scenario_id",
+    "n_boot": 2000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "primary": "accuracy and paired full_mcq-minus-target_only_mcq",
+    "subgroups": [
+      "group",
+      "gold_role",
+      "referent_changed",
+      "speaker_changed",
+      "distractor_present",
+      "dataset"
+    ],
+    "pairs": "208 structural-single pairs exploratory only; exclude 4 compound from single-variable summaries. Human minimal-pair validation incomplete.",
+    "qa": "Report unmapped separately; no automatic gold-aware correction. Preserve raw answers for blind manual review.",
+    "failures": "If missing responses occur, also report paired MCQ common-response subset."
+  },
+  "limitations": [
+    "All 420 candidate; human follow-up on 25 selected items only.",
+    "Generated/reviewed with related models, not independent natural corpus. Sonnet evaluation overlaps review model.",
+    "Subscription CLI environment comparison, not isolated API model comparison.",
+    "One candidate-order seed and one run per condition; no repeated-decoding or candidate-order robustness run.",
+    "Balanced group item counts, not independent scenario counts or overall role counts."
+  ]
+}

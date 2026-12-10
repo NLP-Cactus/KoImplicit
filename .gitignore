@@ -15,6 +15,9 @@ Thumbs.db
 # Downloaded individual human review responses stay private.
 /review_*.json
 
+# Format reference from a separate project; never publish its contents.
+/사물인터넷 Project 2 최종보고서 보완 초안.docx
+
 # Corpus text, derived annotations, source IDs and model outputs are private
 # until the applicable agreement and publication scope have been checked.
 data/**/*
@@ -29,3 +32,11 @@ results/**/*
 !results/**/
 !results/**/.gitkeep
 !results/**/README.md
+
+# Team-requested publication of this experiment's inputs and full results.
+!data/processed/expansion420_balanced_v1/**
+!results/runs/20261209_balanced420_cli/**
+results/runs/20261209_balanced420_cli/*.lock
+!results/analysis/balanced420_cli.html
+!results/analysis/balanced420_cli.json
+!results/analysis/balanced420_cli.csv

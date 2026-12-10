@@ -1,0 +1,2075 @@
+{
+  "status": "candidate_subscription_cli_exploratory",
+  "execution": {
+    "calls": 4605,
+    "successful_responses": 4564,
+    "error_attempts": 41,
+    "statuses": {
+      "ok": 5008,
+      "invalid": 26,
+      "abstain": 0,
+      "missing": 0,
+      "unmapped": 6
+    },
+    "cli_versions": [
+      "2.1.337 (Claude Code)",
+      "codex-cli 0.167.0"
+    ],
+    "dataset_unchanged": true
+  },
+  "models": {
+    "luna": {
+      "model_id": "gpt-6-luna",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.30238095238095236,
+          "numerator": 127,
+          "denominator": 420,
+          "statuses": {
+            "ok": 406,
+            "invalid": 14,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.30238095238095236,
+            "ci_low": 0.2565217391304348,
+            "ci_high": 0.35034845123376296,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 0.9619047619047619,
+          "numerator": 404,
+          "denominator": 420,
+          "statuses": {
+            "ok": 417,
+            "invalid": 3,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9619047619047619,
+            "ci_low": 0.9386781732418524,
+            "ci_high": 0.981569983865695,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.9595238095238096,
+          "numerator": 403,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9595238095238096,
+            "ci_low": 0.9351829594017095,
+            "ci_high": 0.9794555493430249,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.6595238095238095,
+        "ci_low": 0.6077436047143945,
+        "ci_high": 0.7084389409489811,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    },
+    "sol": {
+      "model_id": "gpt-6.2-sol",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3476190476190476,
+          "numerator": 146,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.3476190476190476,
+            "ci_low": 0.2957612340710932,
+            "ci_high": 0.39951616279332897,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 420,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.9976190476190476,
+          "numerator": 419,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9976190476190476,
+            "ci_low": 0.9925,
+            "ci_high": 1.0,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.6523809523809524,
+        "ci_low": 0.6004838372066711,
+        "ci_high": 0.7042387659289067,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    },
+    "haiku": {
+      "model_id": "claude-haiku-5-5",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.22857142857142856,
+          "numerator": 96,
+          "denominator": 420,
+          "statuses": {
+            "ok": 418,
+            "invalid": 2,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.22857142857142856,
+            "ci_low": 0.1875,
+            "ci_high": 0.27415444624705315,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 0.5523809523809524,
+          "numerator": 232,
+          "denominator": 420,
+          "statuses": {
+            "ok": 414,
+            "invalid": 6,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.5523809523809524,
+            "ci_low": 0.4988062491693008,
+            "ci_high": 0.6096502416756175,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.4595238095238095,
+          "numerator": 193,
+          "denominator": 420,
+          "statuses": {
+            "ok": 415,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 5
+          },
+          "ci": {
+            "point": 0.4595238095238095,
+            "ci_low": 0.4044066107751512,
+            "ci_high": 0.5165885868050084,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.3238095238095238,
+        "ci_low": 0.2562138704725824,
+        "ci_high": 0.39150972803839457,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    },
+    "sonnet": {
+      "model_id": "claude-sonnet-5-5",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.38571428571428573,
+          "numerator": 162,
+          "denominator": 420,
+          "statuses": {
+            "ok": 419,
+            "invalid": 1,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.38571428571428573,
+            "ci_low": 0.33164461194863204,
+            "ci_high": 0.4401936286319375,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_mcq": {
+          "value": 0.9571428571428572,
+          "numerator": 402,
+          "denominator": 420,
+          "statuses": {
+            "ok": 420,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 0
+          },
+          "ci": {
+            "point": 0.9571428571428572,
+            "ci_low": 0.9336527436527435,
+            "ci_high": 0.9775027985074627,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        },
+        "full_qa": {
+          "value": 0.9809523809523809,
+          "numerator": 412,
+          "denominator": 420,
+          "statuses": {
+            "ok": 419,
+            "invalid": 0,
+            "abstain": 0,
+            "missing": 0,
+            "unmapped": 1
+          },
+          "ci": {
+            "point": 0.9809523809523809,
+            "ci_low": 0.963590018425342,
+            "ci_high": 0.9950384401997305,
+            "n_rows": 420,
+            "n_clusters": 178,
+            "n_boot": 2000,
+            "n_undefined": 0
+          }
+        }
+      },
+      "context_benefit": {
+        "point": 0.5714285714285714,
+        "ci_low": 0.5142163328266118,
+        "ci_high": 0.629156010230179,
+        "n_rows": 1260,
+        "n_clusters": 178,
+        "n_boot": 2000,
+        "n_undefined": 0
+      }
+    }
+  },
+  "baselines": {
+    "most_recent_entity": {
+      "value": 0.5595238095238095,
+      "numerator": 235,
+      "denominator": 420
+    },
+    "current_speaker": {
+      "value": 0.11666666666666667,
+      "numerator": 49,
+      "denominator": 420
+    },
+    "current_addressee": {
+      "value": 0.24523809523809523,
+      "numerator": 103,
+      "denominator": 420
+    }
+  },
+  "subgroups": [
+    {
+      "model": "luna",
+      "dimension": "group",
+      "value": "A",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.20238095238095238,
+          "numerator": 17,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "group",
+      "value": "B",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2619047619047619,
+          "numerator": 22,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.8928571428571429,
+          "numerator": 75,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.8928571428571429,
+          "numerator": 75,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "group",
+      "value": "C",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.14285714285714285,
+          "numerator": 12,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.9761904761904762,
+          "numerator": 82,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9523809523809523,
+          "numerator": 80,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "group",
+      "value": "D",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.44047619047619047,
+          "numerator": 37,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.9404761904761905,
+          "numerator": 79,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9523809523809523,
+          "numerator": 80,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "group",
+      "value": "N",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.4642857142857143,
+          "numerator": 39,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "gold_role",
+      "value": "addressee",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3904761904761905,
+          "numerator": 41,
+          "denominator": 105
+        },
+        "full_mcq": {
+          "value": 0.9523809523809523,
+          "numerator": 100,
+          "denominator": 105
+        },
+        "full_qa": {
+          "value": 0.9904761904761905,
+          "numerator": 104,
+          "denominator": 105
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "gold_role",
+      "value": "speaker",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.9387755102040817,
+          "numerator": 46,
+          "denominator": 49
+        },
+        "full_mcq": {
+          "value": 0.9591836734693877,
+          "numerator": 47,
+          "denominator": 49
+        },
+        "full_qa": {
+          "value": 0.9795918367346939,
+          "numerator": 48,
+          "denominator": 49
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "gold_role",
+      "value": "third_party",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.15037593984962405,
+          "numerator": 40,
+          "denominator": 266
+        },
+        "full_mcq": {
+          "value": 0.9661654135338346,
+          "numerator": 257,
+          "denominator": 266
+        },
+        "full_qa": {
+          "value": 0.943609022556391,
+          "numerator": 251,
+          "denominator": 266
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "referent_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.28,
+          "numerator": 98,
+          "denominator": 350
+        },
+        "full_mcq": {
+          "value": 0.96,
+          "numerator": 336,
+          "denominator": 350
+        },
+        "full_qa": {
+          "value": 0.9542857142857143,
+          "numerator": 334,
+          "denominator": 350
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "referent_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.7777777777777778,
+          "numerator": 7,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "referent_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.36065573770491804,
+          "numerator": 22,
+          "denominator": 61
+        },
+        "full_mcq": {
+          "value": 0.9672131147540983,
+          "numerator": 59,
+          "denominator": 61
+        },
+        "full_qa": {
+          "value": 0.9836065573770492,
+          "numerator": 60,
+          "denominator": 61
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "speaker_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.15517241379310345,
+          "numerator": 9,
+          "denominator": 58
+        },
+        "full_mcq": {
+          "value": 0.9827586206896551,
+          "numerator": 57,
+          "denominator": 58
+        },
+        "full_qa": {
+          "value": 0.9655172413793104,
+          "numerator": 56,
+          "denominator": 58
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "speaker_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.7777777777777778,
+          "numerator": 7,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "speaker_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.31444759206798867,
+          "numerator": 111,
+          "denominator": 353
+        },
+        "full_mcq": {
+          "value": 0.9575070821529745,
+          "numerator": 338,
+          "denominator": 353
+        },
+        "full_qa": {
+          "value": 0.9575070821529745,
+          "numerator": 338,
+          "denominator": 353
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "distractor_present",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.358974358974359,
+          "numerator": 98,
+          "denominator": 273
+        },
+        "full_mcq": {
+          "value": 0.9706959706959707,
+          "numerator": 265,
+          "denominator": 273
+        },
+        "full_qa": {
+          "value": 0.9743589743589743,
+          "numerator": 266,
+          "denominator": 273
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "distractor_present",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.19727891156462585,
+          "numerator": 29,
+          "denominator": 147
+        },
+        "full_mcq": {
+          "value": 0.9455782312925171,
+          "numerator": 139,
+          "denominator": 147
+        },
+        "full_qa": {
+          "value": 0.9319727891156463,
+          "numerator": 137,
+          "denominator": 147
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "dataset",
+      "value": "controlled",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2619047619047619,
+          "numerator": 88,
+          "denominator": 336
+        },
+        "full_mcq": {
+          "value": 0.9523809523809523,
+          "numerator": 320,
+          "denominator": 336
+        },
+        "full_qa": {
+          "value": 0.9494047619047619,
+          "numerator": 319,
+          "denominator": 336
+        }
+      }
+    },
+    {
+      "model": "luna",
+      "dimension": "dataset",
+      "value": "naturalistic",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.4642857142857143,
+          "numerator": 39,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "group",
+      "value": "A",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.27380952380952384,
+          "numerator": 23,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "group",
+      "value": "B",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.27380952380952384,
+          "numerator": 23,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9880952380952381,
+          "numerator": 83,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "group",
+      "value": "C",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.23809523809523808,
+          "numerator": 20,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "group",
+      "value": "D",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.5238095238095238,
+          "numerator": 44,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "group",
+      "value": "N",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.42857142857142855,
+          "numerator": 36,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "gold_role",
+      "value": "addressee",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.37142857142857144,
+          "numerator": 39,
+          "denominator": 105
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 105,
+          "denominator": 105
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 105,
+          "denominator": 105
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "gold_role",
+      "value": "speaker",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 1.0,
+          "numerator": 49,
+          "denominator": 49
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 49,
+          "denominator": 49
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 49,
+          "denominator": 49
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "gold_role",
+      "value": "third_party",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.21804511278195488,
+          "numerator": 58,
+          "denominator": 266
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 266,
+          "denominator": 266
+        },
+        "full_qa": {
+          "value": 0.9962406015037594,
+          "numerator": 265,
+          "denominator": 266
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "referent_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.32,
+          "numerator": 112,
+          "denominator": 350
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 350,
+          "denominator": 350
+        },
+        "full_qa": {
+          "value": 0.9971428571428571,
+          "numerator": 349,
+          "denominator": 350
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "referent_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.8888888888888888,
+          "numerator": 8,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "referent_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.4262295081967213,
+          "numerator": 26,
+          "denominator": 61
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 61,
+          "denominator": 61
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 61,
+          "denominator": 61
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "speaker_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.27586206896551724,
+          "numerator": 16,
+          "denominator": 58
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 58,
+          "denominator": 58
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 58,
+          "denominator": 58
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "speaker_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.8888888888888888,
+          "numerator": 8,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "speaker_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.34560906515580736,
+          "numerator": 122,
+          "denominator": 353
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 353,
+          "denominator": 353
+        },
+        "full_qa": {
+          "value": 0.9971671388101983,
+          "numerator": 352,
+          "denominator": 353
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "distractor_present",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.41025641025641024,
+          "numerator": 112,
+          "denominator": 273
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 273,
+          "denominator": 273
+        },
+        "full_qa": {
+          "value": 0.9963369963369964,
+          "numerator": 272,
+          "denominator": 273
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "distractor_present",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.23129251700680273,
+          "numerator": 34,
+          "denominator": 147
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 147,
+          "denominator": 147
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 147,
+          "denominator": 147
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "dataset",
+      "value": "controlled",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3273809523809524,
+          "numerator": 110,
+          "denominator": 336
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 336,
+          "denominator": 336
+        },
+        "full_qa": {
+          "value": 0.9970238095238095,
+          "numerator": 335,
+          "denominator": 336
+        }
+      }
+    },
+    {
+      "model": "sol",
+      "dimension": "dataset",
+      "value": "naturalistic",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.42857142857142855,
+          "numerator": 36,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "group",
+      "value": "A",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.08333333333333333,
+          "numerator": 7,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.5,
+          "numerator": 42,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.35714285714285715,
+          "numerator": 30,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "group",
+      "value": "B",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.27380952380952384,
+          "numerator": 23,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.5119047619047619,
+          "numerator": 43,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.44047619047619047,
+          "numerator": 37,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "group",
+      "value": "C",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.11904761904761904,
+          "numerator": 10,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.7142857142857143,
+          "numerator": 60,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.4523809523809524,
+          "numerator": 38,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "group",
+      "value": "D",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3333333333333333,
+          "numerator": 28,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.40476190476190477,
+          "numerator": 34,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.5238095238095238,
+          "numerator": 44,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "group",
+      "value": "N",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3333333333333333,
+          "numerator": 28,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.6309523809523809,
+          "numerator": 53,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.5238095238095238,
+          "numerator": 44,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "gold_role",
+      "value": "addressee",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.22857142857142856,
+          "numerator": 24,
+          "denominator": 105
+        },
+        "full_mcq": {
+          "value": 0.41904761904761906,
+          "numerator": 44,
+          "denominator": 105
+        },
+        "full_qa": {
+          "value": 0.5523809523809524,
+          "numerator": 58,
+          "denominator": 105
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "gold_role",
+      "value": "speaker",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 1.0,
+          "numerator": 49,
+          "denominator": 49
+        },
+        "full_mcq": {
+          "value": 0.8979591836734694,
+          "numerator": 44,
+          "denominator": 49
+        },
+        "full_qa": {
+          "value": 0.5918367346938775,
+          "numerator": 29,
+          "denominator": 49
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "gold_role",
+      "value": "third_party",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.08646616541353383,
+          "numerator": 23,
+          "denominator": 266
+        },
+        "full_mcq": {
+          "value": 0.5413533834586466,
+          "numerator": 144,
+          "denominator": 266
+        },
+        "full_qa": {
+          "value": 0.39849624060150374,
+          "numerator": 106,
+          "denominator": 266
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "referent_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2057142857142857,
+          "numerator": 72,
+          "denominator": 350
+        },
+        "full_mcq": {
+          "value": 0.5314285714285715,
+          "numerator": 186,
+          "denominator": 350
+        },
+        "full_qa": {
+          "value": 0.4514285714285714,
+          "numerator": 158,
+          "denominator": 350
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "referent_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.5555555555555556,
+          "numerator": 5,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 0.5555555555555556,
+          "numerator": 5,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 0.7777777777777778,
+          "numerator": 7,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "referent_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3114754098360656,
+          "numerator": 19,
+          "denominator": 61
+        },
+        "full_mcq": {
+          "value": 0.6721311475409836,
+          "numerator": 41,
+          "denominator": 61
+        },
+        "full_qa": {
+          "value": 0.45901639344262296,
+          "numerator": 28,
+          "denominator": 61
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "speaker_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.1724137931034483,
+          "numerator": 10,
+          "denominator": 58
+        },
+        "full_mcq": {
+          "value": 0.6896551724137931,
+          "numerator": 40,
+          "denominator": 58
+        },
+        "full_qa": {
+          "value": 0.5344827586206896,
+          "numerator": 31,
+          "denominator": 58
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "speaker_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.5555555555555556,
+          "numerator": 5,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 0.5555555555555556,
+          "numerator": 5,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 0.7777777777777778,
+          "numerator": 7,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "speaker_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.22946175637393768,
+          "numerator": 81,
+          "denominator": 353
+        },
+        "full_mcq": {
+          "value": 0.5297450424929179,
+          "numerator": 187,
+          "denominator": 353
+        },
+        "full_qa": {
+          "value": 0.43909348441926344,
+          "numerator": 155,
+          "denominator": 353
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "distractor_present",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2893772893772894,
+          "numerator": 79,
+          "denominator": 273
+        },
+        "full_mcq": {
+          "value": 0.5897435897435898,
+          "numerator": 161,
+          "denominator": 273
+        },
+        "full_qa": {
+          "value": 0.4652014652014652,
+          "numerator": 127,
+          "denominator": 273
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "distractor_present",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.11564625850340136,
+          "numerator": 17,
+          "denominator": 147
+        },
+        "full_mcq": {
+          "value": 0.48299319727891155,
+          "numerator": 71,
+          "denominator": 147
+        },
+        "full_qa": {
+          "value": 0.4489795918367347,
+          "numerator": 66,
+          "denominator": 147
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "dataset",
+      "value": "controlled",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.20238095238095238,
+          "numerator": 68,
+          "denominator": 336
+        },
+        "full_mcq": {
+          "value": 0.5327380952380952,
+          "numerator": 179,
+          "denominator": 336
+        },
+        "full_qa": {
+          "value": 0.44345238095238093,
+          "numerator": 149,
+          "denominator": 336
+        }
+      }
+    },
+    {
+      "model": "haiku",
+      "dimension": "dataset",
+      "value": "naturalistic",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3333333333333333,
+          "numerator": 28,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.6309523809523809,
+          "numerator": 53,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.5238095238095238,
+          "numerator": 44,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "group",
+      "value": "A",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.34523809523809523,
+          "numerator": 29,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.9880952380952381,
+          "numerator": 83,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "group",
+      "value": "B",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2619047619047619,
+          "numerator": 22,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.8690476190476191,
+          "numerator": 73,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9285714285714286,
+          "numerator": 78,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "group",
+      "value": "C",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2619047619047619,
+          "numerator": 22,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "group",
+      "value": "D",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.5476190476190477,
+          "numerator": 46,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 0.9285714285714286,
+          "numerator": 78,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9880952380952381,
+          "numerator": 83,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "group",
+      "value": "N",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.5119047619047619,
+          "numerator": 43,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9880952380952381,
+          "numerator": 83,
+          "denominator": 84
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "gold_role",
+      "value": "addressee",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.4380952380952381,
+          "numerator": 46,
+          "denominator": 105
+        },
+        "full_mcq": {
+          "value": 0.8952380952380953,
+          "numerator": 94,
+          "denominator": 105
+        },
+        "full_qa": {
+          "value": 0.9523809523809523,
+          "numerator": 100,
+          "denominator": 105
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "gold_role",
+      "value": "speaker",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.8571428571428571,
+          "numerator": 42,
+          "denominator": 49
+        },
+        "full_mcq": {
+          "value": 0.9795918367346939,
+          "numerator": 48,
+          "denominator": 49
+        },
+        "full_qa": {
+          "value": 0.9795918367346939,
+          "numerator": 48,
+          "denominator": 49
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "gold_role",
+      "value": "third_party",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.2781954887218045,
+          "numerator": 74,
+          "denominator": 266
+        },
+        "full_mcq": {
+          "value": 0.9774436090225563,
+          "numerator": 260,
+          "denominator": 266
+        },
+        "full_qa": {
+          "value": 0.9924812030075187,
+          "numerator": 264,
+          "denominator": 266
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "referent_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3628571428571429,
+          "numerator": 127,
+          "denominator": 350
+        },
+        "full_mcq": {
+          "value": 0.9485714285714286,
+          "numerator": 332,
+          "denominator": 350
+        },
+        "full_qa": {
+          "value": 0.9771428571428571,
+          "numerator": 342,
+          "denominator": 350
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "referent_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.8888888888888888,
+          "numerator": 8,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "referent_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.4426229508196721,
+          "numerator": 27,
+          "denominator": 61
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 61,
+          "denominator": 61
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 61,
+          "denominator": 61
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "speaker_changed",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3103448275862069,
+          "numerator": 18,
+          "denominator": 58
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 58,
+          "denominator": 58
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 58,
+          "denominator": 58
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "speaker_changed",
+      "value": "None",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.8888888888888888,
+          "numerator": 8,
+          "denominator": 9
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        },
+        "full_qa": {
+          "value": 1.0,
+          "numerator": 9,
+          "denominator": 9
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "speaker_changed",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.38526912181303113,
+          "numerator": 136,
+          "denominator": 353
+        },
+        "full_mcq": {
+          "value": 0.9490084985835694,
+          "numerator": 335,
+          "denominator": 353
+        },
+        "full_qa": {
+          "value": 0.9773371104815864,
+          "numerator": 345,
+          "denominator": 353
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "distractor_present",
+      "value": "False",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.4468864468864469,
+          "numerator": 122,
+          "denominator": 273
+        },
+        "full_mcq": {
+          "value": 0.9597069597069597,
+          "numerator": 262,
+          "denominator": 273
+        },
+        "full_qa": {
+          "value": 0.9853479853479854,
+          "numerator": 269,
+          "denominator": 273
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "distractor_present",
+      "value": "True",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.272108843537415,
+          "numerator": 40,
+          "denominator": 147
+        },
+        "full_mcq": {
+          "value": 0.9523809523809523,
+          "numerator": 140,
+          "denominator": 147
+        },
+        "full_qa": {
+          "value": 0.9727891156462585,
+          "numerator": 143,
+          "denominator": 147
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "dataset",
+      "value": "controlled",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.3541666666666667,
+          "numerator": 119,
+          "denominator": 336
+        },
+        "full_mcq": {
+          "value": 0.9464285714285714,
+          "numerator": 318,
+          "denominator": 336
+        },
+        "full_qa": {
+          "value": 0.9791666666666666,
+          "numerator": 329,
+          "denominator": 336
+        }
+      }
+    },
+    {
+      "model": "sonnet",
+      "dimension": "dataset",
+      "value": "naturalistic",
+      "conditions": {
+        "target_only_mcq": {
+          "value": 0.5119047619047619,
+          "numerator": 43,
+          "denominator": 84
+        },
+        "full_mcq": {
+          "value": 1.0,
+          "numerator": 84,
+          "denominator": 84
+        },
+        "full_qa": {
+          "value": 0.9880952380952381,
+          "numerator": 83,
+          "denominator": 84
+        }
+      }
+    }
+  ],
+  "pair_note": "208 structural-single pairs, exploratory only; four compound pairs excluded. Not human-validated minimal pairs.",
+  "plan": {
+    "created_at": "2026-12-09T13:33:01.985106+00:00",
+    "models": {
+      "luna": {
+        "provider": "codex_cli",
+        "model_id": "gpt-6-luna",
+        "decoding": {
+          "reasoning_effort": "medium",
+          "timeout": 180
+        },
+        "adapter_options": {},
+        "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+        "price_per_million": {
+          "input": null,
+          "output": null
+        },
+        "seed_supported": false,
+        "note": "Codex 구독 CLI(codex exec --json). 개발·pilot 점검용. Codex 에이전트 시스템 프롬프트가 항상 붙어 입력 토큰에 포함된다. model_id는 ~/.codex/config.toml 기본값 기준이며 실행 전에 확인한다",
+        "model_label": "luna",
+        "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+        "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+        "structured": true
+      },
+      "sol": {
+        "provider": "codex_cli",
+        "model_id": "gpt-6.2-sol",
+        "decoding": {
+          "reasoning_effort": "medium",
+          "timeout": 180
+        },
+        "adapter_options": {},
+        "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+        "price_per_million": {
+          "input": null,
+          "output": null
+        },
+        "seed_supported": false,
+        "note": "Codex 구독 CLI(codex exec --json). 개발·pilot 점검용. Codex 에이전트 시스템 프롬프트가 항상 붙어 입력 토큰에 포함된다. model_id는 ~/.codex/config.toml 기본값 기준이며 실행 전에 확인한다",
+        "model_label": "sol",
+        "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+        "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+        "structured": true
+      },
+      "haiku": {
+        "provider": "claude_cli",
+        "model_id": "claude-haiku-5-5",
+        "decoding": {
+          "effort": "medium",
+          "timeout": 180
+        },
+        "adapter_options": {},
+        "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+        "price_per_million": {
+          "input": null,
+          "output": null
+        },
+        "seed_supported": false,
+        "note": "Claude Code 구독 CLI(claude -p). 개발·pilot 점검용. system이 있으면 Claude Code 기본 시스템 프롬프트를 대체한다. 비용은 CLI가 보고한 cli_cost_usd를 responses.jsonl에서 본다",
+        "model_label": "haiku",
+        "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+        "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+        "structured": true
+      },
+      "sonnet": {
+        "provider": "claude_cli",
+        "model_id": "claude-sonnet-5-5",
+        "decoding": {
+          "effort": "medium",
+          "timeout": 180
+        },
+        "adapter_options": {},
+        "system": "사용자의 질문에 요구된 형식으로만 답한다. 설명을 덧붙이지 않는다. 파일을 읽거나 도구를 사용하지 않는다.",
+        "price_per_million": {
+          "input": null,
+          "output": null
+        },
+        "seed_supported": false,
+        "note": "Claude Code 구독 CLI, Sonnet. 모델 검수자(사람 검수 대체)용",
+        "model_label": "sonnet",
+        "output_schema": "후보 중 하나의 ID만 골라 다음 JSON 형식으로만 답하세요: {\"entity_id\": \"<ID>\"}",
+        "qa_output_schema": "대화에 나온 인물의 이름이나 표현으로 한 사람만 답하세요. 설명은 쓰지 마세요.",
+        "structured": true
+      }
+    },
+    "conditions": [
+      "target_only_mcq",
+      "full_mcq",
+      "full_qa"
+    ],
+    "seed": 20261209,
+    "n_items": 420,
+    "planned_calls": 5040,
+    "hashes": {
+      "datasets/expansion420_balanced_v1/dialogues.jsonl": "ad2e1f812c1be555ee3a21a097d193b05f0a67d5eef791e8a0c526863ebd7df1",
+      "datasets/expansion420_balanced_v1/labels.jsonl": "aa29bea6ad8664422e47ed37cde11338d9dec9031d8312ee7bb95196e8fe7f4b",
+      "datasets/expansion420_balanced_v1/selection_manifest.json": "18a41b8759a0651f190c628c3048cdfad2985c4aa598c802e256ffdad18c64cc",
+      "datasets/expansion420_balanced_v1/pairs.json": "7ec627b826d09947ad0d5f78135f52e7190e9c02903f609eae59cd7ff0fac046",
+      "data/processed/expansion420_balanced_v1/items.jsonl": "8fa072c5e59ce2b66e17ccb4fc40a744949a17d082b857d69957994e2d85e63c",
+      "data/processed/expansion420_balanced_v1/gold.jsonl": "9c4b0776d9795c3816b79f324e94b601cc29786a402bb3c51af62c7d4f0def67",
+      "results/runs/20261209_balanced420_cli/mcq_v1.json": "467e1894670f1f1d25da76e3e4bdebdac6ba7d4d48215b2309637403392a54b1",
+      "results/runs/20261209_balanced420_cli/qa_v1.json": "335ca69d7fd5f3ba6f988732468db28091223b05bd958fc4aec57216be6661f9",
+      "scripts/run_balanced420.py": "9e30bd31213f16b31c228c25c247e08422946cbdee2d69f3ec4a77003b504cf5",
+      "results/runs/20261209_balanced420_cli/inputs/items_1.jsonl": "ee1cdeb90ca288b2ee4ac091d139e0f45cf207d7fb8a2403d1245de3c15ba389",
+      "results/runs/20261209_balanced420_cli/inputs/items_0.jsonl": "c50cd5dc70a30c49f50d34e43b447977ad8c9cb162b6425352b8fd3b674e91ed",
+      "results/runs/20261209_balanced420_cli/inputs/gold_0.jsonl": "20c887ff5563f526a6396284bc0b38a93f842511c5c0897e04906488e4fc481b",
+      "results/runs/20261209_balanced420_cli/inputs/gold_1.jsonl": "3fc5c32fc2e6a71acba7fa839e1a96674fd4b5ef4ae12b570976082960d0cf8b"
+    },
+    "concurrency": 8,
+    "shards_per_model": 2,
+    "allow_unreviewed": true,
+    "contains_unreviewed": true,
+    "official_evaluation": false,
+    "protocol": "Fresh CLI session per item, empty temporary working directory, no previous conversation. All target-only before Full MCQ, then QA. Same candidate order in MCQ conditions. Model IDs fixed, no aliases or fallback. Medium effort within each CLI, not equal compute across providers.",
+    "preflight": "One existing development item per model, transport/model identity check only, no item or prompt tuning based on answers.",
+    "scoring": "Existing structured MCQ parser and QA name mapper. Invalid/abstain/unmapped/missing scored wrong; report status separately. No answer-based retries or repairs. Transient transport failures retry at most twice; persistent infrastructure failure stops a shard. Raw call attempts append-only; successful payload cache reused on resume.",
+    "analysis": {
+      "bootstrap_clusters": "scenario_id",
+      "n_boot": 2000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "primary": "accuracy and paired full_mcq-minus-target_only_mcq",
+      "subgroups": [
+        "group",
+        "gold_role",
+        "referent_changed",
+        "speaker_changed",
+        "distractor_present",
+        "dataset"
+      ],
+      "pairs": "208 structural-single pairs exploratory only; exclude 4 compound from single-variable summaries. Human minimal-pair validation incomplete.",
+      "qa": "Report unmapped separately; no automatic gold-aware correction. Preserve raw answers for blind manual review.",
+      "failures": "If missing responses occur, also report paired MCQ common-response subset."
+    },
+    "limitations": [
+      "All 420 candidate; human follow-up on 25 selected items only.",
+      "Generated/reviewed with related models, not independent natural corpus. Sonnet evaluation overlaps review model.",
+      "Subscription CLI environment comparison, not isolated API model comparison.",
+      "One candidate-order seed and one run per condition; no repeated-decoding or candidate-order robustness run.",
+      "Balanced group item counts, not independent scenario counts or overall role counts."
+    ]
+  }
+}

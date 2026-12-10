@@ -1,0 +1,53 @@
+2026-12-09T13:33:06.970944+00:00 received 1 new responses (haiku, target_only_mcq)
+2026-12-09T13:33:08.043106+00:00 received 2 new responses (sonnet, target_only_mcq)
+2026-12-09T13:33:08.207727+00:00 received 3 new responses (luna, target_only_mcq)
+2026-12-09T13:33:08.771309+00:00 received 4 new responses (sol, target_only_mcq)
+2026-12-09T13:33:08.773159+00:00 starting target_only_mcq
+2026-12-09T13:33:38.502754+00:00 received 40 new responses (sonnet, target_only_mcq)
+2026-12-09T13:34:09.475836+00:00 received 80 new responses (sol, target_only_mcq)
+2026-12-09T13:34:38.954971+00:00 received 120 new responses (sonnet, target_only_mcq)
+2026-12-09T13:35:11.219884+00:00 received 160 new responses (luna, target_only_mcq)
+2026-12-09T13:35:41.796842+00:00 received 200 new responses (sonnet, target_only_mcq)
+2026-12-09T13:36:14.688285+00:00 received 240 new responses (sonnet, target_only_mcq)
+2026-12-09T13:36:45.995142+00:00 received 280 new responses (sonnet, target_only_mcq)
+2026-12-09T13:37:18.240871+00:00 received 320 new responses (luna, target_only_mcq)
+2026-12-09T13:37:49.300621+00:00 received 360 new responses (luna, target_only_mcq)
+2026-12-09T13:38:22.007948+00:00 received 400 new responses (sonnet, target_only_mcq)
+2026-12-09T13:38:54.683760+00:00 received 440 new responses (sonnet, target_only_mcq)
+2026-12-09T13:39:26.469750+00:00 received 480 new responses (sonnet, target_only_mcq)
+2026-12-09T13:40:02.378424+00:00 received 520 new responses (luna, target_only_mcq)
+2026-12-09T13:40:34.160428+00:00 received 560 new responses (sol, target_only_mcq)
+2026-12-09T13:41:06.239493+00:00 received 600 new responses (sol, target_only_mcq)
+2026-12-09T13:41:38.802580+00:00 received 640 new responses (sol, target_only_mcq)
+2026-12-09T13:42:14.419236+00:00 received 680 new responses (sonnet, target_only_mcq)
+2026-12-09T13:42:45.667729+00:00 received 720 new responses (sol, target_only_mcq)
+2026-12-09T13:43:18.255143+00:00 received 760 new responses (sol, target_only_mcq)
+2026-12-09T13:43:51.276339+00:00 received 800 new responses (sonnet, target_only_mcq)
+JOB ERROR sol/target_only_mcq_0 CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}
+{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}
+
+JOB ERROR luna/target_only_mcq_1 CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}
+{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}
+
+JOB ERROR sol/target_only_mcq_1 CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}
+{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}
+
+JOB ERROR luna/target_only_mcq_0 CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}
+{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}
+
+2026-12-09T13:44:38.103295+00:00 received 840 new responses (sonnet, target_only_mcq)
+2026-12-09T13:45:22.260389+00:00 received 880 new responses (sonnet, target_only_mcq)
+2026-12-09T13:46:14.605949+00:00 received 920 new responses (sonnet, target_only_mcq)
+2026-12-09T13:46:57.525006+00:00 received 960 new responses (haiku, target_only_mcq)
+2026-12-09T13:47:02.990668+00:00 finished sonnet/target_only_mcq/1: {'ok': 210, 'missing': 0, 'cached': 61, 'permanent_error': 0}
+2026-12-09T13:47:09.318911+00:00 finished sonnet/target_only_mcq/0: {'ok': 210, 'missing': 0, 'cached': 58, 'permanent_error': 0}
+2026-12-09T13:47:11.484798+00:00 finished haiku/target_only_mcq/1: {'ok': 210, 'missing': 0, 'cached': 61, 'permanent_error': 0}
+2026-12-09T13:47:35.098237+00:00 finished haiku/target_only_mcq/0: {'ok': 210, 'missing': 0, 'cached': 58, 'permanent_error': 0}
+Traceback (most recent call last):
+  File "/Users/user/repos/KoImplicit/scripts/run_balanced420.py", line 204, in <module>
+    assert args.allow_unreviewed,'Explicit --allow-unreviewed required';run(plan)
+                                                                        ~~~^^^^^^
+  File "/Users/user/repos/KoImplicit/scripts/run_balanced420.py", line 140, in run
+    if errors:raise RuntimeError(errors)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: {'sol/target_only_mcq_0': 'CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}\n{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}\n', 'luna/target_only_mcq_1': 'CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}\n{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}\n', 'sol/target_only_mcq_1': 'CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}\n{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}\n', 'luna/target_only_mcq_0': 'CLI permanent failure; shard stopped: cli exit 1: sage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}\n{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 10th, 2026 2:41 AM."}}\n'}
