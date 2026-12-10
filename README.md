@@ -4,9 +4,19 @@
 
 **데이터 원칙(2026-10-10 확정)**: 국립국어원 말뭉치를 사용하지 않는다. 모든 평가 대화는 독립 설계한 시나리오로 새로 작성하고, 생성 출처·검수 이력을 기록한다. 절차는 [docs/데이터셋_구축방법.md](docs/데이터셋_구축방법.md)를 따른다.
 
-현재 상태: **Pilot v0 후보 20개**(`datasets/pilot_v0/`)가 자동 검증을 통과했고 모두 `annotation_status=candidate`(사람 검수 전)다. 외부 모델 평가는 아직 수행하지 않았고 mock provider로 파이프라인만 검증했다.
+현재 상태(2026-10-30): **[Batch 2 개발셋 99개](datasets/batch2_dev_v1/README.md)**를 고정하고, 단일 정답이 있는 94개로 구독 CLI 선택형 예비 실험을 완료했다. GPT-6.1 Sol은 목표 발화만 51/94 → 전체 문맥 94/94, Claude Sonnet 5.5는 52/94 → 90/94였다. [실험 기록](results/runs/20261030_163015_batch2_dev_benchmark/README.md)과 [결과 HTML](results/analysis/batch2_dev_benchmark.html)에 조건별 결과와 한계를 정리했다. 개발 단계 결과이며, 기존 검수 상태(candidate 93개, adjudicated 6개)를 유지한다. 아래 실행 예시는 초기 Pilot 경로를 사용한다.
+
+후속 비교로 Haiku 5.5도 같은 조건에서 실행했다. 목표 발화만 30/94 → 전체 문맥 63/94였으며, [세 모델 비교 HTML](results/analysis/batch2_model_comparison.html)과 [후속 실행 기록](results/runs/20261030_164728_batch2_haiku_followup/README.md)에 역할별 오류와 형식 오류를 구분해 정리했다.
+
+신규 [600개 후보](datasets/expansion600_v1/README.md)도 기존 99개와 분리해 생성하고 두 모델의 Local/Full 검수 2,400건을 완료했다. 문항 검수 통과는 500개, 비교 쌍 설계까지 추가 확인 표시가 없는 문항은 404개이며, 나머지 196개는 [확인 목록 HTML](results/analysis/expansion600_review.html)에 정리했다. 30개는 의도적 모호성 대조군으로 정답을 비워 두었다. 전부 candidate 상태이고 본 평가는 아직 실행하지 않았다.
+
+2026-10-31에는 [600개 교정본 v2](datasets/expansion600_v2/README.md)를 만들었다. 179개의 문장을 수정하고, 비교 문항을 포함한 339개를 두 모델로 다시 검수했다. 나머지 261개는 원문과 기존 판정을 유지했다. 확인 대상은 196개에서 81개(문장·해석 71개, 비교 쌍 설계만 10개)로 줄었다. [수정 전후 및 재검수 HTML](results/analysis/expansion600_v2_review.html)에서 남은 항목과 수정 근거를 확인하고 결과를 내려받을 수 있다. 원본과 정답은 보존했으며, 모든 문항은 여전히 후보 상태다. 재검수의 배치 크기와 답 형식 검사도 바뀌었으므로 판정 변화 전체를 문장 수정 효과로 해석하지 않는다.
+
+2026-12-09에는 사람 후속 검수 81개를 접수한 뒤 확인 대상 42개를 제외하고, [유형별 균형 후보 420개](datasets/expansion420_balanced_v1/README.md)를 선정했다. A/B/C/D/N 각 84개이며 세부 조건도 균등하게 맞췄다. 단일 정답 후보 129개는 예비로, 모호성 대조군 9개는 별도로 보존했다. 선정 목록과 문장·정답은 고정했지만, 검수 상태는 candidate이고 모델 평가는 아직 실행하지 않았다.
 
 ## 설치와 검증
+
+2026-12-10에는 420개 후보로 [네 모델 CLI 탐색 실험](results/runs/20261209_balanced420_cli/README.md)을 완료했다. 전체 문맥 선택형 정확도는 GPT-6 Luna 404/420, GPT-6.2 Sol 420/420, Claude Haiku 5.5 232/420, Claude Sonnet 5.5 402/420이다. 세 조건 총 5,040개 결과를 저장했으며 무응답은 없다. 검수 상태는 candidate로 유지했고, 상세 응답은 Git 제외 경로에 보관한다.
 
 Python 3.10 이상, 의존성은 `pydantic`뿐이다. 실제 API provider는 표준 라이브러리 `urllib`로 호출한다.
 

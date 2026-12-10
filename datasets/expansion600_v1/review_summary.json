@@ -1,0 +1,64 @@
+{
+  "n_samples": 600,
+  "n_scenarios": 240,
+  "n_controlled": 480,
+  "n_naturalistic": 120,
+  "n_intentional_ambiguous": 30,
+  "model_review_pass": 500,
+  "all_checks_pass": 404,
+  "followup_count": 196,
+  "semantic_review_pass": 500,
+  "flag_counts": {
+    "작성 의도와 지시 대상 불일치": 55,
+    "복합 변형: pair 설계 확인": 112,
+    "명료성 판정 확인": 46,
+    "문맥 충분성 확인": 41,
+    "자연스러움 확인": 54,
+    "청자 판정 확인": 25,
+    "모호성 대조군 판정 확인": 8,
+    "주어 생략 여부 확인": 5
+  },
+  "generation_models": {
+    "gpt-6.1-sol": 300,
+    "claude-sonnet-5-5": 300
+  },
+  "roles": {
+    "third_party": 370,
+    "speaker": 70,
+    "addressee": 130,
+    "ambiguous": 30
+  },
+  "n_model_judgments": 2400,
+  "n_review_batches": 240,
+  "human_verified": false,
+  "official_benchmark_run": false,
+  "calls_excluding_preflight": {
+    "generate": {
+      "attempts": 288,
+      "model_responses": 287,
+      "failed_attempts": 48
+    },
+    "review": {
+      "attempts": 251,
+      "model_responses": 251,
+      "failed_attempts": 11
+    }
+  },
+  "validation_errors": 0,
+  "validation_warnings": 47,
+  "payload_leak_issues": 0,
+  "cross_scenario_exact_duplicates": 0,
+  "cross_scenario_near_duplicate_pairs": 0,
+  "dataset_hashes": {
+    "dialogues.jsonl": "6ef10bb644a865840c13c094e211fb0cada77fc27b794f3f60a36de4f98920fe",
+    "labels.jsonl": "d87dced6d1fbb4015ee8e2131891b25a2d28bac18482626d817168bb46aeb444"
+  },
+  "notes": [
+    "All 600 retained; author gold unchanged. Candidate status remains.",
+    "Review models overlap generation models; agreement is not independent human validation.",
+    "All Local complete before Full; unrelated items batched by 10, same scenario variants never in the same request.",
+    "570 is intended clear count, not an accepted/evaluable count. Ambiguous controls excluded from forced-choice payload.",
+    "Pairs are structural diagnostics, not human-certified minimal pairs.",
+    "No benchmark performance was used for selection."
+  ]
+}

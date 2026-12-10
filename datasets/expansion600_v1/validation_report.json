@@ -1,0 +1,3959 @@
+{
+  "n_samples": 600,
+  "n_errors": 0,
+  "n_warnings": 47,
+  "n_review_flags": 600,
+  "balance": {
+    "n": 600,
+    "by_dataset": {
+      "controlled": 480,
+      "naturalistic": 120
+    },
+    "by_role": {
+      "None": 30,
+      "addressee": 130,
+      "speaker": 70,
+      "third_party": 370
+    },
+    "by_referent_changed": {
+      "False": 459,
+      "None": 53,
+      "True": 88
+    },
+    "by_speaker_changed": {
+      "False": 77,
+      "None": 42,
+      "True": 481
+    },
+    "by_role_changed": {
+      "False": 381,
+      "None": 53,
+      "True": 166
+    },
+    "by_distractor_present": {
+      "False": 353,
+      "None": 30,
+      "True": 217
+    },
+    "by_turn_distance": {
+      "0": 41,
+      "1": 288,
+      "2": 79,
+      "3": 63,
+      "4": 3,
+      "None": 126
+    },
+    "by_n_participants": {
+      "2": 480,
+      "3": 120
+    },
+    "by_n_turns": {
+      "2": 269,
+      "3": 163,
+      "4": 161,
+      "5": 7
+    },
+    "by_annotation_status": {
+      "candidate": 600
+    },
+    "by_ambiguity_status": {
+      "ambiguous": 30,
+      "unreviewed": 570
+    },
+    "by_creation_method": {
+      "llm_authored": 600
+    },
+    "n_pairs": 300,
+    "n_scenarios": 240
+  },
+  "issues": [
+    {
+      "level": "review",
+      "sample_id": "XA001-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA001-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA001-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA001-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA002-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA002-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA002-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA002-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA003-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA003-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA003-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA003-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA004-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA004-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA004-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA004-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA005-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA005-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA005-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA005-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA006-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA006-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA006-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA006-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA007-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA007-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA007-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA007-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA008-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA008-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA008-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA008-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA009-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA009-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA009-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA009-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA010-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA010-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA010-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA010-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA011-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA011-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA011-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA011-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA012-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA012-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA012-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA012-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA013-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA013-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA013-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA013-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA014-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA014-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA014-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA014-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA015-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA015-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA015-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA015-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA016-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA016-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA016-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA016-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA017-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA017-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA017-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA017-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA018-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA018-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA018-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA018-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA019-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA019-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA019-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA019-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA020-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA020-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA020-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA020-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA021-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA021-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA021-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA021-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA022-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA022-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA022-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA022-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA023-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA023-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA023-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA023-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA024-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA024-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA024-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA024-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA025-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA025-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA025-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA025-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA026-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA026-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA026-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA026-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA027-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA027-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA027-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA027-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA028-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA028-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA028-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA028-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA029-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA029-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA029-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA029-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA030-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA030-distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA030-shift",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XA030-shift_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB001-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB001-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB001-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB001-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB002-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB002-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB002-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB002-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB002-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB003-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB003-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB003-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB003-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB004-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB004-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB004-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB004-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB005-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB005-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB005-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB005-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB006-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB006-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB006-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB006-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB006-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB007-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB007-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB007-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB007-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB008-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB008-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB008-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB008-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB008-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB009-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB009-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB009-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB009-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB010-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB010-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB010-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB010-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB011-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB011-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB011-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB011-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB012-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB012-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB012-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB012-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB013-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB013-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB013-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB013-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB014-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB014-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB014-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB014-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB015-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB015-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB015-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB015-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB016-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB016-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB016-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB016-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB017-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB017-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB017-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB017-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB018-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB018-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB018-addressee",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB018-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB018-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB018-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB019-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB019-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB019-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB019-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB020-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB020-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB020-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB020-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB020-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB021-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB021-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB021-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB021-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB022-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB022-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB022-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB022-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB022-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB023-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB023-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB023-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB023-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB024-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB024-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB024-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB024-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB025-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB025-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB025-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB025-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB026-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB026-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB026-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB026-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB026-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB027-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB027-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB027-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB027-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XB028-speaker",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB028-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB028-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB028-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB028-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB029-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB029-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB029-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB029-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB030-speaker",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB030-addressee",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB030-third",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XB030-third_distractor",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC001-keep_other",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC001-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC001-keep_same",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC001-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC001-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC001-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC002-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC002-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC002-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC002-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC003-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC003-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC003-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC003-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC004-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC004-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC004-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC004-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC005-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC005-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC005-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC005-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC006-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC006-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC006-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC006-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC007-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC007-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC007-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC007-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC008-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC008-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC008-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC008-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC009-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC009-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC009-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC009-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC010-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC010-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC010-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC010-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC011-keep_other",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC011-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC011-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC011-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC011-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC012-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC012-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC012-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC012-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC013-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC013-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC013-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC013-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC014-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC014-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC014-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC014-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC015-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC015-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC015-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC015-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC016-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC016-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC016-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC016-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC017-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC017-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC017-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC017-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC018-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC018-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC018-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC018-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC019-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC019-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC019-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC019-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC020-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC020-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC020-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC020-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC021-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC021-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC021-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC021-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC022-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC022-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC022-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC022-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC023-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC023-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC023-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC023-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC024-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC024-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC024-shift_other",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC024-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC024-shift_same",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC024-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC025-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC025-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC025-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC025-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC026-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC026-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC026-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC026-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC027-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC027-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC027-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC027-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC028-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC028-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC028-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC028-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC029-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC029-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC029-shift_other",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC029-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XC029-shift_same",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC029-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC030-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC030-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC030-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XC030-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD001-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD001-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD001-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD001-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD001-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD002-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD002-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD002-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD002-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD003-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD003-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD003-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD003-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD003-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD004-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD004-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD004-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD004-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD005-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD005-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD005-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD005-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD006-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD006-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD006-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD006-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD007-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD007-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD007-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD007-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD007-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD008-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD008-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD008-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD008-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD008-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD009-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD009-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD009-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD009-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD009-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD010-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD010-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD010-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD010-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD010-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD011-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD011-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD011-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD011-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD011-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD012-vocative",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD012-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD012-adjacency",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD012-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD012-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD012-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD012-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD013-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD013-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD013-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD013-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD014-vocative",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD014-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD014-adjacency",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD014-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD014-third_in_3p",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD014-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD014-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD014-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD015-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD015-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD015-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD015-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD015-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD016-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD016-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD016-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD016-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD016-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD017-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD017-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD017-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD017-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD018-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD018-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD018-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD018-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD019-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD019-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD019-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD019-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD019-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD020-vocative",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD020-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD020-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD020-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD020-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD020-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD021-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD021-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD021-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD021-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD022-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD022-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD022-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD022-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD023-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD023-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD023-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD023-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD024-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD024-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD024-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD024-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD024-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD025-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD025-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD025-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD025-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD025-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD026-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD026-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD026-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD026-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD027-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD027-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD027-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD027-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD027-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD028-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD028-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD028-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD028-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD028-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD029-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD029-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD029-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD029-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD029-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD030-vocative",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD030-vocative",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD030-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD030-adjacency",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD030-adjacency",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD030-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD030-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XD030-ambiguous",
+      "code": "ANCHOR_MISSING",
+      "message": "controlled sample without anchor: shift variables are None"
+    },
+    {
+      "level": "review",
+      "sample_id": "XD030-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN001-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN002-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN003-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN004-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN005-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN006-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN007-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN008-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN009-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN010-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN011-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN012-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN013-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN014-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN015-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN016-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN017-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN018-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN019-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN020-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN021-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN022-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN023-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN024-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN025-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN026-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN027-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN028-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN029-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN030-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN031-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN032-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN033-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN034-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN035-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN036-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN037-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN038-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN039-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN040-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN041-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN042-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN043-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN044-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN045-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN046-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN047-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN048-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN049-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XN050-base",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN050-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN051-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN052-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN053-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN054-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN055-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN056-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN057-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN058-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN059-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN060-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN061-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN062-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN063-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN064-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN065-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN066-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN067-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "warning",
+      "sample_id": "XN068-base",
+      "code": "DISTRACTOR_NOT_RECENT",
+      "message": "declared distractor is not mentioned more recently than the gold referent"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN068-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN069-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN070-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN071-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN072-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN073-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN074-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN075-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN076-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN077-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN078-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN079-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN080-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN081-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN082-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN083-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN084-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN085-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN086-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN087-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN088-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN089-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN090-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN091-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN092-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN093-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN094-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN095-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN096-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN097-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN098-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN099-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN100-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN101-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN102-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN103-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN104-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN105-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN106-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN107-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN108-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN109-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN110-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN111-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN112-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN113-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN114-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN115-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN116-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN117-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN118-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN119-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention"
+    },
+    {
+      "level": "review",
+      "sample_id": "XN120-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "info",
+      "sample_id": null,
+      "code": "NO_ACCEPTED",
+      "message": "no accepted samples yet; evaluation payload will be empty without --include-unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "n_samples": 420,
+  "n_errors": 0,
+  "n_warnings": 6,
+  "n_review_flags": 420,
+  "balance": {
+    "n": 420,
+    "by_dataset": {
+      "controlled": 336,
+      "naturalistic": 84
+    },
+    "by_role": {
+      "addressee": 105,
+      "speaker": 49,
+      "third_party": 266
+    },
+    "by_referent_changed": {
+      "False": 350,
+      "None": 9,
+      "True": 61
+    },
+    "by_speaker_changed": {
+      "False": 58,
+      "None": 9,
+      "True": 353
+    },
+    "by_role_changed": {
+      "False": 276,
+      "None": 9,
+      "True": 135
+    },
+    "by_distractor_present": {
+      "False": 273,
+      "True": 147
+    },
+    "by_turn_distance": {
+      "0": 31,
+      "1": 217,
+      "2": 57,
+      "3": 38,
+      "4": 3,
+      "None": 74
+    },
+    "by_n_participants": {
+      "2": 336,
+      "3": 84
+    },
+    "by_n_turns": {
+      "2": 178,
+      "3": 100,
+      "4": 139,
+      "5": 3
+    },
+    "by_annotation_status": {
+      "candidate": 420
+    },
+    "by_ambiguity_status": {
+      "unreviewed": 420
+    },
+    "by_creation_method": {
+      "llm_authored": 420
+    },
+    "n_pairs": 212,
+    "n_scenarios": 178
+  }
+}

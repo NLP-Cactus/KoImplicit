@@ -1,0 +1,64 @@
+{
+  "check_level": "automatic_structural_only",
+  "n_pairs": 1,
+  "n_single_variable": 1,
+  "n_compound": 0,
+  "problems": [],
+  "pairs": [
+    {
+      "pair_id": "D4:vocative~adjacency",
+      "scenario_id": "D4",
+      "a": "D4-adjacency",
+      "b": "D4-vocative",
+      "variants": [
+        "adjacency",
+        "vocative"
+      ],
+      "claimed_manipulations": [
+        "linguistic_cue"
+      ],
+      "differing_variables": {
+        "turn_distance": [
+          null,
+          0
+        ],
+        "gold_last_mention_turn": [
+          null,
+          4
+        ],
+        "most_recent_mentioned_id": [
+          "P1",
+          "P3"
+        ],
+        "distractor_present": [
+          true,
+          false
+        ],
+        "linguistic_cues": [
+          [
+            "question_answer_adjacency",
+            "imperative_ending"
+          ],
+          [
+            "question_answer_adjacency",
+            "vocative",
+            "imperative_ending"
+          ]
+        ]
+      },
+      "differing_turns": [
+        4
+      ],
+      "same_target_utterance": false,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": false,
+      "observed_gold_change": false,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": true,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    }
+  ]
+}

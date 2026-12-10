@@ -12,6 +12,9 @@ dist/
 .DS_Store
 Thumbs.db
 
+# Downloaded individual human review responses stay private.
+/review_*.json
+
 # Corpus text, derived annotations, source IDs and model outputs are private
 # until the applicable agreement and publication scope have been checked.
 data/**/*

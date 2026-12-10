@@ -1,0 +1,6 @@
+{
+  "method": "speaker IDs + name-normalized dialogue; cross-scenario only; SequenceMatcher >= 0.88; not a semantic originality proof",
+  "exact": [],
+  "near": [],
+  "development_samples_compared": 99
+}

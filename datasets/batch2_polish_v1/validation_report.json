@@ -1,0 +1,124 @@
+{
+  "n_samples": 9,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "n_review_flags": 9,
+  "balance": {
+    "n": 9,
+    "by_dataset": {
+      "controlled": 7,
+      "naturalistic": 2
+    },
+    "by_role": {
+      "None": 1,
+      "addressee": 3,
+      "speaker": 1,
+      "third_party": 4
+    },
+    "by_referent_changed": {
+      "False": 6,
+      "None": 1,
+      "True": 2
+    },
+    "by_speaker_changed": {
+      "False": 2,
+      "True": 7
+    },
+    "by_role_changed": {
+      "False": 4,
+      "None": 1,
+      "True": 4
+    },
+    "by_distractor_present": {
+      "False": 4,
+      "None": 1,
+      "True": 4
+    },
+    "by_turn_distance": {
+      "0": 1,
+      "2": 4,
+      "None": 4
+    },
+    "by_n_participants": {
+      "2": 6,
+      "3": 3
+    },
+    "by_n_turns": {
+      "4": 9
+    },
+    "by_annotation_status": {
+      "candidate": 9
+    },
+    "by_ambiguity_status": {
+      "ambiguous": 1,
+      "unreviewed": 8
+    },
+    "by_creation_method": {
+      "llm_authored": 9
+    },
+    "n_pairs": 5,
+    "n_scenarios": 4
+  },
+  "issues": [
+    {
+      "level": "review",
+      "sample_id": "C5-keep_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "C5-keep_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified"
+    },
+    {
+      "level": "review",
+      "sample_id": "C5-shift_other",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "C5-shift_same",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "D2-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "D2-ambiguous",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "D2-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "N08-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "N20-base",
+      "code": "HUMAN_REVIEW",
+      "message": "gold_unverified,deictic_no_text_mention,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "info",
+      "sample_id": null,
+      "code": "NO_ACCEPTED",
+      "message": "no accepted samples yet; evaluation payload will be empty without --include-unreviewed"
+    }
+  ]
+}

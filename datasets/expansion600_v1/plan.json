@@ -1,0 +1,5663 @@
+{
+  "created_at": "2026-10-30T17:07:42.693469+09:00",
+  "n_samples": 600,
+  "n_scenarios": 240,
+  "controlled": 480,
+  "naturalistic": 120,
+  "intended_ambiguous_controls": 30,
+  "intended_clear": 570,
+  "seed": 20261030,
+  "assignments": {
+    "XA001": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA002": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA003": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA004": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA005": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA006": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA007": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA008": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA009": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA010": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA011": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA012": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA013": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA014": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA015": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA016": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA017": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA018": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA019": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA020": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA021": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA022": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA023": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA024": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA025": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA026": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA027": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA028": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA029": {
+      "group": "A",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XA030": {
+      "group": "A",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "distractor",
+          "gold": "T1",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        },
+        {
+          "variant": "shift",
+          "gold": "T2",
+          "pair_with": "base",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "shift_distractor",
+          "gold": "T2",
+          "pair_with": "shift",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB001": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB002": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB003": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB004": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB005": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB006": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB007": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB008": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB009": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB010": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB011": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB012": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB013": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB014": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB015": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB016": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB017": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB018": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB019": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB020": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB021": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB022": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB023": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB024": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB025": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB026": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB027": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB028": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB029": {
+      "group": "B",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XB030": {
+      "group": "B",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "speaker",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "addressee",
+          "gold": "P1",
+          "pair_with": "speaker",
+          "manipulated_variables": [
+            "speaker_role"
+          ]
+        },
+        {
+          "variant": "third",
+          "gold": "T1",
+          "pair_with": "addressee",
+          "manipulated_variables": [
+            "referent_shift"
+          ]
+        },
+        {
+          "variant": "third_distractor",
+          "gold": "T1",
+          "pair_with": "third",
+          "manipulated_variables": [
+            "distractor"
+          ]
+        }
+      ]
+    },
+    "XC001": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC002": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC003": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC004": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC005": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC006": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC007": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC008": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC009": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC010": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC011": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC012": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC013": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC014": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC015": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC016": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC017": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC018": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC019": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC020": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC021": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC022": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC023": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC024": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC025": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC026": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC027": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC028": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC029": {
+      "group": "C",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XC030": {
+      "group": "C",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "keep_other",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "keep_same",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        },
+        {
+          "variant": "shift_other",
+          "gold": "T1",
+          "pair_with": "keep_other",
+          "manipulated_variables": [
+            "anchor_entity"
+          ]
+        },
+        {
+          "variant": "shift_same",
+          "gold": "T1",
+          "pair_with": "shift_other",
+          "manipulated_variables": [
+            "anchor_speaker"
+          ]
+        }
+      ]
+    },
+    "XD001": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD002": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD003": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD004": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD005": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD006": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD007": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD008": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD009": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD010": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD011": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD012": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD013": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD014": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD015": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD016": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD017": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD018": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD019": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD020": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD021": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD022": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD023": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD024": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD025": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD026": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD027": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD028": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD029": {
+      "group": "D",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XD030": {
+      "group": "D",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "vocative",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "adjacency",
+          "gold": "P1",
+          "pair_with": "vocative",
+          "manipulated_variables": [
+            "linguistic_cue"
+          ]
+        },
+        {
+          "variant": "third_in_3p",
+          "gold": "P3",
+          "pair_with": null,
+          "manipulated_variables": []
+        },
+        {
+          "variant": "ambiguous",
+          "gold": null,
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN001": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN002": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN003": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN004": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN005": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN006": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN007": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN008": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN009": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN010": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN011": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN012": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN013": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN014": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN015": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN016": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN017": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN018": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN019": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN020": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN021": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN022": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN023": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN024": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN025": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN026": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN027": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN028": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN029": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN030": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN031": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN032": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN033": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN034": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN035": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN036": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN037": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN038": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN039": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN040": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN041": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN042": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN043": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN044": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN045": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN046": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN047": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN048": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN049": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN050": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN051": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN052": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN053": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN054": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN055": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN056": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN057": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN058": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN059": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN060": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN061": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN062": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN063": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN064": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN065": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN066": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN067": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN068": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN069": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN070": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN071": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN072": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN073": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN074": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN075": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN076": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN077": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN078": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN079": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN080": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN081": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN082": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN083": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN084": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN085": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN086": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN087": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN088": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN089": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN090": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN091": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN092": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN093": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN094": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN095": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN096": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN097": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN098": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN099": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN100": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN101": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN102": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN103": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN104": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN105": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN106": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN107": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN108": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN109": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN110": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN111": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN112": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN113": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN114": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN115": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN116": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN117": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN118": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P2",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN119": {
+      "group": "N",
+      "model": "gpt",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "P1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    },
+    "XN120": {
+      "group": "N",
+      "model": "sonnet",
+      "variants": [
+        {
+          "variant": "base",
+          "gold": "T1",
+          "pair_with": null,
+          "manipulated_variables": []
+        }
+      ]
+    }
+  },
+  "scenario_sha256": "d5cac4cddf79d5470bddf9a39c2b89e3c84f07e3bdcb5f812e2fa26525c4fb73",
+  "generation": "240 requests, each scenario generated together to preserve contrasts; alternating GPT/Sonnet within each group.",
+  "review": "Two independent models; all Local before Full; batches of at most 10 unrelated scenarios. Random opaque review IDs and neutral candidate IDs, no author labels. Batch context is a limitation.",
+  "selection": "No benchmark in this run. Review disagreements retained and flagged, never automatically relabeled or discarded. Model review is not human verification.",
+  "status_policy": "Keep candidate status until exception adjudication and freeze. Record model-review passes separately.",
+  "retry_policy": "Generation: up to two repairs with exact structural errors and previous output; transport retries use same input. Review: same-input retries for transport/invalid JSON only. No semantic disagreement regeneration. All raw attempts retained.",
+  "protected_development_sha256": {
+    "dialogues.jsonl": "785cd5fe9ca9f31957c5bcb65a6120f13afd4f4be50bb698d55813749c98d14f",
+    "labels.jsonl": "78cbb1d700b5a4911b9ec5c3e1eebec7a7f91461767283f8785b56a956aa9f37"
+  },
+  "preflight": "First four scenarios tested; 3 structurally accepted, 1 failed. All preflight responses archived and excluded from 600. Protocol v2 adds explicit 1-based anchors, structural repair feedback, and declared C/distractor condition checks before full generation."
+}

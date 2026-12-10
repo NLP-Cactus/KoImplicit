@@ -1,0 +1,30 @@
+{
+  "declared_at": "2026-10-30T17:43:01.597026+09:00",
+  "stage": "During Local collection, before any Full response",
+  "local_judgments_collected": 1010,
+  "full_judgments_collected": 0,
+  "full_pass_rules": {
+    "clear_item": [
+      "Both unambiguous",
+      "Both referents match frozen scenario intention",
+      "Both context_sufficient true",
+      "Both omitted_subject_valid true",
+      "Both naturalness >= 4",
+      "Both addressees match author label"
+    ],
+    "ambiguous_control": [
+      "Both ambiguous",
+      "Both omitted_subject_valid true",
+      "Both naturalness >= 4",
+      "Both addressees match author label"
+    ]
+  },
+  "design_flags": [
+    "C designed 2x2 cell mismatch",
+    "A/B distractor manipulation missing",
+    "Pair structural compound manipulation",
+    "Cross-scenario name-normalized SequenceMatcher similarity >= 0.88"
+  ],
+  "selection": "All 600 retained. No automatic relabeling, rejection, or accepted status. Separate semantic pass from combined semantic/design pass.",
+  "report_source_sha256": "3b146a6d0088e5c0bcc8296f99f475dbdc4079d91b386c7e73f48e55e5108596"
+}

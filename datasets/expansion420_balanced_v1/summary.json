@@ -1,0 +1,69 @@
+{
+  "n_samples": 420,
+  "n_scenarios": 178,
+  "group_counts": {
+    "XA": 84,
+    "XB": 84,
+    "XC": 84,
+    "XD": 84,
+    "XN": 84
+  },
+  "variant_counts": {
+    "XA": {
+      "base": 21,
+      "distractor": 21,
+      "shift": 21,
+      "shift_distractor": 21
+    },
+    "XB": {
+      "addressee": 21,
+      "speaker": 21,
+      "third": 21,
+      "third_distractor": 21
+    },
+    "XC": {
+      "keep_other": 21,
+      "keep_same": 21,
+      "shift_other": 21,
+      "shift_same": 21
+    },
+    "XD": {
+      "adjacency": 28,
+      "third_in_3p": 28,
+      "vocative": 28
+    }
+  },
+  "naturalistic_roles": {
+    "third_party": 28,
+    "speaker": 28,
+    "addressee": 28
+  },
+  "overall_roles": {
+    "third_party": 266,
+    "addressee": 105,
+    "speaker": 49
+  },
+  "scenario_counts": {
+    "XA": 21,
+    "XB": 24,
+    "XC": 21,
+    "XD": 28,
+    "XN": 84
+  },
+  "disposition_counts": {
+    "selected": 420,
+    "balance_reserve": 129,
+    "quality_excluded": 42,
+    "ambiguity_control_separate": 9
+  },
+  "retained_pairs": 212,
+  "structural_single_pairs": 208,
+  "compound_pairs": 4,
+  "human_followup_items": 25,
+  "validation_errors": 0,
+  "validation_warnings": 6,
+  "payload_leak_issues": 0,
+  "annotation_status": "candidate",
+  "all_human_verified": false,
+  "benchmark_run": false
+}

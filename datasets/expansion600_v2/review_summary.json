@@ -1,0 +1,41 @@
+{
+  "n_samples": 600,
+  "n_scenarios": 240,
+  "model_review_pass": 529,
+  "all_checks_pass": 519,
+  "followup_count": 81,
+  "flag_counts": {
+    "명료성 판정 확인": 21,
+    "작성 의도와 지시 대상 불일치": 28,
+    "청자 판정 확인": 23,
+    "자연스러움 확인": 45,
+    "문맥 충분성 확인": 15,
+    "복합 변형: pair 설계 확인": 10,
+    "모호성 대조군 판정 확인": 9
+  },
+  "fresh_review_items": 339,
+  "fresh_judgments": 1356,
+  "carried_review_items": 261,
+  "changed_texts": 179,
+  "before_followup": 196,
+  "resolved_previous_flags": 136,
+  "new_followup": 21,
+  "followup_scenarios": 54,
+  "semantic_followup": 71,
+  "design_only_followup": 10,
+  "resolved_with_text_edit": 103,
+  "resolved_without_text_edit": 33,
+  "pairs_single": 294,
+  "pairs_compound": 6,
+  "validation_errors": 0,
+  "validation_warnings": 29,
+  "payload_leak_issues": 0,
+  "near_duplicate_pairs": 0,
+  "human_verified": false,
+  "official_benchmark_run": false,
+  "comparability": "New review adds a name-ID format guard and smaller batches; changes in verdicts do not isolate the effect of text edits.",
+  "dataset_hashes": {
+    "dialogues.jsonl": "ad66ae7666c7e4f3f68c49d5f6f24dfde6a822d472e421c510641e652d20096b",
+    "labels.jsonl": "9fb31e62861d690eaeb44b59ecb8ca1268feeaba51166fe2d86524296c284cb5"
+  }
+}

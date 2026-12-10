@@ -1,0 +1,199 @@
+{
+  "version": "batch2_redesign_v1",
+  "scope": "5 requested redesigns plus D4-vocative companion; not a full replacement of batch2_v0",
+  "source_version": "batch2_v0",
+  "source_sha256": {
+    "dialogues.jsonl": "84a5d3b5d3ba05548a24660bfc404bbcdf0d83e3cbc30d89aea17812cb75a89a",
+    "labels.jsonl": "bbb74c96832eb0ef095ef52ccf7a8dec28f418b43a3f3c6f67353f542ead652f"
+  },
+  "excluded_by_user": [
+    "D3-third_in_3p"
+  ],
+  "retain_original_by_user": [
+    "A4-distractor",
+    "B2-third_distractor"
+  ],
+  "new_text_human_review_complete": true,
+  "revisions": [
+    {
+      "sample_id": "D1-third_in_3p",
+      "kind": "requested_redesign",
+      "comparison_is_minimal_pair": false,
+      "changes": {
+        "target_predicate": [
+          "아픈 것 같지 않아",
+          "아픈가 봐"
+        ],
+        "turn_distance": [
+          null,
+          1
+        ],
+        "most_recent_mentioned_id": [
+          "P2",
+          "P3"
+        ],
+        "linguistic_cues": [
+          [
+            "vocative"
+          ],
+          [
+            "question_answer_adjacency",
+            "explicit_referent_in_preceding_question",
+            "inferential_ending"
+          ]
+        ]
+      }
+    },
+    {
+      "sample_id": "D2-third_in_3p",
+      "kind": "requested_redesign",
+      "comparison_is_minimal_pair": false,
+      "changes": {
+        "target_turn": [
+          4,
+          6
+        ],
+        "anchor_turn": [
+          3,
+          5
+        ],
+        "turn_distance": [
+          null,
+          1
+        ],
+        "most_recent_mentioned_id": [
+          "P3",
+          "P2"
+        ],
+        "linguistic_cues": [
+          [
+            "vocative"
+          ],
+          [
+            "question_answer_adjacency",
+            "explicit_referent_in_preceding_question",
+            "negative_response",
+            "shared_knowledge_ending"
+          ]
+        ]
+      }
+    },
+    {
+      "sample_id": "D4-vocative",
+      "kind": "pair_companion",
+      "comparison_is_minimal_pair": false,
+      "changes": {
+        "target_predicate": [
+          "문단속 잘하고",
+          "나가"
+        ],
+        "linguistic_cues": [
+          [
+            "vocative",
+            "imperative"
+          ],
+          [
+            "question_answer_adjacency",
+            "vocative",
+            "imperative_ending"
+          ]
+        ]
+      }
+    },
+    {
+      "sample_id": "D4-adjacency",
+      "kind": "requested_redesign",
+      "comparison_is_minimal_pair": false,
+      "changes": {
+        "target_predicate": [
+          "문단속 잘하고",
+          "나가"
+        ],
+        "most_recent_mentioned_id": [
+          null,
+          "P1"
+        ],
+        "linguistic_cues": [
+          [
+            "imperative",
+            "adjacency"
+          ],
+          [
+            "question_answer_adjacency",
+            "imperative_ending"
+          ]
+        ]
+      }
+    },
+    {
+      "sample_id": "D4-third_in_3p",
+      "kind": "requested_redesign",
+      "comparison_is_minimal_pair": false,
+      "changes": {
+        "target_turn": [
+          4,
+          5
+        ],
+        "anchor_turn": [
+          3,
+          4
+        ],
+        "turn_distance": [
+          null,
+          1
+        ],
+        "most_recent_mentioned_id": [
+          "P2",
+          "P3"
+        ],
+        "linguistic_cues": [
+          [
+            "vocative",
+            "demonstrative"
+          ],
+          [
+            "question_answer_adjacency",
+            "explicit_referent_in_preceding_question",
+            "recollective_ending"
+          ]
+        ]
+      }
+    },
+    {
+      "sample_id": "D5-third_in_3p",
+      "kind": "requested_redesign",
+      "comparison_is_minimal_pair": false,
+      "changes": {
+        "target_predicate": [
+          "힘든 일 있는 것 같지 않아",
+          "힘든가 봐요"
+        ],
+        "turn_distance": [
+          null,
+          1
+        ],
+        "most_recent_mentioned_id": [
+          "P2",
+          "P3"
+        ],
+        "linguistic_cues": [
+          [
+            "vocative"
+          ],
+          [
+            "question_answer_adjacency",
+            "explicit_referent_in_preceding_question",
+            "inferential_ending"
+          ]
+        ]
+      }
+    }
+  ],
+  "user_confirmation_complete": true,
+  "user_confirmation_type": "user_reported_team_verbal_consensus",
+  "independent_review_complete": false,
+  "annotation_status": "adjudicated",
+  "review_completion_scope": "user_reported_team_verbal_consensus",
+  "consensus_status": "unanimous",
+  "consensus_source": "annotations/controlled/batch2_focus11/redesign_verbal_consensus_20261030.json"
+}

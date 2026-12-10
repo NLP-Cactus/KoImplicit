@@ -1,0 +1,110 @@
+{
+  "n_samples": 6,
+  "n_errors": 0,
+  "n_warnings": 2,
+  "n_review_flags": 6,
+  "balance": {
+    "n": 6,
+    "by_dataset": {
+      "controlled": 6
+    },
+    "by_role": {
+      "addressee": 2,
+      "third_party": 4
+    },
+    "by_referent_changed": {
+      "False": 6
+    },
+    "by_speaker_changed": {
+      "True": 6
+    },
+    "by_role_changed": {
+      "False": 4,
+      "True": 2
+    },
+    "by_distractor_present": {
+      "False": 5,
+      "True": 1
+    },
+    "by_turn_distance": {
+      "0": 1,
+      "1": 4,
+      "None": 1
+    },
+    "by_n_participants": {
+      "3": 6
+    },
+    "by_n_turns": {
+      "4": 4,
+      "5": 1,
+      "6": 1
+    },
+    "by_annotation_status": {
+      "adjudicated": 6
+    },
+    "by_ambiguity_status": {
+      "unambiguous": 6
+    },
+    "by_creation_method": {
+      "llm_authored": 6
+    },
+    "n_pairs": 1,
+    "n_scenarios": 4
+  },
+  "issues": [
+    {
+      "level": "review",
+      "sample_id": "D1-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "D2-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "D4-vocative",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "D4-adjacency",
+      "code": "HUMAN_REVIEW",
+      "message": "deictic_no_text_mention,multi_party_addressee,distractor_check_gold_still_unique"
+    },
+    {
+      "level": "review",
+      "sample_id": "D4-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "review",
+      "sample_id": "D5-third_in_3p",
+      "code": "HUMAN_REVIEW",
+      "message": "multi_party_addressee"
+    },
+    {
+      "level": "warning",
+      "sample_id": null,
+      "code": "ROLE_CELL_EMPTY",
+      "message": "no sample with gold role speaker"
+    },
+    {
+      "level": "warning",
+      "sample_id": null,
+      "code": "CONDITION_CELL_EMPTY",
+      "message": "referent shift does not have both True and False cells"
+    },
+    {
+      "level": "info",
+      "sample_id": null,
+      "code": "NO_ACCEPTED",
+      "message": "no accepted samples yet; evaluation payload will be empty without --include-unreviewed"
+    }
+  ]
+}

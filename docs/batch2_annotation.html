@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="한국어 대화 해석을 독립적으로 기록하는 Local, Full 검수 도구">
+<title>KoImplicit | 개인 검수</title>
+<style>
+:root{color-scheme:light;--ink:#19332f;--muted:#506961;--line:#cddbd5;--green:#176c54;--bg:#f3f6f2}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{max-width:900px;margin:auto;padding:38px 24px 70px}h1{font-size:32px;letter-spacing:-1px;margin:5px 0 14px;line-height:1.3}h2{font-size:24px;margin:0 0 14px}h3{font-size:18px;margin:0 0 12px}p{margin:0 0 14px}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1px}.muted,small{color:var(--muted);font-size:14px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;margin:20px 0}.notice{padding:16px 18px;background:#e6f0e9;border-radius:9px;margin:18px 0}.warning{background:#fff3d8;color:#67471d}.error{color:#9c2637;background:#ffedf0;padding:12px 16px;border-radius:8px;margin:14px 0}label{display:block;font-weight:650;margin:15px 0 6px}input,select,textarea,button{font:inherit}input[type=text],select,textarea{width:100%;padding:11px 12px;border:1px solid #a8bdb2;background:white;border-radius:7px;color:var(--ink)}textarea{min-height:94px;resize:vertical}button,.file-label{display:inline-flex;justify-content:center;align-items:center;border:1px solid #9db3a7;border-radius:8px;padding:11px 17px;cursor:pointer;background:white;color:var(--ink);font-weight:650;margin:0}button.primary{background:var(--green);border-color:var(--green);color:white}button:disabled{opacity:.5;cursor:not-allowed}button:hover:not(:disabled),.file-label:hover{filter:brightness(.96)}:focus-visible{outline:3px solid #ba832a;outline-offset:3px}.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:20px}.steps{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:20px}.steps span{padding:6px 12px;border:1px solid var(--line);border-radius:20px}.steps .active{background:var(--green);color:white}.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}progress{width:100%;height:9px;accent-color:var(--green)}.dialogue{padding:18px;background:#f2f7f3;border-radius:8px;margin:18px 0;white-space:pre-wrap;font-size:18px;line-height:1.9}mark{background:#d5e6a4;color:#20362b;font-weight:700;padding:2px}.candidates{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.candidates span{border:1px solid var(--line);border-radius:6px;padding:4px 11px;background:#fafbf9}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.check{display:flex;align-items:flex-start;gap:9px;font-size:14px;font-weight:400}.check input{margin-top:6px}.saved{font-size:12px;color:var(--muted);margin-top:12px}.file-label input{max-width:240px;font-size:13px;margin-left:12px}.guide{padding-left:22px}.guide li{margin:8px 0}.footer{margin-top:30px;font-size:13px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:600px){main{padding:24px 14px 40px}.panel{padding:20px 16px}.grid{grid-template-columns:1fr}h1{font-size:28px}.actions>*{flex:1 1 auto}.file-label{flex-wrap:wrap}.dialogue{font-size:16px}}
+</style>
+</head>
+<body><main>
+<header><span class="eyebrow">KOIMPLICIT / INDIVIDUAL REVIEW</span><h1>대화를 읽고, 해석을 남겨 주세요.</h1><p class="muted">Local 11개 → Full 11개 / 정답이나 점수는 표시하지 않습니다.</p></header>
+<div id="storage-warning" class="notice warning" role="status" hidden>이 브라우저에서는 자동 저장을 사용할 수 없습니다. 중간 결과 JSON을 내려받아 보관해 주세요. 같은 파일을 불러와 이어할 수 있습니다.</div>
+<div id="conflict" class="error" role="alert" hidden>다른 탭에서 저장 내용이 바뀌었습니다. 덮어쓰기를 막기 위해 입력을 중지했습니다. 현재 내용은 JSON으로 내려받을 수 있습니다. 다른 탭을 닫고 이 페이지를 새로고침해 주세요.</div>
+<p id="error" class="error" role="alert" hidden></p>
+<section id="intro" class="panel">
+<h2>시작하기 전에</h2>
+<ol class="guide"><li><strong>Local:</strong> 목표 발화와 후보만 읽고 판단합니다. 문맥 없이는 확정하기 어려우면 그대로 표시해 주세요.</li><li><strong>Full:</strong> Local 전체를 제출한 뒤 전체 대화를 읽습니다. 제출한 Local 답변은 다시 수정할 수 없습니다.</li><li>마지막에 <strong>결과 JSON</strong>을 내려받아 담당자에게 전달하세요. 답변은 서버로 전송되지 않습니다.</li></ol>
+<p>형광색으로 표시한 서술어의 생략된 주어가 누구인지 판단합니다. 여러 해석이 가능하면 억지로 한 사람을 고르지 마세요. 발화에 있는 어미나 호격, 어휘도 판단 근거로 사용할 수 있습니다.</p>
+<p class="muted">다른 사람과 상의하거나 회의 자료, 작성자 라벨, 모델 의견을 확인하지 않고 진행해 주세요. 이 파일에는 전체 대화도 들어 있으므로 Local 단계에서는 페이지 소스나 결과 파일을 열어 보지 마세요.</p>
+<form id="start-form">
+<label for="annotator">검수자 이름 또는 고유 별명</label><input id="annotator" type="text" maxlength="40" required autocomplete="off" placeholder="서로 구분할 수 있는 이름">
+<label for="exposure">이 문항의 전체 대화나 회의 자료, 작성자 라벨, 모델 의견을 이미 본 적이 있나요?</label><select id="exposure" required><option value="">선택해 주세요</option><option value="no">아니요</option><option value="yes">예</option><option value="unsure">잘 모르겠습니다</option></select>
+<p class="muted">“예” 또는 “잘 모르겠습니다”도 참여할 수 있습니다. 노출 여부를 결과에 남겨 독립 검수와 구분합니다.</p>
+<label class="check"><input id="independent" type="checkbox" required><span>이번 답변은 다른 사람이나 모델과 상의하지 않고 직접 작성하겠습니다.</span></label>
+<div class="actions"><button class="primary" type="submit">Local 검수 시작</button></div>
+</form>
+</section>
+<section id="workspace" hidden>
+<div class="steps" aria-label="검수 단계"><span id="step-local">1. Local</span><span id="step-full">2. Full</span><span id="step-done">3. 결과 공유</span></div>
+<p id="identity" class="saved"></p>
+<section id="question-panel" class="panel" hidden>
+<div class="topline"><strong id="phase-label"></strong><span id="position-label" class="muted"></span></div><progress id="progress" max="11" value="0" aria-label="현재 단계 응답 진행률"></progress>
+<p id="condition-help" class="muted"></p><h2 id="question-title" tabindex="-1"></h2>
+<div id="dialogue" class="dialogue"></div><p class="muted">후보 인물</p><div id="candidates" class="candidates"></div>
+<form id="answer-form">
+<label for="ambiguity">누구를 가리키는지 확정할 수 있나요?</label><select id="ambiguity" required><option value="">선택해 주세요</option><option value="unambiguous">한 사람으로 확정할 수 있음</option><option value="ambiguous">둘 이상의 해석이 가능함</option><option value="uncertain">판단하기 어려움</option></select>
+<div id="referent-wrap" hidden><label for="referent_id">생략된 주어는 누구인가요?</label><select id="referent_id"></select></div>
+<div class="grid"><div><label for="context_sufficient">제시된 정보만으로 누구인지 판단하기에 충분한가요?</label><select id="context_sufficient" required><option value="">선택해 주세요</option><option value="yes">충분함</option><option value="no">부족함</option></select></div><div id="naturalness-wrap" hidden><label for="naturalness_1to5">전체 대화가 자연스러운가요?</label><select id="naturalness_1to5"><option value="">선택해 주세요</option><option value="1">1 : 매우 부자연스러움</option><option value="2">2 : 부자연스러움</option><option value="3">3 : 보통</option><option value="4">4 : 자연스러움</option><option value="5">5 : 매우 자연스러움</option></select></div></div>
+<div id="addressee-wrap" hidden><label for="addressee_id">목표 발화는 누구에게 하는 말인가요?</label><select id="addressee_id"></select><p class="muted">호격이나 2인칭 표현, 질문과 답의 연결 및 발화 내용으로 판단하세요. 한 사람으로 확정되지 않으면 “확정할 수 없음”을 고르세요.</p></div>
+<label for="notes">판단 근거</label><textarea id="notes" maxlength="1500" required placeholder="근거가 된 표현이나, 다른 해석이 가능한 이유를 짧게 적어 주세요."></textarea>
+<div class="actions"><button id="previous" type="button">이전 문항</button><button id="next" class="primary" type="submit">다음 문항</button></div>
+</form></section>
+<section id="between" class="panel" hidden><h2 tabindex="-1">Local 제출 완료</h2><p>Local 답변 11개가 잠겼습니다. Full에서는 전체 대화를 읽고 새로 판단해 주세요. 이전 답변은 화면에 표시하지 않습니다.</p><p class="muted">같은 문항을 다시 보는 기억 효과가 있을 수 있습니다. Local과 Full의 진행 순서 및 시각을 결과에 함께 기록합니다.</p><div class="actions"><button id="start-full" class="primary">Full 검수 시작</button></div></section>
+<section id="done" class="panel" hidden><h2 tabindex="-1">검수를 마쳤습니다.</h2><p>Local 11개와 Full 11개의 답변을 기록했습니다. <strong>아래 결과 JSON 파일을 내려받아 담당자에게 공유해 주세요.</strong> 이 페이지가 답변을 자동으로 보내지는 않습니다.</p><p id="exposure-summary"></p><p class="muted">이 결과는 11개 문항의 개인 판단 기록입니다. 공식 채택 여부나 전체 데이터셋의 품질을 확정하는 결과는 아닙니다. 문항 간 비교와 최종 조정은 별도로 진행합니다.</p><div class="actions"><button id="download-final" class="primary">결과 JSON 다운로드</button><button id="download-local">Local CSV 다운로드</button><button id="download-full">Full CSV 다운로드</button></div><p class="muted">JSON에는 사전 노출 여부와 진행 기록이 포함됩니다. CSV는 기존 분석 도구용이며 JSON과 함께 보관해 주세요.</p></section>
+<p id="save-status" class="saved" role="status"></p>
+</section>
+<section class="panel"><h3>중간 저장과 이어하기</h3><p class="muted">같은 브라우저와 같은 파일 위치에서는 자동 저장된 답변을 이어합니다. 기기나 파일 위치를 바꾸기 전에는 JSON을 내려받으세요. 불러오기는 본인의 파일로만 진행해 주세요.</p><div class="actions"><button id="download-draft" disabled>현재 답변 JSON 다운로드</button><label class="file-label">내 JSON 불러오기<input id="import" type="file" accept=".json,application/json"></label><button id="reset" hidden>다른 검수자 시작</button></div></section>
+<noscript><p class="error">검수를 진행하려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+<p class="footer">오프라인 개인 검수용 / 답변 및 진행 정보는 이 브라우저에 저장됩니다. 공유 기기에서는 결과를 내려받은 뒤 “다른 검수자 시작”으로 저장된 답변을 지워 주세요. HTML 파일만 전달해도 검수가 가능합니다.</p>
+<script id="review-data" type="application/json">{
+  "format": "koimplicit-human-review-v1",
+  "form_id": "batch2_focus11_v1",
+  "dataset_version": "batch2_v0",
+  "sheet_fields": [
+    "order",
+    "review_id",
+    "dialogue",
+    "target_turn",
+    "target_predicate",
+    "target_speaker",
+    "candidates",
+    "naturalness_1to5",
+    "referent_id",
+    "addressee_id",
+    "context_sufficient",
+    "ambiguity",
+    "notes"
+  ],
+  "items": [
+    {
+      "review_id": "R001",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "선우"
+        },
+        {
+          "id": "P2",
+          "name": "미래"
+        },
+        {
+          "id": "P3",
+          "name": "정훈"
+        }
+      ],
+      "addressee_candidates": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "local": {
+        "order": 0,
+        "review_id": "R001",
+        "dialogue": "선우: 미래야, 요즘 [[힘든 일 있는 것 같지 않아]]?",
+        "target_turn": "",
+        "target_predicate": "힘든 일 있는 것 같지 않아",
+        "target_speaker": "선우",
+        "candidates": "P1=선우; P2=미래; P3=정훈",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R001",
+        "dialogue": "정훈: 저 오늘 반차 쓸게요.\n선우: 무슨 일 있어?\n정훈: 집에 일이 좀 있어서요.\n선우: 미래야, 요즘 [[힘든 일 있는 것 같지 않아]]?",
+        "target_turn": 4,
+        "target_predicate": "힘든 일 있는 것 같지 않아",
+        "target_speaker": "선우",
+        "candidates": "P1=선우; P2=미래; P3=정훈",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R006",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "지우"
+        },
+        {
+          "id": "P2",
+          "name": "현서"
+        },
+        {
+          "id": "T1",
+          "name": "삼촌"
+        },
+        {
+          "id": "T2",
+          "name": "고모"
+        }
+      ],
+      "addressee_candidates": [],
+      "local": {
+        "order": 0,
+        "review_id": "R006",
+        "dialogue": "지우: 아니, 다음 주에 [[오신대]].",
+        "target_turn": "",
+        "target_predicate": "오신대",
+        "target_speaker": "지우",
+        "candidates": "P1=지우; P2=현서; T1=삼촌; T2=고모",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R006",
+        "dialogue": "현서: 삼촌은 연락 있었어?\n지우: 응, 어제 전화 왔어. 고모도 같이 계시더라.\n현서: 그럼 이번 주말에 오셔?\n지우: 아니, 다음 주에 [[오신대]].",
+        "target_turn": 4,
+        "target_predicate": "오신대",
+        "target_speaker": "지우",
+        "candidates": "P1=지우; P2=현서; T1=삼촌; T2=고모",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R007",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "아빠"
+        },
+        {
+          "id": "P2",
+          "name": "지원"
+        },
+        {
+          "id": "P3",
+          "name": "태오"
+        }
+      ],
+      "addressee_candidates": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "local": {
+        "order": 0,
+        "review_id": "R007",
+        "dialogue": "아빠: 지원아, 요즘 매일 저렇게 [[일찍 나가더라]].",
+        "target_turn": "",
+        "target_predicate": "일찍 나가더라",
+        "target_speaker": "아빠",
+        "candidates": "P1=아빠; P2=지원; P3=태오",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R007",
+        "dialogue": "태오: 나 내일 일곱 시에 나가야 돼.\n아빠: 그렇게 일찍?\n태오: 응, 아침 자습.\n아빠: 지원아, 요즘 매일 저렇게 [[일찍 나가더라]].",
+        "target_turn": 4,
+        "target_predicate": "일찍 나가더라",
+        "target_speaker": "아빠",
+        "candidates": "P1=아빠; P2=지원; P3=태오",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R008",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "하린"
+        },
+        {
+          "id": "P2",
+          "name": "준영"
+        },
+        {
+          "id": "T1",
+          "name": "민찬"
+        },
+        {
+          "id": "T2",
+          "name": "수호"
+        }
+      ],
+      "addressee_candidates": [],
+      "local": {
+        "order": 0,
+        "review_id": "R008",
+        "dialogue": "준영: 봤어. [[진짜 많이 늘었다]].",
+        "target_turn": "",
+        "target_predicate": "진짜 많이 늘었다",
+        "target_speaker": "준영",
+        "candidates": "P1=하린; P2=준영; T1=민찬; T2=수호",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R008",
+        "dialogue": "하린: 민찬이 어제 연주 영상 올렸더라. 수호랑 같이 찍은 거.\n준영: 봤어. [[진짜 많이 늘었다]].",
+        "target_turn": 2,
+        "target_predicate": "진짜 많이 늘었다",
+        "target_speaker": "준영",
+        "candidates": "P1=하린; P2=준영; T1=민찬; T2=수호",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R041",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "아린"
+        },
+        {
+          "id": "P2",
+          "name": "태민"
+        },
+        {
+          "id": "T1",
+          "name": "규현"
+        },
+        {
+          "id": "T2",
+          "name": "선호"
+        }
+      ],
+      "addressee_candidates": [],
+      "local": {
+        "order": 0,
+        "review_id": "R041",
+        "dialogue": "태민: [[오늘 운이 좋았네]].",
+        "target_turn": "",
+        "target_predicate": "오늘 운이 좋았네",
+        "target_speaker": "태민",
+        "candidates": "P1=아린; P2=태민; T1=규현; T2=선호",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R041",
+        "dialogue": "아린: 규현이는 면접 질문이 다 아는 거였대. 선호랑 같은 조였는데.\n태민: [[오늘 운이 좋았네]].",
+        "target_turn": 2,
+        "target_predicate": "오늘 운이 좋았네",
+        "target_speaker": "태민",
+        "candidates": "P1=아린; P2=태민; T1=규현; T2=선호",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R045",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "아빠"
+        },
+        {
+          "id": "P2",
+          "name": "지원"
+        },
+        {
+          "id": "P3",
+          "name": "태오"
+        }
+      ],
+      "addressee_candidates": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "local": {
+        "order": 0,
+        "review_id": "R045",
+        "dialogue": "아빠: 그럼 나갈 때 [[문단속 잘하고]].",
+        "target_turn": "",
+        "target_predicate": "문단속 잘하고",
+        "target_speaker": "아빠",
+        "candidates": "P1=아빠; P2=지원; P3=태오",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R045",
+        "dialogue": "아빠: 내일 아침에 누가 먼저 나가?\n지원: 나는 아홉 시 수업이야.\n태오: 난 일곱 시에 나가야 돼.\n아빠: 그럼 나갈 때 [[문단속 잘하고]].",
+        "target_turn": 4,
+        "target_predicate": "문단속 잘하고",
+        "target_speaker": "아빠",
+        "candidates": "P1=아빠; P2=지원; P3=태오",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R050",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "나은"
+        },
+        {
+          "id": "P2",
+          "name": "시온"
+        },
+        {
+          "id": "T1",
+          "name": "병훈"
+        },
+        {
+          "id": "T2",
+          "name": "주원"
+        }
+      ],
+      "addressee_candidates": [],
+      "local": {
+        "order": 0,
+        "review_id": "R050",
+        "dialogue": "시온: 다른 데도 안 보고? [[너무 성급했어]].",
+        "target_turn": "",
+        "target_predicate": "너무 성급했어",
+        "target_speaker": "시온",
+        "candidates": "P1=나은; P2=시온; T1=병훈; T2=주원",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R050",
+        "dialogue": "나은: 병훈이 그 집 바로 계약해 버렸대.\n시온: 다른 데도 안 보고? [[너무 성급했어]].",
+        "target_turn": 2,
+        "target_predicate": "너무 성급했어",
+        "target_speaker": "시온",
+        "candidates": "P1=나은; P2=시온; T1=병훈; T2=주원",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R053",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "이안"
+        },
+        {
+          "id": "P2",
+          "name": "수호"
+        },
+        {
+          "id": "P3",
+          "name": "예나"
+        }
+      ],
+      "addressee_candidates": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "local": {
+        "order": 0,
+        "review_id": "R053",
+        "dialogue": "이안: 수호야, 다음 달에 한꺼번에 [[내도 되지]]?",
+        "target_turn": "",
+        "target_predicate": "내도 되지",
+        "target_speaker": "이안",
+        "candidates": "P1=이안; P2=수호; P3=예나",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R053",
+        "dialogue": "예나: 나 이번 달 회비 못 낼 것 같아.\n이안: 왜?\n예나: 알바비가 늦게 들어와.\n이안: 수호야, 다음 달에 한꺼번에 [[내도 되지]]?",
+        "target_turn": 4,
+        "target_predicate": "내도 되지",
+        "target_speaker": "이안",
+        "candidates": "P1=이안; P2=수호; P3=예나",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R059",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "유리"
+        },
+        {
+          "id": "P2",
+          "name": "동하"
+        },
+        {
+          "id": "P3",
+          "name": "세훈"
+        }
+      ],
+      "addressee_candidates": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "local": {
+        "order": 0,
+        "review_id": "R059",
+        "dialogue": "유리: 세훈아, 지난번에도 한 시간 [[늦었잖아]].",
+        "target_turn": "",
+        "target_predicate": "늦었잖아",
+        "target_speaker": "유리",
+        "candidates": "P1=유리; P2=동하; P3=세훈",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R059",
+        "dialogue": "동하: 나 토요일에 좀 늦을 것 같아.\n유리: 얼마나?\n동하: 한 시간쯤.\n유리: 세훈아, 지난번에도 한 시간 [[늦었잖아]].",
+        "target_turn": 4,
+        "target_predicate": "늦었잖아",
+        "target_speaker": "유리",
+        "candidates": "P1=유리; P2=동하; P3=세훈",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R063",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "채린"
+        },
+        {
+          "id": "P2",
+          "name": "민석"
+        },
+        {
+          "id": "P3",
+          "name": "진우"
+        }
+      ],
+      "addressee_candidates": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "local": {
+        "order": 0,
+        "review_id": "R063",
+        "dialogue": "채린: 민석아, 요즘 계속 [[아픈 것 같지 않아]]?",
+        "target_turn": "",
+        "target_predicate": "아픈 것 같지 않아",
+        "target_speaker": "채린",
+        "candidates": "P1=채린; P2=민석; P3=진우",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R063",
+        "dialogue": "진우: 나 오늘 좀 일찍 가야 돼.\n채린: 왜?\n진우: 병원 예약.\n채린: 민석아, 요즘 계속 [[아픈 것 같지 않아]]?",
+        "target_turn": 4,
+        "target_predicate": "아픈 것 같지 않아",
+        "target_speaker": "채린",
+        "candidates": "P1=채린; P2=민석; P3=진우",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    },
+    {
+      "review_id": "R064",
+      "candidates": [
+        {
+          "id": "P1",
+          "name": "하린"
+        },
+        {
+          "id": "P2",
+          "name": "준영"
+        },
+        {
+          "id": "T1",
+          "name": "민찬"
+        },
+        {
+          "id": "T2",
+          "name": "수호"
+        }
+      ],
+      "addressee_candidates": [],
+      "local": {
+        "order": 0,
+        "review_id": "R064",
+        "dialogue": "준영: 봤어. [[진짜 많이 늘었다]].",
+        "target_turn": "",
+        "target_predicate": "진짜 많이 늘었다",
+        "target_speaker": "준영",
+        "candidates": "P1=하린; P2=준영; T1=민찬; T2=수호",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      },
+      "full": {
+        "order": 0,
+        "review_id": "R064",
+        "dialogue": "하린: 민찬이 어제 연주 영상 올렸더라.\n준영: 봤어. [[진짜 많이 늘었다]].",
+        "target_turn": 2,
+        "target_predicate": "진짜 많이 늘었다",
+        "target_speaker": "준영",
+        "candidates": "P1=하린; P2=준영; T1=민찬; T2=수호",
+        "naturalness_1to5": "",
+        "referent_id": "",
+        "addressee_id": "",
+        "context_sufficient": "",
+        "ambiguity": "",
+        "notes": ""
+      }
+    }
+  ],
+  "data_hash": "31b54dea470dfdd3d308b672e468958d6f06497bb1d691f467c4431ac49f6b15"
+}</script>
+<script>
+'use strict';
+const DATA = JSON.parse(document.getElementById('review-data').textContent);
+const ITEMS = new Map(DATA.items.map(item => [item.review_id, item]));
+const IDS = Array.from(ITEMS.keys());
+const KEY = 'koimplicit:' + DATA.form_id + ':' + DATA.data_hash;
+const FIELDS = ['naturalness_1to5','referent_id','addressee_id','context_sufficient','ambiguity','notes'];
+const $ = id => document.getElementById(id);
+let state = null, lastSaved = null, storageAvailable = true, conflicted = false;
+function error(message) { $('error').textContent = message; $('error').hidden = !message; }
+function now() { return new Date().toISOString(); }
+function shuffled(ids) {
+ const values = ids.slice();
+ for (let i = values.length - 1; i > 0; i--) {
+  const random = new Uint32Array(1); crypto.getRandomValues(random);
+  const j = random[0] % (i + 1); [values[i], values[j]] = [values[j], values[i]];
+ }
+ return values;
+}
+function blank() { return Object.fromEntries(FIELDS.map(field => [field, ''])); }
+function currentItem() { return ITEMS.get(state.order[state.stage][state.position[state.stage]]); }
+function participantIds(item) { return item.candidates.map(p => p.id); }
+function answerProblem(answer, item, phase) {
+ if (!answer || !['unambiguous','ambiguous','uncertain'].includes(answer.ambiguity)) return '확정 가능 여부를 선택해 주세요.';
+ if (answer.ambiguity === 'unambiguous' && !participantIds(item).includes(answer.referent_id)) return '주어를 선택해 주세요.';
+ if (answer.ambiguity !== 'unambiguous' && answer.referent_id) return '확정되지 않은 주어 선택은 비워 주세요.';
+ if (!['yes','no'].includes(answer.context_sufficient)) return '정보가 충분한지 선택해 주세요.';
+ if (!answer.notes || !answer.notes.trim()) return '판단 근거를 적어 주세요.';
+ if (phase === 'full' && !['1','2','3','4','5'].includes(answer.naturalness_1to5)) return '대화의 자연스러움을 선택해 주세요.';
+ if (phase === 'full' && item.addressee_candidates.length && ![...item.addressee_candidates,'unknown'].includes(answer.addressee_id)) return '목표 발화의 청자를 선택해 주세요.';
+ return '';
+}
+function allAnswered(phase) { return IDS.every(id => !answerProblem(state.answers[phase][id], ITEMS.get(id), phase)); }
+function validState(value) {
+ if (!value || value.format !== DATA.format || value.form_id !== DATA.form_id || value.data_hash !== DATA.data_hash) throw Error('이 검수 파일과 맞는 결과 JSON이 아닙니다.');
+ if (typeof value.session_id !== 'string' || !/^[a-f0-9]{24}$/.test(value.session_id) || typeof value.annotator !== 'string' || !value.annotator.trim() || value.annotator.length > 40 || !['yes','no','unsure'].includes(value.prior_exposure)) throw Error('검수자 정보가 올바르지 않습니다.');
+ if (!['local','between','full','done'].includes(value.stage) || value.independent_commitment !== true || !Number.isInteger(value.revision) || value.revision < 0) throw Error('진행 정보가 올바르지 않습니다.');
+ for (const key of ['started_at','updated_at']) if (typeof value[key] !== 'string' || !Number.isFinite(Date.parse(value[key]))) throw Error('진행 시각이 올바르지 않습니다.');
+ for (const phase of ['local','full']) {
+  const order = value.order?.[phase], answers = value.answers?.[phase], position = value.position?.[phase];
+  if (!Array.isArray(order) || order.length !== IDS.length || new Set(order).size !== IDS.length || !order.every(id => ITEMS.has(id)) || !Number.isInteger(position) || position < 0 || position >= IDS.length || !answers || typeof answers !== 'object' || Array.isArray(answers)) throw Error('문항 순서 또는 답변 목록이 올바르지 않습니다.');
+  for (const [id, answer] of Object.entries(answers)) {
+   if (!ITEMS.has(id) || !answer || typeof answer !== 'object' || FIELDS.some(field => typeof answer[field] !== 'string') || typeof answer.recorded_at !== 'string' || !Number.isFinite(Date.parse(answer.recorded_at))) throw Error('답변 형식이 올바르지 않습니다.');
+   const item=ITEMS.get(id);
+   if (FIELDS.some(field=>answer[field].length > (field==='notes' ? 1500 : 30)) || !['','unambiguous','ambiguous','uncertain'].includes(answer.ambiguity) || !['','yes','no'].includes(answer.context_sufficient) || !['','1','2','3','4','5'].includes(answer.naturalness_1to5) || !['',...participantIds(item)].includes(answer.referent_id) || !['','unknown',...item.addressee_candidates].includes(answer.addressee_id)) throw Error('후보 또는 응답 범위가 올바르지 않습니다.');
+   if ((answer.ambiguity !== 'unambiguous' && answer.referent_id) || (phase === 'local' && (answer.naturalness_1to5 || answer.addressee_id)) || (!item.addressee_candidates.length && answer.addressee_id)) throw Error('조건과 답변 내용이 맞지 않습니다.');
+  }
+ }
+ const complete = phase => IDS.every(id => !answerProblem(value.answers[phase][id],ITEMS.get(id),phase));
+ const timestamp = key => typeof value[key]==='string' && Number.isFinite(Date.parse(value[key]));
+ if (value.stage !== 'local' && (!complete('local') || !timestamp('local_submitted_at'))) throw Error('Local 제출 기록이 없습니다.');
+ if (['full','done'].includes(value.stage) && !timestamp('full_started_at')) throw Error('Full 시작 기록이 없습니다.');
+ if (value.stage==='done' && (!complete('full') || !timestamp('completed_at'))) throw Error('Full 제출 기록이 없습니다.');
+ if (['local','between'].includes(value.stage) && (Object.keys(value.answers.full).length || value.full_started_at || value.completed_at)) throw Error('단계 순서가 올바르지 않습니다.');
+ if (value.stage==='local' && value.local_submitted_at) throw Error('잠긴 Local 답변을 수정 단계로 되돌릴 수 없습니다.');
+ return value;
+}
+function lockForConflict() {
+ conflicted = true; $('conflict').hidden = false;
+ document.querySelectorAll('#start-form input,#start-form select,#start-form button,#answer-form input,#answer-form textarea,#answer-form select,#answer-form button,#start-full,#reset,#import').forEach(el => el.disabled = true);
+}
+function persist() {
+ if (!state || conflicted) return;
+ state.updated_at = now(); state.revision++;
+ if (storageAvailable) {
+  try {
+   if (localStorage.getItem(KEY) !== lastSaved) { lockForConflict(); return; }
+   const raw = JSON.stringify(state); localStorage.setItem(KEY,raw); lastSaved=raw;
+  } catch (_) { storageAvailable=false; $('storage-warning').hidden=false; }
+ }
+ $('save-status').textContent = storageAvailable ? '이 브라우저에 저장됨: ' + new Date(state.updated_at).toLocaleTimeString('ko-KR') : '현재 창에만 저장 중입니다. JSON을 내려받아 보관해 주세요.';
+}
+function setOptions(select, pairs, chosen, placeholder='선택해 주세요') {
+ select.replaceChildren(new Option(placeholder,''), ...pairs.map(([value,label])=>new Option(label,value))); select.value=chosen;
+}
+function showText(text) {
+ const box=$('dialogue');box.replaceChildren();
+ for (const part of text.split(/(\[\[[\s\S]*?\]\])/g)) {
+  if (part.startsWith('[[') && part.endsWith(']]')) {const mark=document.createElement('mark');mark.textContent=part.slice(2,-2);box.append(mark);}
+  else box.append(document.createTextNode(part));
+ }
+}
+function render() {
+ const stage=state?.stage;
+ $('intro').hidden=!!state; $('workspace').hidden=!state;
+ $('download-draft').disabled=!state; $('reset').hidden=!state;
+ for (const part of ['question-panel','between','done']) $(part).hidden = part==='question-panel' ? !['local','full'].includes(stage) : stage!==part;
+ for (const phase of ['local','full','done']) $('step-'+phase).classList.toggle('active',stage===phase || (phase==='local' && stage==='between'));
+ if (!state) return;
+ $('identity').textContent=state.annotator+' / 사전 노출: '+({yes:'있음',no:'없음',unsure:'모르겠음'}[state.prior_exposure]);
+ if (stage==='done') $('exposure-summary').textContent=state.prior_exposure==='no' ? '사전 노출 없음으로 기록했습니다.' : '사전 노출이 있거나 불확실한 기록입니다. 독립 블라인드 검수와 구분해 전달해 주세요.';
+ if (!['local','full'].includes(stage)) return;
+ const item=currentItem(), answer=state.answers[stage][item.review_id] || blank(), full=stage==='full';
+ $('phase-label').textContent=full?'Full / 전체 대화':'Local / 목표 발화만';
+ $('position-label').textContent=(state.position[stage]+1)+' / '+IDS.length;
+ $('progress').value=IDS.filter(id=>!answerProblem(state.answers[stage][id],ITEMS.get(id),stage)).length;
+ $('condition-help').textContent=full?'전체 대화를 읽고 새로 판단해 주세요.':'이 발화와 후보만으로 판단해 주세요. 앞 문맥을 상상해 정답을 맞힐 필요는 없습니다.';
+ $('question-title').textContent='문항 '+item.review_id;
+ showText(item[stage].dialogue);
+ $('candidates').replaceChildren(...item.candidates.map(p=>{const el=document.createElement('span');el.textContent=p.name;return el;}));
+ for (const field of ['ambiguity','context_sufficient','naturalness_1to5','notes']) $(field).value=answer[field];
+ setOptions($('referent_id'),item.candidates.map(p=>[p.id,p.name]),answer.referent_id);
+ const addressee=item.addressee_candidates.length>0;
+ setOptions($('addressee_id'),[...item.candidates.filter(p=>item.addressee_candidates.includes(p.id)).map(p=>[p.id,p.name]),['unknown','한 사람으로 확정할 수 없음']],answer.addressee_id);
+ $('referent-wrap').hidden=answer.ambiguity!=='unambiguous'; $('referent_id').required=answer.ambiguity==='unambiguous';
+ $('naturalness-wrap').hidden=!full; $('naturalness_1to5').required=full;
+ $('addressee-wrap').hidden=!full || !addressee; $('addressee_id').required=full && addressee;
+ $('previous').disabled=state.position[stage]===0;
+ $('next').textContent=state.position[stage]===IDS.length-1 ? (full?'Full 답변 제출':'Local 답변 제출') : '다음 문항';
+ if (conflicted) lockForConflict();
+}
+function capture() {
+ if (!state || conflicted || !['local','full'].includes(state.stage)) return;
+ const item=currentItem(), answer=Object.fromEntries(FIELDS.map(field=>[field,$(field).value]));
+ if (answer.ambiguity!=='unambiguous') answer.referent_id='';
+ if (state.stage==='local') {answer.naturalness_1to5='';answer.addressee_id='';}
+ if (!item.addressee_candidates.length) answer.addressee_id='';
+ answer.recorded_at=now();state.answers[state.stage][item.review_id]=answer;persist();
+ $('progress').value=IDS.filter(id=>!answerProblem(state.answers[state.stage][id],ITEMS.get(id),state.stage)).length;
+}
+$('answer-form').addEventListener('input',event=>{
+ if (event.target.id==='ambiguity') {
+  const definite=$('ambiguity').value==='unambiguous';$('referent-wrap').hidden=!definite;$('referent_id').required=definite;if (!definite) $('referent_id').value='';
+ }
+ capture();error('');
+});
+$('start-form').addEventListener('submit',event=>{
+ event.preventDefault();if(conflicted)return;
+ const name=$('annotator').value.trim();if(!name){error('이름 또는 별명을 적어 주세요.');return;}
+ const random=new Uint8Array(12);crypto.getRandomValues(random);const time=now();
+ state={format:DATA.format,form_id:DATA.form_id,data_hash:DATA.data_hash,dataset_version:DATA.dataset_version,session_id:Array.from(random,b=>b.toString(16).padStart(2,'0')).join(''),annotator:name,prior_exposure:$('exposure').value,independent_commitment:true,started_at:time,updated_at:time,revision:0,stage:'local',order:{local:shuffled(IDS),full:shuffled(IDS)},position:{local:0,full:0},answers:{local:{},full:{}},local_submitted_at:null,full_started_at:null,completed_at:null};
+ persist();render();$('question-title').focus();error('');
+});
+$('answer-form').addEventListener('submit',event=>{
+ event.preventDefault();if(conflicted)return;capture();if(conflicted)return;
+ const phase=state.stage, problem=answerProblem(state.answers[phase][currentItem().review_id],currentItem(),phase);
+ if(problem){error(problem);return;}error('');
+ if(state.position[phase]<IDS.length-1) state.position[phase]++;
+ else {
+  const missing=state.order[phase].findIndex(id=>answerProblem(state.answers[phase][id],ITEMS.get(id),phase));
+  if(missing>=0){state.position[phase]=missing;persist();render();error('아직 응답하지 않은 문항을 완료해 주세요.');return;}
+  if(!window.confirm(phase==='local'?'Local 11개 답변을 제출할까요? 제출 후에는 수정할 수 없습니다.':'Full 11개 답변을 제출할까요? 제출 후에는 수정할 수 없습니다.'))return;
+  if(phase==='local'){state.local_submitted_at=now();state.stage='between';}
+  else{state.completed_at=now();state.stage='done';}
+ }
+ persist();render();document.querySelector('#question-panel:not([hidden]) h2,#between:not([hidden]) h2,#done:not([hidden]) h2')?.focus();
+});
+$('previous').addEventListener('click',()=>{if(conflicted)return;capture();if(conflicted)return;state.position[state.stage]=Math.max(0,state.position[state.stage]-1);persist();render();$('question-title').focus();});
+$('start-full').addEventListener('click',()=>{if(conflicted || state.stage!=='between' || !allAnswered('local'))return;state.full_started_at=now();state.stage='full';persist();render();$('question-title').focus();});
+function download(content,type,name) {
+ const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download=name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+}
+function fileStem(){return state.annotator.replace(/[^\p{L}\p{N}_-]/gu,'_')+'_'+state.session_id.slice(0,8);}
+function downloadJSON(){if(!state)return;capture();download(JSON.stringify(state,null,2)+'\n','application/json;charset=utf-8','review_'+fileStem()+'_'+(state.stage==='done'?'complete':'draft')+'.json');}
+$('download-final').addEventListener('click',downloadJSON);$('download-draft').addEventListener('click',downloadJSON);
+function csvCell(value) {
+ let text=String(value ?? '');
+ // Spreadsheet formula protection; the JSON retains exact original free text.
+ if (/^[\s]*[=+@-]/.test(text) || /^[\t\r\n]/.test(text)) text="'"+text;
+ return '"'+text.replaceAll('"','""')+'"';
+}
+function downloadCSV(phase){
+ if(!state || state.stage!=='done')return;
+ const rows=state.order[phase].map((id,index)=>{
+  const item=ITEMS.get(id),answer=state.answers[phase][id];
+  return {...item[phase],order:index+1,...Object.fromEntries(FIELDS.map(field=>[field,field==='addressee_id'&&answer[field]==='unknown'?'':answer[field]]))};
+ });
+ const text='\ufeff'+[DATA.sheet_fields,...rows.map(row=>DATA.sheet_fields.map(field=>row[field]))].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
+ download(text,'text/csv;charset=utf-8','sheet_'+phase+'_'+fileStem()+'.csv');
+}
+$('download-local').addEventListener('click',()=>downloadCSV('local'));$('download-full').addEventListener('click',()=>downloadCSV('full'));
+$('import').addEventListener('change',async event=>{
+ const file=event.target.files[0];if(!file || conflicted)return;
+ try{
+  if(file.size>1000000)throw Error('1MB 이하의 검수 결과 JSON을 선택해 주세요.');
+  const imported=validState(JSON.parse(await file.text()));
+  if (state && imported.session_id === state.session_id) {
+   if (state.local_submitted_at && (imported.local_submitted_at !== state.local_submitted_at || JSON.stringify(imported.answers.local) !== JSON.stringify(state.answers.local))) throw Error('제출한 Local 답변을 이전 상태로 되돌릴 수 없습니다.');
+   if (state.full_started_at && imported.full_started_at !== state.full_started_at) throw Error('Full을 시작하기 전으로 되돌릴 수 없습니다.');
+   if (state.completed_at && (imported.completed_at !== state.completed_at || JSON.stringify(imported.answers.full) !== JSON.stringify(state.answers.full))) throw Error('제출한 Full 답변을 이전 상태로 되돌릴 수 없습니다.');
+  }
+  if(state && !window.confirm('현재 답변 대신 불러온 답변을 이어할까요? 보관할 현재 답변은 먼저 JSON으로 내려받아 주세요.'))return;
+  state=imported;persist();render();error('');
+ }catch(reason){error('불러오지 못했습니다: '+reason.message);}finally{event.target.value='';}
+});
+$('reset').addEventListener('click',()=>{
+ if(conflicted || !window.confirm('현재 브라우저의 답변을 지우고 다른 검수자로 시작할까요? 필요한 결과 JSON을 먼저 내려받았는지 확인해 주세요.'))return;
+ if(storageAvailable){try{if(localStorage.getItem(KEY)!==lastSaved){lockForConflict();return;}localStorage.removeItem(KEY);lastSaved=null;}catch(_){storageAvailable=false;}}
+ state=null;$('start-form').reset();render();error('');
+});
+window.addEventListener('storage',event=>{if(event.key===KEY && event.newValue!==lastSaved)lockForConflict();});
+try{lastSaved=localStorage.getItem(KEY);if(lastSaved)state=validState(JSON.parse(lastSaved));}
+catch(reason){storageAvailable=false;$('storage-warning').hidden=false;if(lastSaved)error('저장된 답변을 복구하지 못했습니다. 보관한 JSON을 불러와 주세요. 원래 저장 기록은 덮어쓰지 않습니다.');}
+render();
+if(state)$('save-status').textContent='저장된 답변을 불러왔습니다. 마지막 저장: '+new Date(state.updated_at).toLocaleString('ko-KR');
+</script></main></body></html>

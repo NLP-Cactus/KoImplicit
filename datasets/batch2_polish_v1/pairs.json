@@ -1,0 +1,300 @@
+{
+  "check_level": "automatic_structural_only",
+  "n_pairs": 6,
+  "n_single_variable": 6,
+  "n_compound": 0,
+  "problems": [],
+  "pairs": [
+    {
+      "pair_id": "C5:keep_other~keep_same",
+      "scenario_id": "C5",
+      "a": "C5-keep_other",
+      "b": "C5-keep_same",
+      "variants": [
+        "keep_other",
+        "keep_same"
+      ],
+      "claimed_manipulations": [
+        "anchor_speaker"
+      ],
+      "differing_variables": {
+        "speaker_changed": [
+          true,
+          false
+        ],
+        "anchor_turn": [
+          3,
+          2
+        ]
+      },
+      "differing_turns": [
+        2,
+        3
+      ],
+      "same_target_utterance": true,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": false,
+      "observed_gold_change": false,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": true,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    },
+    {
+      "pair_id": "C5:keep_other~shift_other",
+      "scenario_id": "C5",
+      "a": "C5-keep_other",
+      "b": "C5-shift_other",
+      "variants": [
+        "keep_other",
+        "shift_other"
+      ],
+      "claimed_manipulations": [
+        "anchor_entity"
+      ],
+      "differing_variables": {
+        "referent_changed": [
+          false,
+          true
+        ],
+        "most_recent_mentioned_id": [
+          "T1",
+          "T2"
+        ],
+        "distractor_present": [
+          false,
+          true
+        ],
+        "anchor_referent_id": [
+          "T1",
+          "T2"
+        ]
+      },
+      "differing_turns": [
+        3
+      ],
+      "same_target_utterance": true,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": false,
+      "observed_gold_change": false,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": true,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    },
+    {
+      "pair_id": "C5:keep_same~shift_same",
+      "scenario_id": "C5",
+      "a": "C5-keep_same",
+      "b": "C5-shift_same",
+      "variants": [
+        "keep_same",
+        "shift_same"
+      ],
+      "claimed_manipulations": [
+        "anchor_entity"
+      ],
+      "differing_variables": {
+        "referent_changed": [
+          false,
+          true
+        ],
+        "most_recent_mentioned_id": [
+          "T1",
+          "T2"
+        ],
+        "distractor_present": [
+          false,
+          true
+        ],
+        "anchor_referent_id": [
+          "T1",
+          "T2"
+        ]
+      },
+      "differing_turns": [
+        2
+      ],
+      "same_target_utterance": true,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": false,
+      "observed_gold_change": false,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": true,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    },
+    {
+      "pair_id": "C5:shift_other~shift_same",
+      "scenario_id": "C5",
+      "a": "C5-shift_other",
+      "b": "C5-shift_same",
+      "variants": [
+        "shift_other",
+        "shift_same"
+      ],
+      "claimed_manipulations": [
+        "anchor_speaker"
+      ],
+      "differing_variables": {
+        "speaker_changed": [
+          true,
+          false
+        ],
+        "anchor_turn": [
+          3,
+          2
+        ]
+      },
+      "differing_turns": [
+        2,
+        3
+      ],
+      "same_target_utterance": true,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": false,
+      "observed_gold_change": false,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": true,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    },
+    {
+      "pair_id": "D2:vocative~adjacency",
+      "scenario_id": "D2",
+      "a": "D2-adjacency",
+      "b": "D2-vocative",
+      "variants": [
+        "adjacency",
+        "vocative"
+      ],
+      "claimed_manipulations": [
+        "linguistic_cue"
+      ],
+      "differing_variables": {
+        "turn_distance": [
+          null,
+          0
+        ],
+        "gold_last_mention_turn": [
+          null,
+          4
+        ],
+        "most_recent_mentioned_id": [
+          null,
+          "P3"
+        ],
+        "linguistic_cues": [
+          [
+            "request",
+            "adjacency",
+            "availability_offer_in_context"
+          ],
+          [
+            "vocative",
+            "request",
+            "availability_offer_in_context"
+          ]
+        ]
+      },
+      "differing_turns": [
+        4
+      ],
+      "same_target_utterance": false,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": false,
+      "observed_gold_change": false,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": true,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    },
+    {
+      "pair_id": "D2:vocative~ambiguous",
+      "scenario_id": "D2",
+      "a": "D2-ambiguous",
+      "b": "D2-vocative",
+      "variants": [
+        "ambiguous",
+        "vocative"
+      ],
+      "claimed_manipulations": [
+        "linguistic_cue"
+      ],
+      "differing_variables": {
+        "gold_referent_id": [
+          null,
+          "P3"
+        ],
+        "gold_referent_role": [
+          null,
+          "addressee"
+        ],
+        "addressee_id": [
+          null,
+          "P3"
+        ],
+        "referent_changed": [
+          null,
+          false
+        ],
+        "referent_role_changed": [
+          null,
+          true
+        ],
+        "turn_distance": [
+          null,
+          0
+        ],
+        "gold_last_mention_turn": [
+          null,
+          4
+        ],
+        "most_recent_mentioned_id": [
+          null,
+          "P3"
+        ],
+        "distractor_present": [
+          null,
+          false
+        ],
+        "linguistic_cues": [
+          [
+            "request",
+            "availability_offer_in_context"
+          ],
+          [
+            "vocative",
+            "request",
+            "availability_offer_in_context"
+          ]
+        ]
+      },
+      "differing_turns": [
+        2,
+        3,
+        4
+      ],
+      "same_target_utterance": false,
+      "same_candidate_set": true,
+      "structural_conditions_met": true,
+      "expected_gold_change": null,
+      "observed_gold_change": null,
+      "gold_change_matches_expectation": true,
+      "unclaimed_differences": [],
+      "evaluable": false,
+      "is_single_variable_pair": true,
+      "check_level": "automatic_structural_only"
+    }
+  ]
+}

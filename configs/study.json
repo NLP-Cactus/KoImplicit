@@ -1,7 +1,7 @@
 {
   "project": "KoImplicit",
   "design_version": "2.2",
-  "stage": "batch2_candidates_reviewed",
+  "stage": "expansion420_cli_exploratory_completed",
   "data_strategy": {
     "corpus_used": false,
     "note": "국립국어원 무형 대용어 복원 말뭉치는 사용하지 않는다. 모든 대화는 독립 설계한 시나리오로 새로 작성한다(docs/데이터셋_구축방법.md)."
@@ -60,13 +60,37 @@
       "scenarios": "datasets/scenarios/pilot_v0.jsonl",
       "target_n": 20,
       "status": "frozen_accepted_17"
+    },
+    "expansion600_v1": {
+      "path": "datasets/expansion600_v1",
+      "scenarios": "datasets/scenarios/expansion600_v1.jsonl",
+      "target_n": 600,
+      "status": "candidate_model_reviewed",
+      "note": "신규 600개 생성 및 두 모델 Local/Full 검수 완료. 문항 검수 통과 500개, 설계 포함 추가 표시 없음 404개, 확인 필요 196개. 전부 candidate이며 본 평가 미실행. 모호성 대조군 30개 포함.",
+      "review_summary": "datasets/expansion600_v1/review_summary.json"
+    },
+    "expansion420_balanced_v1": {
+      "path": "datasets/expansion420_balanced_v1",
+      "scenarios": "datasets/scenarios/expansion420_balanced_v1.jsonl",
+      "target_n": 420,
+      "status": "balanced_candidate_selection",
+      "note": "A/B/C/D/N 각 84개. 사람 후속 검수의 확인 대상 42개 제외, 단일 정답 예비 129개와 모호성 대조군 9개 별도 보존. 문항·정답 변경 없음. candidate 유지, 모델 평가 미실행.",
+      "selection_manifest": "datasets/expansion420_balanced_v1/selection_manifest.json"
+    },
+    "expansion600_v2": {
+      "path": "datasets/expansion600_v2",
+      "scenarios": "datasets/scenarios/expansion600_v2.jsonl",
+      "target_n": 600,
+      "status": "candidate_model_reviewed",
+      "note": "179개 문장 수정, 비교 문항 포함 339개 두 모델 Local/Full 재검수 완료. 261개는 원문 및 v1 판정 유지. 문항 검수 통과 529개, 설계 포함 추가 표시 없음 519개, 확인 필요 81개. 전부 candidate이며 본 평가 미실행.",
+      "review_summary": "datasets/expansion600_v2/review_summary.json"
     }
   },
   "budget": {
     "pilot_candidates": 20,
     "annotators": 2,
     "full_dataset_target": 600,
-    "note": "600은 향후 목표이며 pilot 검수 전에는 생성하지 않는다"
+    "note": "신규 600개 생성은 2026-10-30 사용자 후속 요청으로 승인됨. 기존 개발 99개는 별도 유지."
   },
   "conditions": [
     "full_mcq",
