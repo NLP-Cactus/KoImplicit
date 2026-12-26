@@ -1,0 +1,390 @@
+{
+  "purpose": "Exploratory Luna-Haiku gap analysis for the KICS paper; derived from saved responses after results were known. No new model calls, gold, prompts or scores changed.",
+  "source_sha256": {
+    "results/runs/20261209_balanced420_cli/joined.jsonl": "5598901c0b6216447e0a27fed9f9600c7330989c880207d6c9c5cd4fd18a3752",
+    "datasets/expansion420_balanced_v1/dialogues.jsonl": "ad2e1f812c1be555ee3a21a097d193b05f0a67d5eef791e8a0c526863ebd7df1"
+  },
+  "long_output_threshold_tokens": 30,
+  "notes": [
+    "Long output is a proxy for Claude adaptive thinking; Claude CLI output_tokens are assumed to include thinking and are not reported separately.",
+    "The model decides when to think, so the long/short split is observational, not a causal effect of thinking.",
+    "Accuracy denominators count format errors as wrong; error_profile counts valid-format wrong answers only.",
+    "Dataset items are candidate status; dialogues were generated and reviewed by gpt-6.1-sol and claude-sonnet-5-5."
+  ],
+  "full_mcq_by_gold_role": {
+    "luna": {
+      "speaker": {
+        "numerator": 47,
+        "denominator": 49,
+        "value": 0.9591836734693877
+      },
+      "addressee": {
+        "numerator": 100,
+        "denominator": 105,
+        "value": 0.9523809523809523
+      },
+      "third_party": {
+        "numerator": 257,
+        "denominator": 266,
+        "value": 0.9661654135338346
+      }
+    },
+    "sol": {
+      "speaker": {
+        "numerator": 49,
+        "denominator": 49,
+        "value": 1.0
+      },
+      "addressee": {
+        "numerator": 105,
+        "denominator": 105,
+        "value": 1.0
+      },
+      "third_party": {
+        "numerator": 266,
+        "denominator": 266,
+        "value": 1.0
+      }
+    },
+    "haiku": {
+      "speaker": {
+        "numerator": 44,
+        "denominator": 49,
+        "value": 0.8979591836734694
+      },
+      "addressee": {
+        "numerator": 44,
+        "denominator": 105,
+        "value": 0.41904761904761906
+      },
+      "third_party": {
+        "numerator": 144,
+        "denominator": 266,
+        "value": 0.5413533834586466
+      }
+    },
+    "sonnet": {
+      "speaker": {
+        "numerator": 48,
+        "denominator": 49,
+        "value": 0.9795918367346939
+      },
+      "addressee": {
+        "numerator": 94,
+        "denominator": 105,
+        "value": 0.8952380952380953
+      },
+      "third_party": {
+        "numerator": 260,
+        "denominator": 266,
+        "value": 0.9774436090225563
+      }
+    }
+  },
+  "full_mcq_error_profile": {
+    "luna": {
+      "valid_wrong": 13,
+      "predicted_current_speaker": 10,
+      "same_as_target_only_answer": 8,
+      "most_recent_mentioned": 3,
+      "designated_distractor": 0,
+      "gold_to_predicted_role": {
+        "addressee->speaker": 3,
+        "speaker->addressee": 2,
+        "third_party->speaker": 7,
+        "third_party->third_party": 1
+      },
+      "predicted_speaker_all_items": 57,
+      "target_only_to_full": {
+        "correct->correct": 126,
+        "correct->wrong": 1,
+        "wrong->correct": 278,
+        "wrong->wrong": 15
+      }
+    },
+    "sol": {
+      "valid_wrong": 0,
+      "predicted_current_speaker": 0,
+      "same_as_target_only_answer": 0,
+      "most_recent_mentioned": 0,
+      "designated_distractor": 0,
+      "gold_to_predicted_role": {},
+      "predicted_speaker_all_items": 49,
+      "target_only_to_full": {
+        "correct->correct": 146,
+        "wrong->correct": 274
+      }
+    },
+    "haiku": {
+      "valid_wrong": 182,
+      "predicted_current_speaker": 143,
+      "same_as_target_only_answer": 132,
+      "most_recent_mentioned": 33,
+      "designated_distractor": 5,
+      "gold_to_predicted_role": {
+        "addressee->speaker": 53,
+        "addressee->third_party": 3,
+        "speaker->addressee": 4,
+        "speaker->third_party": 1,
+        "third_party->addressee": 18,
+        "third_party->speaker": 90,
+        "third_party->third_party": 13
+      },
+      "predicted_speaker_all_items": 187,
+      "target_only_to_full": {
+        "correct->correct": 77,
+        "correct->wrong": 19,
+        "wrong->correct": 155,
+        "wrong->wrong": 169
+      }
+    },
+    "sonnet": {
+      "valid_wrong": 18,
+      "predicted_current_speaker": 17,
+      "same_as_target_only_answer": 11,
+      "most_recent_mentioned": 5,
+      "designated_distractor": 0,
+      "gold_to_predicted_role": {
+        "addressee->speaker": 11,
+        "speaker->addressee": 1,
+        "third_party->speaker": 6
+      },
+      "predicted_speaker_all_items": 65,
+      "target_only_to_full": {
+        "correct->correct": 159,
+        "correct->wrong": 3,
+        "wrong->correct": 243,
+        "wrong->wrong": 15
+      }
+    }
+  },
+  "luna_vs_haiku_full_mcq": {
+    "luna_correct_haiku_wrong": 175,
+    "haiku_correct_luna_wrong": 3,
+    "full_mcq_difference_luna_minus_haiku": {
+      "point": 0.4095238095238095,
+      "ci_low": 0.3494789661147478,
+      "ci_high": 0.46506164191650323,
+      "n_rows": 420,
+      "n_clusters": 178,
+      "n_boot": 2000,
+      "n_undefined": 0
+    }
+  },
+  "accuracy_by_output_length": {
+    "haiku": {
+      "target_only_mcq": {
+        "long_output": {
+          "numerator": 39,
+          "denominator": 133,
+          "value": 0.2932330827067669
+        },
+        "short_output": {
+          "numerator": 57,
+          "denominator": 287,
+          "value": 0.1986062717770035
+        },
+        "short_output_ci": {
+          "point": 0.1986062717770035,
+          "ci_low": 0.15692885935287068,
+          "ci_high": 0.2465277777777778,
+          "n_rows": 420,
+          "n_clusters": 178,
+          "n_boot": 2000,
+          "n_undefined": 0
+        }
+      },
+      "full_mcq": {
+        "long_output": {
+          "numerator": 75,
+          "denominator": 78,
+          "value": 0.9615384615384616
+        },
+        "short_output": {
+          "numerator": 157,
+          "denominator": 342,
+          "value": 0.4590643274853801
+        },
+        "short_output_ci": {
+          "point": 0.4590643274853801,
+          "ci_low": 0.4005701754385965,
+          "ci_high": 0.5184194688203774,
+          "n_rows": 420,
+          "n_clusters": 178,
+          "n_boot": 2000,
+          "n_undefined": 0
+        }
+      },
+      "full_qa": {
+        "long_output": {
+          "numerator": 63,
+          "denominator": 69,
+          "value": 0.9130434782608695
+        },
+        "short_output": {
+          "numerator": 130,
+          "denominator": 351,
+          "value": 0.37037037037037035
+        },
+        "short_output_ci": {
+          "point": 0.37037037037037035,
+          "ci_low": 0.3132387958915307,
+          "ci_high": 0.4327956989247312,
+          "n_rows": 420,
+          "n_clusters": 178,
+          "n_boot": 2000,
+          "n_undefined": 0
+        }
+      }
+    },
+    "sonnet": {
+      "target_only_mcq": {
+        "long_output": {
+          "numerator": 64,
+          "denominator": 184,
+          "value": 0.34782608695652173
+        },
+        "short_output": {
+          "numerator": 98,
+          "denominator": 236,
+          "value": 0.4152542372881356
+        },
+        "short_output_ci": {
+          "point": 0.4152542372881356,
+          "ci_low": 0.35248382893573454,
+          "ci_high": 0.4832555821371611,
+          "n_rows": 420,
+          "n_clusters": 178,
+          "n_boot": 2000,
+          "n_undefined": 0
+        }
+      },
+      "full_mcq": {
+        "long_output": {
+          "numerator": 11,
+          "denominator": 11,
+          "value": 1.0
+        },
+        "short_output": {
+          "numerator": 391,
+          "denominator": 409,
+          "value": 0.9559902200488998
+        },
+        "short_output_ci": {
+          "point": 0.9559902200488998,
+          "ci_low": 0.9316429389372041,
+          "ci_high": 0.9770136878125822,
+          "n_rows": 420,
+          "n_clusters": 178,
+          "n_boot": 2000,
+          "n_undefined": 0
+        }
+      },
+      "full_qa": {
+        "long_output": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "short_output": {
+          "numerator": 411,
+          "denominator": 419,
+          "value": 0.9809069212410502
+        },
+        "short_output_ci": {
+          "point": 0.9809069212410502,
+          "ci_low": 0.9635028163850282,
+          "ci_high": 0.9950378335324571,
+          "n_rows": 420,
+          "n_clusters": 178,
+          "n_boot": 2000,
+          "n_undefined": 0
+        }
+      }
+    }
+  },
+  "full_mcq_by_generator": {
+    "luna": {
+      "null": {
+        "numerator": 404,
+        "denominator": 420,
+        "value": 0.9619047619047619
+      }
+    },
+    "sol": {
+      "null": {
+        "numerator": 420,
+        "denominator": 420,
+        "value": 1.0
+      }
+    },
+    "haiku": {
+      "null": {
+        "numerator": 232,
+        "denominator": 420,
+        "value": 0.5523809523809524
+      }
+    },
+    "sonnet": {
+      "null": {
+        "numerator": 402,
+        "denominator": 420,
+        "value": 0.9571428571428572
+      }
+    }
+  },
+  "tokens": {
+    "luna": {
+      "full_mcq_median_input_tokens": 19365,
+      "reasoning": {
+        "target_only_mcq": {
+          "reported_calls": 301,
+          "calls_with_reasoning": 0
+        },
+        "full_mcq": {
+          "reported_calls": 420,
+          "calls_with_reasoning": 0
+        }
+      }
+    },
+    "sol": {
+      "full_mcq_median_input_tokens": 24169,
+      "reasoning": {
+        "target_only_mcq": {
+          "reported_calls": 301,
+          "calls_with_reasoning": 109
+        },
+        "full_mcq": {
+          "reported_calls": 420,
+          "calls_with_reasoning": 1
+        }
+      }
+    },
+    "haiku": {
+      "full_mcq_median_input_tokens": 98371,
+      "reasoning": {
+        "target_only_mcq": {
+          "reported_calls": 0,
+          "calls_with_reasoning": 0
+        },
+        "full_mcq": {
+          "reported_calls": 0,
+          "calls_with_reasoning": 0
+        }
+      }
+    },
+    "sonnet": {
+      "full_mcq_median_input_tokens": 98345,
+      "reasoning": {
+        "target_only_mcq": {
+          "reported_calls": 0,
+          "calls_with_reasoning": 0
+        },
+        "full_mcq": {
+          "reported_calls": 0,
+          "calls_with_reasoning": 0
+        }
+      }
+    }
+  }
+}
