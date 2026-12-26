@@ -32,6 +32,24 @@ CLI 버전은 Codex 0.167.0, Claude Code 2.1.337이다. 네 모델 모두 medium
 
 국문 보고서의 오답 선택 역할 및 pair 기술통계는 [report_support.json](report_support.json)에 추가 집계했다. 기존 `joined.jsonl`과 `exploratory_pair_rows.jsonl`에서 유효 형식 오답의 예측 역할과 Full MCQ pair의 both_correct/harm/recovery를 세었으며, 원본 `analysis.json`과 실행 결과를 변경하거나 모델을 추가 호출하지 않았다. 이 집계는 독립 검증된 추론 원인이나 최소쌍 인과 효과를 뜻하지 않는다.
 
+## Luna–Haiku 격차 추가 집계 (2026-12-26)
+
+한국통신학회 논문 준비를 위해 사용자 요청으로 [gap_analysis.json](gap_analysis.json)을 추가했다. `scripts/analyze_balanced420_gap.py`가 저장된 `joined.jsonl`·`calls.jsonl`·데이터셋 `dialogues.jsonl`만 읽는다. 모델 추가 호출, 정답·프롬프트·점수 변경은 없다. 결과를 본 뒤 정한 탐색 분석이다.
+
+| Full MCQ 항목 | Luna | Haiku |
+|---|---:|---:|
+| 청자 문항 정확도 | 100/105 (95.2%) | 44/105 (41.9%) |
+| 유효 형식 오답 | 13 | 182 |
+| 그중 현재 화자 선택 | 10 | 143 |
+| 그중 목표 발화만 MCQ와 같은 답 | 8 | 132 |
+| 한 모델만 정답인 문항 | 175 (Luna만) | 3 (Haiku만) |
+
+Luna − Haiku Full MCQ 차이는 +41.0%p(시나리오 cluster bootstrap 95% 구간 +34.9 ~ +46.5)다. Luna는 Codex CLI 기록상 reasoning 토큰이 모든 호출에서 0이다. Haiku는 출력 토큰이 30을 넘은 Full MCQ 78문항에서 75개(96.2%), 나머지 342문항에서 157개(45.9%)를 맞혔다. Full QA도 63/69(91.3%), 130/351(37.0%)이다. Claude CLI는 thinking 토큰을 따로 보고하지 않으므로 긴 출력은 adaptive thinking의 대리 지표이며, 사고 여부를 모델이 정하므로 관찰 결과이지 인과 효과가 아니다. 생성 모델별 Haiku Full MCQ는 gpt-6.1-sol 123/241(51.0%), claude-sonnet-5-5 109/179(60.9%)다.
+
+```sh
+PYTHONPATH=src .venv/bin/python scripts/analyze_balanced420_gap.py
+```
+
 ## 고정한 방법
 
 - `plan.json`에 모델 ID, 설정, 입력·정답·프롬프트·실행 스크립트 해시, 채점·분석 기준을 호출 전에 저장했다.
